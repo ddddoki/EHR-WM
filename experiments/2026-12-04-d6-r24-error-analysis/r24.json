@@ -1,0 +1,297 @@
+
+{
+  "oof": {
+    "discrimination_by_model": {
+      "retained_D": {
+        "success_vs_restart": 0.5689885549896749,
+        "success_vs_no_attempt": 0.7242199339886548
+      },
+      "D_plus_direct": {
+        "success_vs_restart": 0.5737081774198804,
+        "success_vs_no_attempt": 0.7322207646214332
+      },
+      "D_plus_factorized": {
+        "success_vs_restart": 0.5732785821578719,
+        "success_vs_no_attempt": 0.7300323667243718
+      },
+      "direct_only": {
+        "success_vs_restart": 0.5646955650955331,
+        "success_vs_no_attempt": 0.7105364569917915
+      },
+      "factorized_only": {
+        "success_vs_restart": 0.5609062386120222,
+        "success_vs_no_attempt": 0.7027213207061177
+      }
+    },
+    "patients": 1154,
+    "origins": 1611,
+    "groups": {
+      "attempt_confirmation_incomplete": {
+        "origins": 249,
+        "patients": 190,
+        "mean_risk": 0.28990738735014626
+      },
+      "exit_before_any_stop": {
+        "origins": 41,
+        "patients": 32,
+        "mean_risk": 0.12953097002256497
+      },
+      "no_attempt_24h": {
+        "origins": 495,
+        "patients": 358,
+        "mean_risk": 0.22873735886599517
+      },
+      "restart": {
+        "origins": 329,
+        "patients": 251,
+        "mean_risk": 0.3140521668263578
+      },
+      "sustained": {
+        "origins": 497,
+        "patients": 374,
+        "mean_risk": 0.3508580533020411
+      }
+    },
+    "discrimination": {
+      "attempt_head_for_attempt": 0.7043235304292947,
+      "success_head_within_attempts": 0.5850828015347608,
+      "success_vs_verified_restart": 0.5689885549896749,
+      "success_vs_no_attempt": 0.7242199339886548
+    },
+    "metrics": {
+      "retained_D": [
+        0.4479314907871324,
+        0.20214607174153962
+      ],
+      "D_plus_direct": [
+        0.4550729405612072,
+        0.20039198733378732
+      ],
+      "D_plus_factorized": [
+        0.4525140266751617,
+        0.2004425522247846
+      ],
+      "direct_only": [
+        0.42290018564475407,
+        0.20589641696789612
+      ],
+      "factorized_only": [
+        0.41615302134559784,
+        0.20575724666945402
+      ]
+    },
+    "paired": {
+      "D_plus_direct minus retained_D": {
+        "delta": [
+          0.007141449774074771,
+          -0.0017540844077522932
+        ],
+        "ci95": [
+          [
+            -0.021047479905998104,
+            0.03383219670218996
+          ],
+          [
+            -0.004648545882842004,
+            0.0013218520592514933
+          ]
+        ]
+      },
+      "D_plus_factorized minus retained_D": {
+        "delta": [
+          0.0045825358880293154,
+          -0.0017035195167550143
+        ],
+        "ci95": [
+          [
+            -0.02205911619782444,
+            0.0294116803286348
+          ],
+          [
+            -0.004652439792241479,
+            0.0012752004707027244
+          ]
+        ]
+      },
+      "D_plus_factorized minus D_plus_direct": {
+        "delta": [
+          -0.0025589138860454552,
+          5.05648909972789e-05
+        ],
+        "ci95": [
+          [
+            -0.009504285579547377,
+            0.00398048730715659
+          ],
+          [
+            -0.0006719932902973874,
+            0.0008269054179025501
+          ]
+        ]
+      },
+      "D_plus_direct minus direct_only": {
+        "delta": [
+          0.032172754916453106,
+          -0.005504429634108798
+        ],
+        "ci95": [
+          [
+            0.00980781617006213,
+            0.05476164679188589
+          ],
+          [
+            -0.00876568072058144,
+            -0.002600138256787408
+          ]
+        ]
+      }
+    }
+  },
+  "internal": {
+    "discrimination_by_model": {
+      "retained_D": {
+        "success_vs_restart": 0.5059090909090909,
+        "success_vs_no_attempt": 0.7261301539990066
+      },
+      "D_plus_direct": {
+        "success_vs_restart": 0.4854653679653679,
+        "success_vs_no_attempt": 0.741054573841459
+      },
+      "D_plus_factorized": {
+        "success_vs_restart": 0.4821428571428571,
+        "success_vs_no_attempt": 0.7356113831523667
+      },
+      "direct_only": {
+        "success_vs_restart": 0.4741666666666666,
+        "success_vs_no_attempt": 0.7242921013412816
+      },
+      "factorized_only": {
+        "success_vs_restart": 0.46685064935064935,
+        "success_vs_no_attempt": 0.7148747427435951
+      }
+    },
+    "patients": 599,
+    "origins": 847,
+    "groups": {
+      "attempt_confirmation_incomplete": {
+        "origins": 122,
+        "patients": 98,
+        "mean_risk": 0.29559968891050203
+      },
+      "exit_before_any_stop": {
+        "origins": 12,
+        "patients": 9,
+        "mean_risk": 0.23427226322290232
+      },
+      "no_attempt_24h": {
+        "origins": 273,
+        "patients": 194,
+        "mean_risk": 0.21405931039093767
+      },
+      "restart": {
+        "origins": 170,
+        "patients": 128,
+        "mean_risk": 0.3230114146451084
+      },
+      "sustained": {
+        "origins": 270,
+        "patients": 200,
+        "mean_risk": 0.3261289468598211
+      }
+    },
+    "discrimination": {
+      "attempt_head_for_attempt": 0.7097866755979084,
+      "success_head_within_attempts": 0.5249787595581987,
+      "success_vs_verified_restart": 0.5059090909090909,
+      "success_vs_no_attempt": 0.7261301539990066
+    },
+    "metrics": {
+      "retained_D": [
+        0.39934790432143663,
+        0.2130395423753583
+      ],
+      "D_plus_direct": [
+        0.4136835639360965,
+        0.209243681311332
+      ],
+      "D_plus_factorized": [
+        0.40789299941659307,
+        0.20974665615999769
+      ],
+      "direct_only": [
+        0.41667075991906355,
+        0.21138298114096246
+      ],
+      "factorized_only": [
+        0.4031262025124662,
+        0.2119125949805397
+      ]
+    },
+    "paired": {
+      "D_plus_direct minus retained_D": {
+        "delta": [
+          0.01433565961465988,
+          -0.0037958610640262958
+        ],
+        "ci95": [
+          [
+            -0.015604313623135729,
+            0.04683027618886704
+          ],
+          [
+            -0.007996766144957092,
+            0.00030601309889041945
+          ]
+        ]
+      },
+      "D_plus_factorized minus retained_D": {
+        "delta": [
+          0.00854509509515644,
+          -0.003292886215360613
+        ],
+        "ci95": [
+          [
+            -0.019506320924669328,
+            0.03958888552453467
+          ],
+          [
+            -0.0071859227969487596,
+            0.0005463307180689307
+          ]
+        ]
+      },
+      "D_plus_factorized minus D_plus_direct": {
+        "delta": [
+          -0.005790564519503438,
+          0.0005029748486656827
+        ],
+        "ci95": [
+          [
+            -0.015337682371154928,
+            0.003950917316883115
+          ],
+          [
+            -0.00047742343507226753,
+            0.00148818496579325
+          ]
+        ]
+      },
+      "D_plus_direct minus direct_only": {
+        "delta": [
+          -0.002987195982967039,
+          -0.002139299829630459
+        ],
+        "ci95": [
+          [
+            -0.029416586884734475,
+            0.024769461287456926
+          ],
+          [
+            -0.006123400787255874,
+            0.0020725364133235007
+          ]
+        ]
+      }
+    }
+  }
+}
