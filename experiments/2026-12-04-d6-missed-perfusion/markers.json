@@ -1,0 +1,484 @@
+{
+  "matched": 3496,
+  "measures": {
+    "down_action": {
+      "all_cases_available": 158,
+      "case": 158,
+      "control": 130,
+      "pairs": 8,
+      "presence_difference": 0.008009153318077803,
+      "presence_ci95": [
+        -0.0011441647597254005,
+        0.017448512585812356
+      ],
+      "analyzed_pairs": 8
+    },
+    "stop_action": {
+      "all_cases_available": 432,
+      "case": 431,
+      "control": 358,
+      "pairs": 58,
+      "presence_difference": 0.020881006864988557,
+      "presence_ci95": [
+        0.006292906178489702,
+        0.03518306636155606
+      ],
+      "analyzed_pairs": 58
+    },
+    "down_size": {
+      "all_cases_available": 158,
+      "case": 158,
+      "control": 130,
+      "pairs": 8,
+      "presence_difference": 0.008009153318077803,
+      "presence_ci95": [
+        -0.0011441647597254005,
+        0.017448512585812356
+      ],
+      "analyzed_pairs": 8
+    },
+    "down_fall": {
+      "all_cases_available": 100,
+      "case": 100,
+      "control": 97,
+      "pairs": 4,
+      "presence_difference": 0.0008581235697940503,
+      "presence_ci95": [
+        -0.006300057208237985,
+        0.008302345537757397
+      ],
+      "analyzed_pairs": 4
+    },
+    "down_net": {
+      "all_cases_available": 100,
+      "case": 100,
+      "control": 97,
+      "pairs": 4,
+      "presence_difference": 0.0008581235697940503,
+      "presence_ci95": [
+        -0.006300057208237985,
+        0.008302345537757397
+      ],
+      "analyzed_pairs": 4
+    },
+    "down_recovery": {
+      "all_cases_available": 49,
+      "case": 49,
+      "control": 47,
+      "pairs": 1,
+      "presence_difference": 0.0005720823798627002,
+      "presence_ci95": [
+        -0.004862700228832952,
+        0.006292906178489702
+      ],
+      "analyzed_pairs": 1
+    },
+    "stop_fall": {
+      "all_cases_available": 387,
+      "case": 386,
+      "control": 325,
+      "pairs": 46,
+      "presence_difference": 0.017448512585812356,
+      "presence_ci95": [
+        0.003146453089244851,
+        0.031464530892448515
+      ],
+      "analyzed_pairs": 46,
+      "case_q": [
+        0.0,
+        6.0,
+        14.125
+      ],
+      "control_q": [
+        0.0,
+        5.5,
+        16.0
+      ],
+      "median_paired_difference": 0.0,
+      "concordance": 0.4891304347826087,
+      "ci95": [
+        0.358695652173913,
+        0.6304347826086957
+      ],
+      "ties": 5,
+      "by_fold": [
+        {
+          "n": 19,
+          "c": 0.5526315789473685
+        },
+        {
+          "n": 12,
+          "c": 0.5416666666666666
+        },
+        {
+          "n": 15,
+          "c": 0.36666666666666664
+        }
+      ]
+    },
+    "stop_net": {
+      "all_cases_available": 387,
+      "case": 386,
+      "control": 325,
+      "pairs": 46,
+      "presence_difference": 0.017448512585812356,
+      "presence_ci95": [
+        0.003146453089244851,
+        0.031464530892448515
+      ],
+      "analyzed_pairs": 46,
+      "case_q": [
+        -11.0,
+        -2.0,
+        4.0
+      ],
+      "control_q": [
+        -15.75,
+        -3.0,
+        4.75
+      ],
+      "median_paired_difference": 1.5,
+      "concordance": 0.4782608695652174,
+      "ci95": [
+        0.34782608695652173,
+        0.6304347826086957
+      ],
+      "ties": 0,
+      "by_fold": [
+        {
+          "n": 19,
+          "c": 0.5263157894736842
+        },
+        {
+          "n": 12,
+          "c": 0.5
+        },
+        {
+          "n": 15,
+          "c": 0.4
+        }
+      ]
+    },
+    "stop_recovery": {
+      "all_cases_available": 372,
+      "case": 371,
+      "control": 303,
+      "pairs": 40,
+      "presence_difference": 0.019450800915331808,
+      "presence_ci95": [
+        0.005713672768878719,
+        0.03346681922196797
+      ],
+      "analyzed_pairs": 40,
+      "case_q": [
+        0.0,
+        0.0,
+        5.25
+      ],
+      "control_q": [
+        0.0,
+        0.0,
+        7.25
+      ],
+      "median_paired_difference": 0.0,
+      "concordance": 0.5,
+      "ci95": [
+        0.375,
+        0.625
+      ],
+      "ties": 14,
+      "by_fold": [
+        {
+          "n": 17,
+          "c": 0.5294117647058824
+        },
+        {
+          "n": 9,
+          "c": null
+        },
+        {
+          "n": 14,
+          "c": 0.4642857142857143
+        }
+      ]
+    },
+    "u6_any": {
+      "all_cases_available": 3176,
+      "case": 3175,
+      "control": 3110,
+      "pairs": 2825,
+      "presence_difference": 0.018592677345537757,
+      "presence_ci95": [
+        0.004862700228832952,
+        0.03260869565217391
+      ],
+      "analyzed_pairs": 2825,
+      "case_q": [
+        215.0,
+        380.0,
+        650.0
+      ],
+      "control_q": [
+        245.0,
+        400.0,
+        680.0
+      ],
+      "median_paired_difference": -30.0,
+      "concordance": 0.5300884955752212,
+      "ci95": [
+        0.5122123893805309,
+        0.5472610619469026
+      ],
+      "ties": 23,
+      "by_fold": [
+        {
+          "n": 947,
+          "c": 0.5438225976768744
+        },
+        {
+          "n": 947,
+          "c": 0.513727560718057
+        },
+        {
+          "n": 931,
+          "c": 0.5327604726100966
+        }
+      ]
+    },
+    "u6_supported": {
+      "all_cases_available": 2309,
+      "case": 2308,
+      "control": 2089,
+      "pairs": 1380,
+      "presence_difference": 0.06264302059496568,
+      "presence_ci95": [
+        0.03975257437070938,
+        0.08467534324942788
+      ],
+      "analyzed_pairs": 1380,
+      "case_q": [
+        250.0,
+        435.0,
+        720.0
+      ],
+      "control_q": [
+        275.0,
+        460.0,
+        760.0
+      ],
+      "median_paired_difference": -35.0,
+      "concordance": 0.533695652173913,
+      "ci95": [
+        0.5061503623188406,
+        0.5583423913043478
+      ],
+      "ties": 7,
+      "by_fold": [
+        {
+          "n": 444,
+          "c": 0.5427927927927928
+        },
+        {
+          "n": 477,
+          "c": 0.5230607966457023
+        },
+        {
+          "n": 459,
+          "c": 0.5359477124183006
+        }
+      ]
+    },
+    "u6_kg": {
+      "all_cases_available": 1440,
+      "case": 1440,
+      "control": 1249,
+      "pairs": 520,
+      "presence_difference": 0.05463386727688787,
+      "presence_ci95": [
+        0.03289473684210526,
+        0.07808924485125858
+      ],
+      "analyzed_pairs": 520,
+      "case_q": [
+        0.5096711489942887,
+        0.9096039120943237,
+        1.5678702094127988
+      ],
+      "control_q": [
+        0.5466139396935245,
+        0.8942400457605988,
+        1.492484406935614
+      ],
+      "median_paired_difference": -0.010281525287993587,
+      "concordance": 0.5076923076923077,
+      "ci95": [
+        0.4653846153846154,
+        0.5500480769230767
+      ],
+      "ties": 0,
+      "by_fold": [
+        {
+          "n": 163,
+          "c": 0.49079754601226994
+        },
+        {
+          "n": 192,
+          "c": 0.4791666666666667
+        },
+        {
+          "n": 165,
+          "c": 0.5575757575757576
+        }
+      ]
+    },
+    "lac6": {
+      "all_cases_available": 419,
+      "case": 418,
+      "control": 308,
+      "pairs": 47,
+      "presence_difference": 0.031464530892448515,
+      "presence_ci95": [
+        0.018013443935926774,
+        0.04519450800915332
+      ],
+      "analyzed_pairs": 47,
+      "case_q": [
+        1.05,
+        1.4,
+        2.1
+      ],
+      "control_q": [
+        1.1,
+        1.5,
+        1.95
+      ],
+      "median_paired_difference": -0.19999999999999996,
+      "concordance": 0.43617021276595747,
+      "ci95": [
+        0.2978723404255319,
+        0.574468085106383
+      ],
+      "ties": 1,
+      "by_fold": [
+        {
+          "n": 16,
+          "c": 0.5
+        },
+        {
+          "n": 15,
+          "c": 0.43333333333333335
+        },
+        {
+          "n": 16,
+          "c": 0.375
+        }
+      ]
+    },
+    "lac24": {
+      "all_cases_available": 1317,
+      "case": 1316,
+      "control": 1123,
+      "pairs": 474,
+      "presence_difference": 0.055205949656750575,
+      "presence_ci95": [
+        0.03431779176201373,
+        0.07665903890160183
+      ],
+      "analyzed_pairs": 474,
+      "case_q": [
+        1.1,
+        1.4,
+        1.9
+      ],
+      "control_q": [
+        1.1,
+        1.4,
+        1.9
+      ],
+      "median_paired_difference": 0.0,
+      "concordance": 0.48628691983122363,
+      "ci95": [
+        0.4430379746835443,
+        0.5305907172995781
+      ],
+      "ties": 21,
+      "by_fold": [
+        {
+          "n": 158,
+          "c": 0.4588607594936709
+        },
+        {
+          "n": 161,
+          "c": 0.4937888198757764
+        },
+        {
+          "n": 155,
+          "c": 0.5064516129032258
+        }
+      ]
+    },
+    "u6_kg_equal_n": {
+      "all_cases_available": 1440,
+      "case": 1440,
+      "control": 1249,
+      "pairs": 520,
+      "presence_difference": 0.05463386727688787,
+      "presence_ci95": [
+        0.03289473684210526,
+        0.07808924485125858
+      ],
+      "analyzed_pairs": 141,
+      "case_q": [
+        0.5767012687427913,
+        0.9236947791164659,
+        1.5331664580725906
+      ],
+      "control_q": [
+        0.5747126436781609,
+        0.9310986964618251,
+        1.6241039426523296
+      ],
+      "median_paired_difference": -0.010510140523077083,
+      "concordance": 0.5106382978723404,
+      "ci95": [
+        0.425531914893617,
+        0.5886524822695035
+      ],
+      "ties": 0,
+      "by_fold": [
+        {
+          "n": 39,
+          "c": 0.5128205128205128
+        },
+        {
+          "n": 61,
+          "c": 0.4426229508196721
+        },
+        {
+          "n": 41,
+          "c": 0.6097560975609756
+        }
+      ]
+    }
+  },
+  "joint": {
+    "stop_fall + down_fall": {
+      "case_any": 403,
+      "control_any": 338,
+      "both_any_common_type": 48,
+      "all_cases_any": 404
+    },
+    "u6_kg + lac6": {
+      "case_any": 1690,
+      "control_any": 1441,
+      "both_any_common_type": 557,
+      "all_cases_any": 1691
+    },
+    "u6_kg + stop_fall + down_fall + lac6": {
+      "case_any": 1834,
+      "control_any": 1579,
+      "both_any_common_type": 592,
+      "all_cases_any": 1835
+    }
+  }
+}

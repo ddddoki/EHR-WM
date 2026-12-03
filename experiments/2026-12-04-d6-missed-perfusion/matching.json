@@ -1,0 +1,48 @@
+{
+  "cases": 3497,
+  "matched": 3496,
+  "unmatched": 1,
+  "negative_candidate_patients": 16423,
+  "case_lead_q": [
+    3.2139583333333324,
+    3.7091666666666647,
+    4.102986111111109
+  ],
+  "absolute_map_delta_q": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "maximum_map_delta": 2.0,
+  "map_case_q": [
+    71.0,
+    76.0,
+    83.0
+  ],
+  "map_control_q": [
+    71.0,
+    76.0,
+    83.0
+  ],
+  "density_both_q": [
+    1.0,
+    2.0,
+    2.0
+  ],
+  "case_hours_q": [
+    32.0,
+    44.0,
+    70.0
+  ],
+  "control_hours_q": [
+    32.0,
+    44.0,
+    70.0
+  ],
+  "exact_map": 3481,
+  "absolute_hour_delta_q": [
+    0.0,
+    0.0,
+    0.0
+  ]
+}
