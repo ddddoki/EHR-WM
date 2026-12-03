@@ -1,0 +1,17 @@
+{
+  "all": {
+    "origins": 762836,
+    "charted": 658893,
+    "valid_amount": 658808,
+    "negative_net_with_output": 85,
+    "zero_measured": 1525
+  },
+  "held_out": {
+    "origins": 727932,
+    "charted": 628579,
+    "valid_amount": 628498,
+    "negative_net_with_output": 81,
+    "zero_measured": 1487
+  },
+  "cross_checked": 6993
+}
