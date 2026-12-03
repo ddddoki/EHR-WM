@@ -1,0 +1,80 @@
+{
+  "fit": {
+    "all": {
+      "origins": 1671,
+      "patients": 1199,
+      "reduction": 1031,
+      "map_drop": 617,
+      "map_rebound": 346,
+      "prior_restart": 756
+    },
+    "sustained": {
+      "origins": 522,
+      "patients": 393,
+      "reduction": 302,
+      "map_drop": 187,
+      "map_rebound": 92,
+      "prior_restart": 247
+    },
+    "restart": {
+      "origins": 340,
+      "patients": 259,
+      "reduction": 181,
+      "map_drop": 107,
+      "map_rebound": 61,
+      "prior_restart": 178
+    }
+  },
+  "oof": {
+    "all": {
+      "origins": 1611,
+      "patients": 1154,
+      "reduction": 993,
+      "map_drop": 595,
+      "map_rebound": 334,
+      "prior_restart": 734
+    },
+    "sustained": {
+      "origins": 497,
+      "patients": 374,
+      "reduction": 287,
+      "map_drop": 180,
+      "map_rebound": 88,
+      "prior_restart": 237
+    },
+    "restart": {
+      "origins": 329,
+      "patients": 251,
+      "reduction": 175,
+      "map_drop": 103,
+      "map_rebound": 59,
+      "prior_restart": 175
+    }
+  },
+  "internal": {
+    "all": {
+      "origins": 847,
+      "patients": 599,
+      "reduction": 557,
+      "map_drop": 324,
+      "map_rebound": 182,
+      "prior_restart": 376
+    },
+    "sustained": {
+      "origins": 270,
+      "patients": 200,
+      "reduction": 160,
+      "map_drop": 96,
+      "map_rebound": 54,
+      "prior_restart": 124
+    },
+    "restart": {
+      "origins": 170,
+      "patients": 128,
+      "reduction": 97,
+      "map_drop": 59,
+      "map_rebound": 31,
+      "prior_restart": 88
+    }
+  }
+}
