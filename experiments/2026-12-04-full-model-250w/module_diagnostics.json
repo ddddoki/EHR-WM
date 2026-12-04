@@ -1,0 +1,199 @@
+{
+  "design": {
+    "analysis": "Post-hoc diagnostics using existing checkpoints, no refitting",
+    "trajectory": "3 development folds and 3 seeds (1203,1204,1205); first average absolute errors within an episode over measured horizons 2–4h, then across seeds, within patient, and across patients. M1=adjust checkpoint; M2=path checkpoint after additional joint training. Not a training-budget-matched ablation.",
+    "interval": "2,000 paired patient bootstrap draws; conditional on fitted models.",
+    "path_span": "Average within-seed max-minus-min branch mean across all five horizons on episodes with evaluable outcome.",
+    "reversal": "Reverse forecast token order only, keep hidden history intact, and test 32 first-fold adjustment histories using seed 1203 with clinical head in FP32. R24 probability tested is conditional success; D6 is 6h cumulative risk.",
+    "conditional_reference": "For each held-out fold, fit a constant success probability on adjudicated attempts in the other training folds only, using patient and inverse-censoring weights. Score on identical OOF attempts and weights as the published R24 subgroup.",
+    "external_false_alarms": "Frozen development threshold. Hospitals ranked by observed false counts for this descriptive breakdown, no hospital identifiers."
+  },
+  "development_trajectory": {
+    "r24_time_reversal_max_abs_prob_fp32": 5.960464477539063e-8,
+    "d6_time_reversal_max_abs_prob_fp32": 2.9802322387695312e-8,
+    "HR": {
+      "all": {
+        "patients": 3110,
+        "episodes": 41316,
+        "MAE": {
+          "M1": 8.714095467100307,
+          "M2": 8.841348877116877,
+          "uniform": 8.861188566309266
+        },
+        "M2_minus_M1": [
+          0.12725341000998008,
+          0.10686092296602896,
+          0.14820613576633498
+        ],
+        "uniform_minus_M2": [
+          0.019839689193099922,
+          0.014645654586136177,
+          0.02502866320802847
+        ],
+        "path_span": 1.1846864196177649
+      },
+      "decrease": {
+        "patients": 2677,
+        "episodes": 20131,
+        "MAE": {
+          "M1": 8.47094983106375,
+          "M2": 8.604558493728442,
+          "uniform": 8.625021431529506
+        },
+        "M2_minus_M1": [
+          0.13360866252012313,
+          0.10944272012560717,
+          0.15696148713585928
+        ],
+        "uniform_minus_M2": [
+          0.02046293780563935,
+          0.014435134074160102,
+          0.026109553095973178
+        ],
+        "path_span": 1.114004264894932
+      },
+      "stop": {
+        "patients": 1887,
+        "episodes": 3680,
+        "MAE": {
+          "M1": 8.715736256132512,
+          "M2": 8.828107848129559,
+          "uniform": 8.831653938602516
+        },
+        "M2_minus_M1": [
+          0.11237159192387046,
+          0.07621087743081743,
+          0.1493523553761925
+        ],
+        "uniform_minus_M2": [
+          0.0035460904729553494,
+          -0.000799647270574626,
+          0.007999171190572339
+        ],
+        "path_span": 0.3406397125508539
+      }
+    },
+    "MAP": {
+      "all": {
+        "patients": 3120,
+        "episodes": 42898,
+        "MAE": {
+          "M1": 8.11422514047647,
+          "M2": 8.151653347305446,
+          "uniform": 8.151972190327625
+        },
+        "M2_minus_M1": [
+          0.03742820680235321,
+          0.023713417041749424,
+          0.05174200300134713
+        ],
+        "uniform_minus_M2": [
+          0.000318843022179095,
+          -0.0018056337507331617,
+          0.0024220355154531215
+        ],
+        "path_span": 0.5336117797903243
+      },
+      "decrease": {
+        "patients": 2702,
+        "episodes": 20953,
+        "MAE": {
+          "M1": 7.836498744198751,
+          "M2": 7.892688303036958,
+          "uniform": 7.895318101423221
+        },
+        "M2_minus_M1": [
+          0.056189558829707976,
+          0.04054411353772458,
+          0.07232408808081046
+        ],
+        "uniform_minus_M2": [
+          0.002629798386263214,
+          0.00021202756253381653,
+          0.005350753107132121
+        ],
+        "path_span": 0.5191747839612537
+      },
+      "stop": {
+        "patients": 1911,
+        "episodes": 3798,
+        "MAE": {
+          "M1": 8.797974501523605,
+          "M2": 8.840678289788992,
+          "uniform": 8.842526480063537
+        },
+        "M2_minus_M1": [
+          0.0427037882575903,
+          0.01774175444029495,
+          0.06707899778784487
+        ],
+        "uniform_minus_M2": [
+          0.0018481902745465751,
+          -0.00026385939501854166,
+          0.004039989442516262
+        ],
+        "path_span": 0.1878713948777331
+      }
+    },
+    "mean_max_path_weight": 0.5382788071220765
+  },
+  "development_R24_attempts": {
+    "patients": 614,
+    "origins": 826,
+    "new_Brier": 0.24524261273692197,
+    "fold_training_prevalence_Brier": 0.2416025774280687,
+    "new_minus_constant": {
+      "delta": 0.0036400353088532787,
+      "ci": [
+        -0.0036997393955971384,
+        0.011599785064128811
+      ]
+    },
+    "AUROC": 0.5264254546559923,
+    "AUPRC": 0.6172022720714079
+  },
+  "external_D6": {
+    "sites": 11,
+    "patients": 139,
+    "events": 38,
+    "false_alarms": 83,
+    "patients_with_false": 49,
+    "sites_with_false": 5,
+    "top3_sites_share_false": 0.963855421686747,
+    "top3_sites_share_days": 0.8669308023934593
+  },
+  "M5_selection": {
+    "development": {
+      "template_patients": 16,
+      "ordinary_native_rows": 64,
+      "equivalent_rows": 0
+    },
+    "temperature_calibration": {
+      "template_patients": 17,
+      "ordinary_native_rows": 68,
+      "equivalent_rows": 0
+    },
+    "full_fit_temperature": [
+      1.5170125713223257,
+      1.4614629718304468,
+      1.5313137253296971
+    ]
+  },
+  "full_fit_selected_epochs": {
+    "m1_pretraining": [
+      19,
+      34,
+      29
+    ],
+    "m1_adjustment": [
+      2,
+      2,
+      3
+    ],
+    "m2_adjustment": [
+      2,
+      2,
+      2
+    ]
+  }
+}

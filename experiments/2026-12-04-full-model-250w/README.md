@@ -16,3 +16,5 @@
 四项任务的同分母比较、患者级配对差值区间、D6 同负担分析和 R24 停药尝试子组见[基线比较报告](baseline_comparison.md)。MIMIC 预留集及 eICU 已用于既往内部复核。eICU R24 阳性较少，外部判别表现暂无法可靠估计。M5 的机制真值来自模拟器。
 
 [本轮机器可读汇总](scores.json)　[旧 192 维模型及基线的同口径结果](../2026-12-04-model-scaling/baseline_comparison.md)
+
+[M1 至 M5 的检查点诊断与改进对照](module_diagnostics.md)
