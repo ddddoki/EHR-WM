@@ -1,0 +1,3645 @@
+{
+  "protocol": {
+    "reference": {
+      "width": 96,
+      "budget": 35
+    },
+    "candidate": {
+      "width": 192,
+      "budget": 35
+    },
+    "labels": {
+      "M1": "reference with four-path M2",
+      "M2": "larger candidate with four-path M2"
+    },
+    "reused_evaluation_cohorts": true
+  },
+  "trajectory_development": {
+    "chosen_larger": {
+      "width": 192,
+      "budget": 35
+    },
+    "validation_table": [
+      {
+        "width": 96,
+        "budget": 35,
+        "arm": "M1",
+        "validation_MAP": 7.95647416047597,
+        "seed_reports": [
+          {
+            "selected_epoch": 12,
+            "validation": 8.033322891515777,
+            "report": {
+              "all": {
+                "map_mae": 8.736489446444752,
+                "hr_mae": 8.329836861700581,
+                "patients": 66,
+                "events": 827
+              },
+              "increase": {
+                "map_mae": 8.593072260350826,
+                "hr_mae": 8.044577041338181,
+                "patients": 47,
+                "events": 354
+              },
+              "decrease": {
+                "map_mae": 8.910104871129155,
+                "hr_mae": 7.499626027385952,
+                "patients": 60,
+                "events": 406
+              },
+              "stop": {
+                "map_mae": 10.206014759316403,
+                "hr_mae": 7.723900730385742,
+                "patients": 39,
+                "events": 67
+              }
+            }
+          },
+          {
+            "selected_epoch": 3,
+            "validation": 7.91264695524572,
+            "report": {
+              "all": {
+                "map_mae": 8.735213777231124,
+                "hr_mae": 8.470616941565842,
+                "patients": 66,
+                "events": 827
+              },
+              "increase": {
+                "map_mae": 8.58193729292486,
+                "hr_mae": 8.274490543915036,
+                "patients": 47,
+                "events": 354
+              },
+              "decrease": {
+                "map_mae": 8.933013126567491,
+                "hr_mae": 7.63451354695772,
+                "patients": 60,
+                "events": 406
+              },
+              "stop": {
+                "map_mae": 10.45653714099501,
+                "hr_mae": 7.712033640523244,
+                "patients": 39,
+                "events": 67
+              }
+            }
+          },
+          {
+            "selected_epoch": 4,
+            "validation": 7.923452634666415,
+            "report": {
+              "all": {
+                "map_mae": 8.768877451823135,
+                "hr_mae": 8.54888198617386,
+                "patients": 66,
+                "events": 827
+              },
+              "increase": {
+                "map_mae": 8.740933795785768,
+                "hr_mae": 8.273076341814102,
+                "patients": 47,
+                "events": 354
+              },
+              "decrease": {
+                "map_mae": 8.832281672593501,
+                "hr_mae": 7.7314516182176085,
+                "patients": 60,
+                "events": 406
+              },
+              "stop": {
+                "map_mae": 10.400617822699056,
+                "hr_mae": 7.820257704889675,
+                "patients": 39,
+                "events": 67
+              }
+            }
+          }
+        ]
+      },
+      {
+        "width": 96,
+        "budget": 35,
+        "arm": "M2",
+        "validation_MAP": 7.949294296636061,
+        "seed_reports": [
+          {
+            "selected_epoch": 12,
+            "validation": 8.030966987274343,
+            "report": {
+              "all": {
+                "map_mae": 8.732017862893745,
+                "hr_mae": 8.32831953623826,
+                "patients": 66,
+                "events": 827
+              },
+              "increase": {
+                "map_mae": 8.590965321949515,
+                "hr_mae": 8.031723192814736,
+                "patients": 47,
+                "events": 354
+              },
+              "decrease": {
+                "map_mae": 8.912228473335317,
+                "hr_mae": 7.504267106025389,
+                "patients": 60,
+                "events": 406
+              },
+              "stop": {
+                "map_mae": 10.192291588966661,
+                "hr_mae": 7.739387688269983,
+                "patients": 39,
+                "events": 67
+              }
+            }
+          },
+          {
+            "selected_epoch": 3,
+            "validation": 7.9076711390727015,
+            "report": {
+              "all": {
+                "map_mae": 8.73943121197745,
+                "hr_mae": 8.470927523979823,
+                "patients": 66,
+                "events": 827
+              },
+              "increase": {
+                "map_mae": 8.575386222312135,
+                "hr_mae": 8.292089001073283,
+                "patients": 47,
+                "events": 354
+              },
+              "decrease": {
+                "map_mae": 8.943656594748452,
+                "hr_mae": 7.630390635205643,
+                "patients": 60,
+                "events": 406
+              },
+              "stop": {
+                "map_mae": 10.465130418640934,
+                "hr_mae": 7.703358275666196,
+                "patients": 39,
+                "events": 67
+              }
+            }
+          },
+          {
+            "selected_epoch": 4,
+            "validation": 7.909244763561137,
+            "report": {
+              "all": {
+                "map_mae": 8.751453592706358,
+                "hr_mae": 8.543740037022822,
+                "patients": 66,
+                "events": 827
+              },
+              "increase": {
+                "map_mae": 8.701700331257861,
+                "hr_mae": 8.276416881252477,
+                "patients": 47,
+                "events": 354
+              },
+              "decrease": {
+                "map_mae": 8.829282670609775,
+                "hr_mae": 7.727774531662204,
+                "patients": 60,
+                "events": 406
+              },
+              "stop": {
+                "map_mae": 10.39536672260007,
+                "hr_mae": 7.813984843197034,
+                "patients": 39,
+                "events": 67
+              }
+            }
+          }
+        ]
+      },
+      {
+        "width": 96,
+        "budget": 70,
+        "arm": "M1",
+        "validation_MAP": 7.968344747438084,
+        "seed_reports": [
+          {
+            "selected_epoch": 12,
+            "validation": 8.005181886926998,
+            "report": {
+              "all": {
+                "map_mae": 8.721899830869422,
+                "hr_mae": 8.29472142599724,
+                "patients": 66,
+                "events": 827
+              },
+              "increase": {
+                "map_mae": 8.546109470858541,
+                "hr_mae": 8.109450524423726,
+                "patients": 47,
+                "events": 354
+              },
+              "decrease": {
+                "map_mae": 8.897665018705347,
+                "hr_mae": 7.514783738582353,
+                "patients": 60,
+                "events": 406
+              },
+              "stop": {
+                "map_mae": 10.273845303160511,
+                "hr_mae": 7.742116734105299,
+                "patients": 39,
+                "events": 67
+              }
+            }
+          },
+          {
+            "selected_epoch": 13,
+            "validation": 7.963938785543676,
+            "report": {
+              "all": {
+                "map_mae": 8.742750809728863,
+                "hr_mae": 8.39195549460707,
+                "patients": 66,
+                "events": 827
+              },
+              "increase": {
+                "map_mae": 8.576846855485082,
+                "hr_mae": 8.043809160574819,
+                "patients": 47,
+                "events": 354
+              },
+              "decrease": {
+                "map_mae": 8.884951866953125,
+                "hr_mae": 7.682411436903975,
+                "patients": 60,
+                "events": 406
+              },
+              "stop": {
+                "map_mae": 10.485433049487252,
+                "hr_mae": 7.572720181330659,
+                "patients": 39,
+                "events": 67
+              }
+            }
+          },
+          {
+            "selected_epoch": 4,
+            "validation": 7.935913569843578,
+            "report": {
+              "all": {
+                "map_mae": 8.77676126265503,
+                "hr_mae": 8.574203033998332,
+                "patients": 66,
+                "events": 827
+              },
+              "increase": {
+                "map_mae": 8.784348786130677,
+                "hr_mae": 8.330715776973076,
+                "patients": 47,
+                "events": 354
+              },
+              "decrease": {
+                "map_mae": 8.844477299911178,
+                "hr_mae": 7.797038621183426,
+                "patients": 60,
+                "events": 406
+              },
+              "stop": {
+                "map_mae": 10.332115355070329,
+                "hr_mae": 7.847457889817721,
+                "patients": 39,
+                "events": 67
+              }
+            }
+          }
+        ]
+      },
+      {
+        "width": 96,
+        "budget": 70,
+        "arm": "M2",
+        "validation_MAP": 7.957554148051493,
+        "seed_reports": [
+          {
+            "selected_epoch": 12,
+            "validation": 7.999354045686121,
+            "report": {
+              "all": {
+                "map_mae": 8.712991346835297,
+                "hr_mae": 8.298908232170923,
+                "patients": 66,
+                "events": 827
+              },
+              "increase": {
+                "map_mae": 8.548771947928236,
+                "hr_mae": 8.112686032765765,
+                "patients": 47,
+                "events": 354
+              },
+              "decrease": {
+                "map_mae": 8.896168632778634,
+                "hr_mae": 7.520058477787071,
+                "patients": 60,
+                "events": 406
+              },
+              "stop": {
+                "map_mae": 10.25799149519358,
+                "hr_mae": 7.756509057273215,
+                "patients": 39,
+                "events": 67
+              }
+            }
+          },
+          {
+            "selected_epoch": 13,
+            "validation": 7.9551572390124035,
+            "report": {
+              "all": {
+                "map_mae": 8.733728332688303,
+                "hr_mae": 8.396065106723466,
+                "patients": 66,
+                "events": 827
+              },
+              "increase": {
+                "map_mae": 8.556521694362456,
+                "hr_mae": 8.04550577729289,
+                "patients": 47,
+                "events": 354
+              },
+              "decrease": {
+                "map_mae": 8.877517617739834,
+                "hr_mae": 7.682529735672116,
+                "patients": 60,
+                "events": 406
+              },
+              "stop": {
+                "map_mae": 10.484608376535592,
+                "hr_mae": 7.5711308026925135,
+                "patients": 39,
+                "events": 67
+              }
+            }
+          },
+          {
+            "selected_epoch": 4,
+            "validation": 7.918151159455952,
+            "report": {
+              "all": {
+                "map_mae": 8.76345658658136,
+                "hr_mae": 8.562456152400303,
+                "patients": 66,
+                "events": 827
+              },
+              "increase": {
+                "map_mae": 8.746283250468565,
+                "hr_mae": 8.330711291130132,
+                "patients": 47,
+                "events": 354
+              },
+              "decrease": {
+                "map_mae": 8.847885392006408,
+                "hr_mae": 7.78293135013658,
+                "patients": 60,
+                "events": 406
+              },
+              "stop": {
+                "map_mae": 10.325442466419986,
+                "hr_mae": 7.8371995890242445,
+                "patients": 39,
+                "events": 67
+              }
+            }
+          }
+        ]
+      },
+      {
+        "width": 192,
+        "budget": 35,
+        "arm": "M1",
+        "validation_MAP": 7.873327597913927,
+        "seed_reports": [
+          {
+            "selected_epoch": 2,
+            "validation": 7.928122380337537,
+            "report": {
+              "all": {
+                "map_mae": 8.719947406334589,
+                "hr_mae": 8.493231454874385,
+                "patients": 66,
+                "events": 827
+              },
+              "increase": {
+                "map_mae": 8.5810704595755,
+                "hr_mae": 8.466471539341097,
+                "patients": 47,
+                "events": 354
+              },
+              "decrease": {
+                "map_mae": 8.885374649616999,
+                "hr_mae": 7.66658246526424,
+                "patients": 60,
+                "events": 406
+              },
+              "stop": {
+                "map_mae": 10.315282231212679,
+                "hr_mae": 7.694814909319595,
+                "patients": 39,
+                "events": 67
+              }
+            }
+          },
+          {
+            "selected_epoch": 3,
+            "validation": 7.780642303983659,
+            "report": {
+              "all": {
+                "map_mae": 8.69805180075253,
+                "hr_mae": 8.415999655747772,
+                "patients": 66,
+                "events": 827
+              },
+              "increase": {
+                "map_mae": 8.47244272647569,
+                "hr_mae": 8.316013743704966,
+                "patients": 47,
+                "events": 354
+              },
+              "decrease": {
+                "map_mae": 8.832084044774765,
+                "hr_mae": 7.626096360307135,
+                "patients": 60,
+                "events": 406
+              },
+              "stop": {
+                "map_mae": 10.305321205222706,
+                "hr_mae": 7.678959491008367,
+                "patients": 39,
+                "events": 67
+              }
+            }
+          },
+          {
+            "selected_epoch": 3,
+            "validation": 7.9112181094205845,
+            "report": {
+              "all": {
+                "map_mae": 8.651921901500291,
+                "hr_mae": 8.42961115016032,
+                "patients": 66,
+                "events": 827
+              },
+              "increase": {
+                "map_mae": 8.523061206121405,
+                "hr_mae": 8.242847916204001,
+                "patients": 47,
+                "events": 354
+              },
+              "decrease": {
+                "map_mae": 8.742302965436394,
+                "hr_mae": 7.718885438483399,
+                "patients": 60,
+                "events": 406
+              },
+              "stop": {
+                "map_mae": 10.307376452236094,
+                "hr_mae": 7.529265194265254,
+                "patients": 39,
+                "events": 67
+              }
+            }
+          }
+        ]
+      },
+      {
+        "width": 192,
+        "budget": 35,
+        "arm": "M2",
+        "validation_MAP": 7.866647373212221,
+        "seed_reports": [
+          {
+            "selected_epoch": 2,
+            "validation": 7.917120002407625,
+            "report": {
+              "all": {
+                "map_mae": 8.731099426889118,
+                "hr_mae": 8.499208201870053,
+                "patients": 66,
+                "events": 827
+              },
+              "increase": {
+                "map_mae": 8.586980153449137,
+                "hr_mae": 8.492809778669125,
+                "patients": 47,
+                "events": 354
+              },
+              "decrease": {
+                "map_mae": 8.903538696115424,
+                "hr_mae": 7.663832697227001,
+                "patients": 60,
+                "events": 406
+              },
+              "stop": {
+                "map_mae": 10.322518339116348,
+                "hr_mae": 7.695643717814716,
+                "patients": 39,
+                "events": 67
+              }
+            }
+          },
+          {
+            "selected_epoch": 3,
+            "validation": 7.7761389411803465,
+            "report": {
+              "all": {
+                "map_mae": 8.701802910789565,
+                "hr_mae": 8.414338917614108,
+                "patients": 66,
+                "events": 827
+              },
+              "increase": {
+                "map_mae": 8.472190534921054,
+                "hr_mae": 8.322106173024467,
+                "patients": 47,
+                "events": 354
+              },
+              "decrease": {
+                "map_mae": 8.837972342418869,
+                "hr_mae": 7.619067480169778,
+                "patients": 60,
+                "events": 406
+              },
+              "stop": {
+                "map_mae": 10.305947022713147,
+                "hr_mae": 7.671218090689083,
+                "patients": 39,
+                "events": 67
+              }
+            }
+          },
+          {
+            "selected_epoch": 3,
+            "validation": 7.90668317604869,
+            "report": {
+              "all": {
+                "map_mae": 8.650932336253717,
+                "hr_mae": 8.434203342824114,
+                "patients": 66,
+                "events": 827
+              },
+              "increase": {
+                "map_mae": 8.517456734922726,
+                "hr_mae": 8.25903052198056,
+                "patients": 47,
+                "events": 354
+              },
+              "decrease": {
+                "map_mae": 8.743559012963232,
+                "hr_mae": 7.716871924691503,
+                "patients": 60,
+                "events": 406
+              },
+              "stop": {
+                "map_mae": 10.306963480894384,
+                "hr_mae": 7.530726179200363,
+                "patients": 39,
+                "events": 67
+              }
+            }
+          }
+        ]
+      },
+      {
+        "width": 192,
+        "budget": 70,
+        "arm": "M1",
+        "validation_MAP": 7.873327597913927,
+        "seed_reports": [
+          {
+            "selected_epoch": 2,
+            "validation": 7.928122380337537,
+            "report": {
+              "all": {
+                "map_mae": 8.719947406334589,
+                "hr_mae": 8.493231454874385,
+                "patients": 66,
+                "events": 827
+              },
+              "increase": {
+                "map_mae": 8.5810704595755,
+                "hr_mae": 8.466471539341097,
+                "patients": 47,
+                "events": 354
+              },
+              "decrease": {
+                "map_mae": 8.885374649616999,
+                "hr_mae": 7.66658246526424,
+                "patients": 60,
+                "events": 406
+              },
+              "stop": {
+                "map_mae": 10.315282231212679,
+                "hr_mae": 7.694814909319595,
+                "patients": 39,
+                "events": 67
+              }
+            }
+          },
+          {
+            "selected_epoch": 3,
+            "validation": 7.780642303983659,
+            "report": {
+              "all": {
+                "map_mae": 8.69805180075253,
+                "hr_mae": 8.415999655747772,
+                "patients": 66,
+                "events": 827
+              },
+              "increase": {
+                "map_mae": 8.47244272647569,
+                "hr_mae": 8.316013743704966,
+                "patients": 47,
+                "events": 354
+              },
+              "decrease": {
+                "map_mae": 8.832084044774765,
+                "hr_mae": 7.626096360307135,
+                "patients": 60,
+                "events": 406
+              },
+              "stop": {
+                "map_mae": 10.305321205222706,
+                "hr_mae": 7.678959491008367,
+                "patients": 39,
+                "events": 67
+              }
+            }
+          },
+          {
+            "selected_epoch": 3,
+            "validation": 7.9112181094205845,
+            "report": {
+              "all": {
+                "map_mae": 8.651921901500291,
+                "hr_mae": 8.42961115016032,
+                "patients": 66,
+                "events": 827
+              },
+              "increase": {
+                "map_mae": 8.523061206121405,
+                "hr_mae": 8.242847916204001,
+                "patients": 47,
+                "events": 354
+              },
+              "decrease": {
+                "map_mae": 8.742302965436394,
+                "hr_mae": 7.718885438483399,
+                "patients": 60,
+                "events": 406
+              },
+              "stop": {
+                "map_mae": 10.307376452236094,
+                "hr_mae": 7.529265194265254,
+                "patients": 39,
+                "events": 67
+              }
+            }
+          }
+        ]
+      },
+      {
+        "width": 192,
+        "budget": 70,
+        "arm": "M2",
+        "validation_MAP": 7.866647373212221,
+        "seed_reports": [
+          {
+            "selected_epoch": 2,
+            "validation": 7.917120002407625,
+            "report": {
+              "all": {
+                "map_mae": 8.731099426889118,
+                "hr_mae": 8.499208201870053,
+                "patients": 66,
+                "events": 827
+              },
+              "increase": {
+                "map_mae": 8.586980153449137,
+                "hr_mae": 8.492809778669125,
+                "patients": 47,
+                "events": 354
+              },
+              "decrease": {
+                "map_mae": 8.903538696115424,
+                "hr_mae": 7.663832697227001,
+                "patients": 60,
+                "events": 406
+              },
+              "stop": {
+                "map_mae": 10.322518339116348,
+                "hr_mae": 7.695643717814716,
+                "patients": 39,
+                "events": 67
+              }
+            }
+          },
+          {
+            "selected_epoch": 3,
+            "validation": 7.7761389411803465,
+            "report": {
+              "all": {
+                "map_mae": 8.701802910789565,
+                "hr_mae": 8.414338917614108,
+                "patients": 66,
+                "events": 827
+              },
+              "increase": {
+                "map_mae": 8.472190534921054,
+                "hr_mae": 8.322106173024467,
+                "patients": 47,
+                "events": 354
+              },
+              "decrease": {
+                "map_mae": 8.837972342418869,
+                "hr_mae": 7.619067480169778,
+                "patients": 60,
+                "events": 406
+              },
+              "stop": {
+                "map_mae": 10.305947022713147,
+                "hr_mae": 7.671218090689083,
+                "patients": 39,
+                "events": 67
+              }
+            }
+          },
+          {
+            "selected_epoch": 3,
+            "validation": 7.90668317604869,
+            "report": {
+              "all": {
+                "map_mae": 8.650932336253717,
+                "hr_mae": 8.434203342824114,
+                "patients": 66,
+                "events": 827
+              },
+              "increase": {
+                "map_mae": 8.517456734922726,
+                "hr_mae": 8.25903052198056,
+                "patients": 47,
+                "events": 354
+              },
+              "decrease": {
+                "map_mae": 8.743559012963232,
+                "hr_mae": 7.716871924691503,
+                "patients": 60,
+                "events": 406
+              },
+              "stop": {
+                "map_mae": 10.306963480894384,
+                "hr_mae": 7.530726179200363,
+                "patients": 39,
+                "events": 67
+              }
+            }
+          }
+        ]
+      },
+      {
+        "width": 256,
+        "budget": 35,
+        "arm": "M1",
+        "validation_MAP": 7.90376340996928,
+        "seed_reports": [
+          {
+            "selected_epoch": 2,
+            "validation": 7.953465932426116,
+            "report": {
+              "all": {
+                "map_mae": 8.787319240994112,
+                "hr_mae": 8.373031104816622,
+                "patients": 66,
+                "events": 827
+              },
+              "increase": {
+                "map_mae": 8.713491495308254,
+                "hr_mae": 8.184863754414184,
+                "patients": 47,
+                "events": 354
+              },
+              "decrease": {
+                "map_mae": 8.923450120442586,
+                "hr_mae": 7.670335516451152,
+                "patients": 60,
+                "events": 406
+              },
+              "stop": {
+                "map_mae": 10.372164263429806,
+                "hr_mae": 7.633593156704537,
+                "patients": 39,
+                "events": 67
+              }
+            }
+          },
+          {
+            "selected_epoch": 3,
+            "validation": 7.848037164900093,
+            "report": {
+              "all": {
+                "map_mae": 8.68294817933072,
+                "hr_mae": 8.408757046057739,
+                "patients": 66,
+                "events": 827
+              },
+              "increase": {
+                "map_mae": 8.480734998627815,
+                "hr_mae": 8.168026134642282,
+                "patients": 47,
+                "events": 354
+              },
+              "decrease": {
+                "map_mae": 8.82611980161785,
+                "hr_mae": 7.689312122448962,
+                "patients": 60,
+                "events": 406
+              },
+              "stop": {
+                "map_mae": 10.367879229223627,
+                "hr_mae": 7.633678588704168,
+                "patients": 39,
+                "events": 67
+              }
+            }
+          },
+          {
+            "selected_epoch": 3,
+            "validation": 7.909787132581632,
+            "report": {
+              "all": {
+                "map_mae": 8.673212115513897,
+                "hr_mae": 8.409167977094949,
+                "patients": 66,
+                "events": 827
+              },
+              "increase": {
+                "map_mae": 8.451428815565388,
+                "hr_mae": 8.158796527830752,
+                "patients": 47,
+                "events": 354
+              },
+              "decrease": {
+                "map_mae": 8.85569119287969,
+                "hr_mae": 7.64544008027326,
+                "patients": 60,
+                "events": 406
+              },
+              "stop": {
+                "map_mae": 10.27128972207379,
+                "hr_mae": 7.563859390397359,
+                "patients": 39,
+                "events": 67
+              }
+            }
+          }
+        ]
+      },
+      {
+        "width": 256,
+        "budget": 35,
+        "arm": "M2",
+        "validation_MAP": 7.8990780376127505,
+        "seed_reports": [
+          {
+            "selected_epoch": 2,
+            "validation": 7.9465520968672685,
+            "report": {
+              "all": {
+                "map_mae": 8.79009020592038,
+                "hr_mae": 8.375077834011208,
+                "patients": 66,
+                "events": 827
+              },
+              "increase": {
+                "map_mae": 8.717842522043103,
+                "hr_mae": 8.196125953459624,
+                "patients": 47,
+                "events": 354
+              },
+              "decrease": {
+                "map_mae": 8.927482884977849,
+                "hr_mae": 7.667906228284274,
+                "patients": 60,
+                "events": 406
+              },
+              "stop": {
+                "map_mae": 10.376331506172816,
+                "hr_mae": 7.635484329248088,
+                "patients": 39,
+                "events": 67
+              }
+            }
+          },
+          {
+            "selected_epoch": 3,
+            "validation": 7.8459476153801635,
+            "report": {
+              "all": {
+                "map_mae": 8.680238412585982,
+                "hr_mae": 8.40950556305961,
+                "patients": 66,
+                "events": 827
+              },
+              "increase": {
+                "map_mae": 8.476245274429594,
+                "hr_mae": 8.18934191831724,
+                "patients": 47,
+                "events": 354
+              },
+              "decrease": {
+                "map_mae": 8.824049731153128,
+                "hr_mae": 7.673409577069485,
+                "patients": 60,
+                "events": 406
+              },
+              "stop": {
+                "map_mae": 10.36113144429321,
+                "hr_mae": 7.617552499689609,
+                "patients": 39,
+                "events": 67
+              }
+            }
+          },
+          {
+            "selected_epoch": 3,
+            "validation": 7.904734400590821,
+            "report": {
+              "all": {
+                "map_mae": 8.677287794443334,
+                "hr_mae": 8.413875748732197,
+                "patients": 66,
+                "events": 827
+              },
+              "increase": {
+                "map_mae": 8.454942593335032,
+                "hr_mae": 8.169009509054408,
+                "patients": 47,
+                "events": 354
+              },
+              "decrease": {
+                "map_mae": 8.859983635503426,
+                "hr_mae": 7.650527054518241,
+                "patients": 60,
+                "events": 406
+              },
+              "stop": {
+                "map_mae": 10.272236806459913,
+                "hr_mae": 7.560798772074221,
+                "patients": 39,
+                "events": 67
+              }
+            }
+          }
+        ]
+      },
+      {
+        "width": 256,
+        "budget": 70,
+        "arm": "M1",
+        "validation_MAP": 7.90376340996928,
+        "seed_reports": [
+          {
+            "selected_epoch": 2,
+            "validation": 7.953465932426116,
+            "report": {
+              "all": {
+                "map_mae": 8.787319240994112,
+                "hr_mae": 8.373031104816622,
+                "patients": 66,
+                "events": 827
+              },
+              "increase": {
+                "map_mae": 8.713491495308254,
+                "hr_mae": 8.184863754414184,
+                "patients": 47,
+                "events": 354
+              },
+              "decrease": {
+                "map_mae": 8.923450120442586,
+                "hr_mae": 7.670335516451152,
+                "patients": 60,
+                "events": 406
+              },
+              "stop": {
+                "map_mae": 10.372164263429806,
+                "hr_mae": 7.633593156704537,
+                "patients": 39,
+                "events": 67
+              }
+            }
+          },
+          {
+            "selected_epoch": 3,
+            "validation": 7.848037164900093,
+            "report": {
+              "all": {
+                "map_mae": 8.68294817933072,
+                "hr_mae": 8.408757046057739,
+                "patients": 66,
+                "events": 827
+              },
+              "increase": {
+                "map_mae": 8.480734998627815,
+                "hr_mae": 8.168026134642282,
+                "patients": 47,
+                "events": 354
+              },
+              "decrease": {
+                "map_mae": 8.82611980161785,
+                "hr_mae": 7.689312122448962,
+                "patients": 60,
+                "events": 406
+              },
+              "stop": {
+                "map_mae": 10.367879229223627,
+                "hr_mae": 7.633678588704168,
+                "patients": 39,
+                "events": 67
+              }
+            }
+          },
+          {
+            "selected_epoch": 3,
+            "validation": 7.909787132581632,
+            "report": {
+              "all": {
+                "map_mae": 8.673212115513897,
+                "hr_mae": 8.409167977094949,
+                "patients": 66,
+                "events": 827
+              },
+              "increase": {
+                "map_mae": 8.451428815565388,
+                "hr_mae": 8.158796527830752,
+                "patients": 47,
+                "events": 354
+              },
+              "decrease": {
+                "map_mae": 8.85569119287969,
+                "hr_mae": 7.64544008027326,
+                "patients": 60,
+                "events": 406
+              },
+              "stop": {
+                "map_mae": 10.27128972207379,
+                "hr_mae": 7.563859390397359,
+                "patients": 39,
+                "events": 67
+              }
+            }
+          }
+        ]
+      },
+      {
+        "width": 256,
+        "budget": 70,
+        "arm": "M2",
+        "validation_MAP": 7.8990780376127505,
+        "seed_reports": [
+          {
+            "selected_epoch": 2,
+            "validation": 7.9465520968672685,
+            "report": {
+              "all": {
+                "map_mae": 8.79009020592038,
+                "hr_mae": 8.375077834011208,
+                "patients": 66,
+                "events": 827
+              },
+              "increase": {
+                "map_mae": 8.717842522043103,
+                "hr_mae": 8.196125953459624,
+                "patients": 47,
+                "events": 354
+              },
+              "decrease": {
+                "map_mae": 8.927482884977849,
+                "hr_mae": 7.667906228284274,
+                "patients": 60,
+                "events": 406
+              },
+              "stop": {
+                "map_mae": 10.376331506172816,
+                "hr_mae": 7.635484329248088,
+                "patients": 39,
+                "events": 67
+              }
+            }
+          },
+          {
+            "selected_epoch": 3,
+            "validation": 7.8459476153801635,
+            "report": {
+              "all": {
+                "map_mae": 8.680238412585982,
+                "hr_mae": 8.40950556305961,
+                "patients": 66,
+                "events": 827
+              },
+              "increase": {
+                "map_mae": 8.476245274429594,
+                "hr_mae": 8.18934191831724,
+                "patients": 47,
+                "events": 354
+              },
+              "decrease": {
+                "map_mae": 8.824049731153128,
+                "hr_mae": 7.673409577069485,
+                "patients": 60,
+                "events": 406
+              },
+              "stop": {
+                "map_mae": 10.36113144429321,
+                "hr_mae": 7.617552499689609,
+                "patients": 39,
+                "events": 67
+              }
+            }
+          },
+          {
+            "selected_epoch": 3,
+            "validation": 7.904734400590821,
+            "report": {
+              "all": {
+                "map_mae": 8.677287794443334,
+                "hr_mae": 8.413875748732197,
+                "patients": 66,
+                "events": 827
+              },
+              "increase": {
+                "map_mae": 8.454942593335032,
+                "hr_mae": 8.169009509054408,
+                "patients": 47,
+                "events": 354
+              },
+              "decrease": {
+                "map_mae": 8.859983635503426,
+                "hr_mae": 7.650527054518241,
+                "patients": 60,
+                "events": 406
+              },
+              "stop": {
+                "map_mae": 10.272236806459913,
+                "hr_mae": 7.560798772074221,
+                "patients": 39,
+                "events": 67
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "paired_MAP_differences_vs_96_35": {
+      "w96_b35": {
+        "all": {
+          "patients": 66,
+          "origins": 827,
+          "delta": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "increase": {
+          "patients": 47,
+          "origins": 354,
+          "delta": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "decrease": {
+          "patients": 60,
+          "origins": 406,
+          "delta": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "stop": {
+          "patients": 39,
+          "origins": 67,
+          "delta": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "w96_b70": {
+        "all": {
+          "patients": 66,
+          "origins": 827,
+          "delta": -0.0042420923709869385,
+          "ci": [
+            -0.05009163776412606,
+            0.04145609689876428
+          ]
+        },
+        "increase": {
+          "patients": 47,
+          "origins": 354,
+          "delta": -0.005491693504154682,
+          "ci": [
+            -0.08624272085726262,
+            0.07676525861024856
+          ]
+        },
+        "decrease": {
+          "patients": 60,
+          "origins": 406,
+          "delta": -0.021198701113462448,
+          "ci": [
+            -0.08516301400959492,
+            0.03872010689228773
+          ]
+        },
+        "stop": {
+          "patients": 39,
+          "origins": 67,
+          "delta": 0.005084714852273464,
+          "ci": [
+            -0.08100224118679762,
+            0.09092459026724098
+          ]
+        }
+      },
+      "w192_b35": {
+        "all": {
+          "patients": 66,
+          "origins": 827,
+          "delta": -0.046355877071619034,
+          "ci": [
+            -0.1396298412233591,
+            0.04299409892410029
+          ]
+        },
+        "increase": {
+          "patients": 47,
+          "origins": 354,
+          "delta": -0.09714145213365555,
+          "ci": [
+            -0.21460810527205468,
+            0.011519439495168534
+          ]
+        },
+        "decrease": {
+          "patients": 60,
+          "origins": 406,
+          "delta": -0.06669917702674866,
+          "ci": [
+            -0.17815851643681527,
+            0.040808966103941184
+          ]
+        },
+        "stop": {
+          "patients": 39,
+          "origins": 67,
+          "delta": -0.039119720458984375,
+          "ci": [
+            -0.18735890574753283,
+            0.10735078472644086
+          ]
+        }
+      },
+      "w192_b70": {
+        "all": {
+          "patients": 66,
+          "origins": 827,
+          "delta": -0.046355877071619034,
+          "ci": [
+            -0.1396298412233591,
+            0.04299409892410029
+          ]
+        },
+        "increase": {
+          "patients": 47,
+          "origins": 354,
+          "delta": -0.09714145213365555,
+          "ci": [
+            -0.21460810527205468,
+            0.011519439495168534
+          ]
+        },
+        "decrease": {
+          "patients": 60,
+          "origins": 406,
+          "delta": -0.06669917702674866,
+          "ci": [
+            -0.17815851643681527,
+            0.040808966103941184
+          ]
+        },
+        "stop": {
+          "patients": 39,
+          "origins": 67,
+          "delta": -0.039119720458984375,
+          "ci": [
+            -0.18735890574753283,
+            0.10735078472644086
+          ]
+        }
+      },
+      "w256_b35": {
+        "all": {
+          "patients": 66,
+          "origins": 827,
+          "delta": -0.025095341727137566,
+          "ci": [
+            -0.12227929774671793,
+            0.07061478048563
+          ]
+        },
+        "increase": {
+          "patients": 47,
+          "origins": 354,
+          "delta": -0.07300705462694168,
+          "ci": [
+            -0.23234438374638558,
+            0.07950181551277616
+          ]
+        },
+        "decrease": {
+          "patients": 60,
+          "origins": 406,
+          "delta": -0.024550525471568108,
+          "ci": [
+            -0.13747335337102412,
+            0.08432770185172556
+          ]
+        },
+        "stop": {
+          "patients": 39,
+          "origins": 67,
+          "delta": -0.014362865127623081,
+          "ci": [
+            -0.15426679886877537,
+            0.11273432020097969
+          ]
+        }
+      },
+      "w256_b70": {
+        "all": {
+          "patients": 66,
+          "origins": 827,
+          "delta": -0.025095341727137566,
+          "ci": [
+            -0.12227929774671793,
+            0.07061478048563
+          ]
+        },
+        "increase": {
+          "patients": 47,
+          "origins": 354,
+          "delta": -0.07300705462694168,
+          "ci": [
+            -0.23234438374638558,
+            0.07950181551277616
+          ]
+        },
+        "decrease": {
+          "patients": 60,
+          "origins": 406,
+          "delta": -0.024550525471568108,
+          "ci": [
+            -0.13747335337102412,
+            0.08432770185172556
+          ]
+        },
+        "stop": {
+          "patients": 39,
+          "origins": 67,
+          "delta": -0.014362865127623081,
+          "ci": [
+            -0.15426679886877537,
+            0.11273432020097969
+          ]
+        }
+      }
+    }
+  },
+  "mechanism": {
+    "mechanism_original_32": {
+      "train_patients": 91,
+      "parameters": 11324,
+      "selected_epochs": [
+        3,
+        4,
+        7
+      ],
+      "results": {
+        "equivalent_native": {
+          "AUROC": 0.5,
+          "statistics_AUROC": 0.5,
+          "high_conf80": 0.0,
+          "paired_order": 0.5
+        },
+        "feedback_native": {
+          "AUROC": 0.562130177514793,
+          "statistics_AUROC": 0.6163091715976331,
+          "high_conf80": 0.0,
+          "paired_order": 0.7980769230769232
+        },
+        "lag_shift_native": {
+          "AUROC": 0.5569526627218935,
+          "statistics_AUROC": 0.6112241124260356,
+          "high_conf80": 0.0,
+          "paired_order": 0.7884615384615385
+        },
+        "ordinary_30": {
+          "AUROC": 0.6633690828402369,
+          "statistics_AUROC": 0.647651627218935,
+          "high_conf80": 0.0,
+          "paired_order": 0.9230769230769231
+        },
+        "ordinary_60": {
+          "AUROC": 0.6032729289940828,
+          "statistics_AUROC": 0.6529215976331361,
+          "high_conf80": 0.0,
+          "paired_order": 0.9615384615384616
+        },
+        "ordinary_native": {
+          "AUROC": 0.5620377218934911,
+          "statistics_AUROC": 0.618435650887574,
+          "high_conf80": 0.0,
+          "paired_order": 0.8173076923076925
+        }
+      }
+    },
+    "mechanism_original_64": {
+      "train_patients": 91,
+      "parameters": 53276,
+      "selected_epochs": [
+        3,
+        4,
+        7
+      ],
+      "results": {
+        "equivalent_native": {
+          "AUROC": 0.5,
+          "statistics_AUROC": 0.5,
+          "high_conf80": 0.0,
+          "paired_order": 0.5
+        },
+        "feedback_native": {
+          "AUROC": 0.5611131656804734,
+          "statistics_AUROC": 0.6163091715976331,
+          "high_conf80": 0.0,
+          "paired_order": 0.7980769230769231
+        },
+        "lag_shift_native": {
+          "AUROC": 0.5569526627218935,
+          "statistics_AUROC": 0.6112241124260356,
+          "high_conf80": 0.0,
+          "paired_order": 0.7884615384615385
+        },
+        "ordinary_30": {
+          "AUROC": 0.6549556213017753,
+          "statistics_AUROC": 0.647651627218935,
+          "high_conf80": 0.0,
+          "paired_order": 0.9230769230769231
+        },
+        "ordinary_60": {
+          "AUROC": 0.6012389053254439,
+          "statistics_AUROC": 0.6529215976331361,
+          "high_conf80": 0.009615384615384616,
+          "paired_order": 0.9519230769230769
+        },
+        "ordinary_native": {
+          "AUROC": 0.5631471893491125,
+          "statistics_AUROC": 0.618435650887574,
+          "high_conf80": 0.0,
+          "paired_order": 0.8076923076923078
+        }
+      }
+    },
+    "mechanism_expanded_32": {
+      "train_patients": 1274,
+      "parameters": 11324,
+      "selected_epochs": [
+        43,
+        48,
+        45
+      ],
+      "results": {
+        "equivalent_native": {
+          "AUROC": 0.5,
+          "statistics_AUROC": 0.5,
+          "high_conf80": 0.009615384615384616,
+          "paired_order": 0.5
+        },
+        "feedback_native": {
+          "AUROC": 0.6391457100591716,
+          "statistics_AUROC": 0.6267566568047338,
+          "high_conf80": 0.02403846153846154,
+          "paired_order": 0.9134615384615385
+        },
+        "lag_shift_native": {
+          "AUROC": 0.6314718934911243,
+          "statistics_AUROC": 0.6177884615384617,
+          "high_conf80": 0.019230769230769232,
+          "paired_order": 0.9134615384615385
+        },
+        "ordinary_30": {
+          "AUROC": 0.7184726331360948,
+          "statistics_AUROC": 0.7351146449704142,
+          "high_conf80": 0.06730769230769232,
+          "paired_order": 1.0
+        },
+        "ordinary_60": {
+          "AUROC": 0.6630917159763315,
+          "statistics_AUROC": 0.6527366863905326,
+          "high_conf80": 0.03365384615384616,
+          "paired_order": 0.9326923076923077
+        },
+        "ordinary_native": {
+          "AUROC": 0.6412721893491125,
+          "statistics_AUROC": 0.6241678994082841,
+          "high_conf80": 0.019230769230769232,
+          "paired_order": 0.9230769230769231
+        }
+      }
+    },
+    "mechanism_expanded_64": {
+      "train_patients": 1274,
+      "parameters": 53276,
+      "selected_epochs": [
+        43,
+        49,
+        40
+      ],
+      "results": {
+        "equivalent_native": {
+          "AUROC": 0.5,
+          "statistics_AUROC": 0.5,
+          "high_conf80": 0.028846153846153848,
+          "paired_order": 0.5
+        },
+        "feedback_native": {
+          "AUROC": 0.6518121301775148,
+          "statistics_AUROC": 0.6267566568047338,
+          "high_conf80": 0.038461538461538464,
+          "paired_order": 0.9230769230769231
+        },
+        "lag_shift_native": {
+          "AUROC": 0.6455251479289942,
+          "statistics_AUROC": 0.6177884615384617,
+          "high_conf80": 0.028846153846153848,
+          "paired_order": 0.9326923076923077
+        },
+        "ordinary_30": {
+          "AUROC": 0.7213387573964498,
+          "statistics_AUROC": 0.7351146449704142,
+          "high_conf80": 0.10576923076923078,
+          "paired_order": 1.0
+        },
+        "ordinary_60": {
+          "AUROC": 0.6682692307692307,
+          "statistics_AUROC": 0.6527366863905326,
+          "high_conf80": 0.04326923076923077,
+          "paired_order": 0.9423076923076923
+        },
+        "ordinary_native": {
+          "AUROC": 0.6509800295857988,
+          "statistics_AUROC": 0.6241678994082841,
+          "high_conf80": 0.03365384615384616,
+          "paired_order": 0.9423076923076923
+        }
+      }
+    }
+  },
+  "reserved": {
+    "R24": {
+      "patients": 1937,
+      "episodes": 2682,
+      "positives": 812,
+      "metrics": {
+        "clinical": {
+          "Brier": 0.20885612635163675,
+          "AUPRC": 0.4084391131679634,
+          "calibration": {
+            "calibration_in_the_large_logit_intercept": 0.2113431261155634,
+            "joint_intercept": -0.17637359353646365,
+            "slope": 0.5488970321272496
+          }
+        },
+        "M1": {
+          "Brier": 0.20590129428026777,
+          "AUPRC": 0.4054996597920354,
+          "calibration": {
+            "calibration_in_the_large_logit_intercept": 0.16835810989260563,
+            "joint_intercept": 0.14491219473318995,
+            "slope": 0.9723448099812995
+          }
+        },
+        "M2": {
+          "Brier": 0.20848822502738742,
+          "AUPRC": 0.4007761147858958,
+          "calibration": {
+            "calibration_in_the_large_logit_intercept": 0.15587409585727954,
+            "joint_intercept": 0.10791137339602963,
+            "slope": 0.9445695281436578
+          }
+        },
+        "M2_minus_clinical": {
+          "delta": -0.00036790132424933383,
+          "ci": [
+            -0.0053904000449899025,
+            0.004748933233321151
+          ]
+        },
+        "M2_minus_M1": {
+          "delta": 0.0025869307498871366,
+          "ci": [
+            0.0005897718882469059,
+            0.004669104547228614
+          ]
+        }
+      }
+    },
+    "D6": {
+      "patients": 13911,
+      "events": 3157,
+      "days": 14331.017106481482,
+      "metrics": {
+        "M1": {
+          "early": 161,
+          "detected": 482,
+          "false": 1639,
+          "false_per_100_days": 11.436731865030922,
+          "ambiguous": 409,
+          "Brier": 0.07760412923388009,
+          "AUPRC": 0.35069206888565235,
+          "median_lead_h_detected": 1.1499999999999986,
+          "scored_origins": 347967
+        },
+        "M2": {
+          "early": 185,
+          "detected": 524,
+          "false": 1768,
+          "false_per_100_days": 12.336877326037015,
+          "ambiguous": 441,
+          "Brier": 0.07762948586312443,
+          "AUPRC": 0.3509793932790836,
+          "median_lead_h_detected": 1.2373611111111096,
+          "scored_origins": 347967
+        },
+        "delta": 0.007602153943617358,
+        "ci": [
+          0.0025304666344342108,
+          0.01273381147104963
+        ]
+      }
+    },
+    "trajectory": {
+      "episodes": 23060,
+      "patients": 1709,
+      "late_HR_MAP_delta": [
+        -0.009558795783448091,
+        -0.012604337605876021
+      ],
+      "late_HR_MAP_ci": [
+        [
+          -0.03405774920819602,
+          0.016597320634891142
+        ],
+        [
+          -0.03606288501037474,
+          0.009087774212023692
+        ]
+      ],
+      "M1": {
+        "all": {
+          "HR": {
+            "0.5": [
+              7.943004060613058,
+              0.8545451200801514,
+              26.282721408977682,
+              773,
+              2861
+            ],
+            "1.0": [
+              7.100110945515282,
+              0.9135506027962527,
+              30.810996891963118,
+              1664,
+              18508
+            ],
+            "1.5": [
+              7.999194842750952,
+              0.9174162659682097,
+              35.71512639661655,
+              831,
+              3627
+            ],
+            "2.0": [
+              7.877644424290319,
+              0.923128881332547,
+              36.43976493850972,
+              1671,
+              19213
+            ],
+            "2.5": [
+              8.956287799143674,
+              0.9202194348656366,
+              39.881478190227845,
+              828,
+              3650
+            ],
+            "3.0": [
+              8.507558374661023,
+              0.9199544869790927,
+              38.926718047360836,
+              1668,
+              19145
+            ],
+            "3.5": [
+              9.288717783549004,
+              0.9227995622815707,
+              41.42062378723822,
+              815,
+              3635
+            ],
+            "4.0": [
+              8.887751108606027,
+              0.9206662268557507,
+              39.791544949439604,
+              1658,
+              19033
+            ]
+          },
+          "MAP": {
+            "0.5": [
+              8.649320788448255,
+              0.781455419782879,
+              24.5300962501289,
+              807,
+              3120
+            ],
+            "1.0": [
+              7.1757540601201395,
+              0.8960956543749685,
+              29.049560470113896,
+              1667,
+              18701
+            ],
+            "1.5": [
+              8.24592607582505,
+              0.8872247605974181,
+              34.1171660497388,
+              863,
+              3885
+            ],
+            "2.0": [
+              7.698619290748898,
+              0.9206715962819659,
+              34.933426809030266,
+              1684,
+              19755
+            ],
+            "2.5": [
+              8.323698675791974,
+              0.9252962229190957,
+              38.38181438871371,
+              851,
+              3887
+            ],
+            "3.0": [
+              7.764725323024967,
+              0.9329019338297425,
+              37.37033445903397,
+              1679,
+              19643
+            ],
+            "3.5": [
+              8.567804488370808,
+              0.9259038840214371,
+              39.85675940573042,
+              838,
+              3850
+            ],
+            "4.0": [
+              8.025994978888198,
+              0.9370215821453411,
+              38.27044028806568,
+              1664,
+              19536
+            ]
+          }
+        },
+        "increase": {
+          "HR": {
+            "0.5": [
+              8.543812780393726,
+              0.8338929897263231,
+              27.366399543838547,
+              540,
+              1342
+            ],
+            "1.0": [
+              7.505943083086787,
+              0.9020991151466389,
+              31.13442136942067,
+              1346,
+              7776
+            ],
+            "1.5": [
+              8.534945616997991,
+              0.9007774429673211,
+              35.916340355073224,
+              570,
+              1624
+            ],
+            "2.0": [
+              8.193389495018705,
+              0.9183581267534547,
+              36.7595906449707,
+              1360,
+              8051
+            ],
+            "2.5": [
+              9.160932183776628,
+              0.9160124799140937,
+              40.13230820433389,
+              565,
+              1617
+            ],
+            "3.0": [
+              8.793601226604075,
+              0.9149609257110239,
+              39.246433702409455,
+              1352,
+              8018
+            ],
+            "3.5": [
+              9.446429341661203,
+              0.9152002311819345,
+              41.931664943552214,
+              565,
+              1600
+            ],
+            "4.0": [
+              9.150448095868398,
+              0.9156252293806033,
+              40.05740633183942,
+              1340,
+              7963
+            ]
+          },
+          "MAP": {
+            "0.5": [
+              8.94336705231344,
+              0.7770804000411543,
+              25.326698915944956,
+              565,
+              1425
+            ],
+            "1.0": [
+              7.307895589435965,
+              0.8929056683117538,
+              29.205586488905425,
+              1344,
+              7830
+            ],
+            "1.5": [
+              8.165497647807937,
+              0.8938108904983904,
+              34.33193169056386,
+              600,
+              1729
+            ],
+            "2.0": [
+              7.390759601144512,
+              0.9304790285277891,
+              35.01791885930721,
+              1364,
+              8237
+            ],
+            "2.5": [
+              8.30910778334484,
+              0.9131292234692968,
+              38.57595727863163,
+              592,
+              1712
+            ],
+            "3.0": [
+              7.570736618499435,
+              0.9334935555756966,
+              37.40811940579791,
+              1359,
+              8188
+            ],
+            "3.5": [
+              8.637895633172104,
+              0.9209338807080262,
+              40.154957756707205,
+              582,
+              1677
+            ],
+            "4.0": [
+              8.053118245035572,
+              0.937225473164074,
+              38.34848622978836,
+              1348,
+              8127
+            ]
+          }
+        },
+        "decrease": {
+          "HR": {
+            "0.5": [
+              6.952269522189446,
+              0.8802541144418237,
+              25.560152134036386,
+              519,
+              1294
+            ],
+            "1.0": [
+              6.7438208177902075,
+              0.9198639286374337,
+              30.39472251141884,
+              1440,
+              9160
+            ],
+            "1.5": [
+              7.549365399740358,
+              0.9274834041815989,
+              35.60128100465751,
+              590,
+              1696
+            ],
+            "2.0": [
+              7.544047768650418,
+              0.9293732186655401,
+              36.105036849742426,
+              1450,
+              9495
+            ],
+            "2.5": [
+              8.374389197250107,
+              0.9389237838482769,
+              39.83569244700036,
+              589,
+              1714
+            ],
+            "3.0": [
+              8.021868849158677,
+              0.9321938382633719,
+              38.646263233130554,
+              1444,
+              9454
+            ],
+            "3.5": [
+              9.040294823115469,
+              0.930174081691031,
+              41.303581709702385,
+              591,
+              1709
+            ],
+            "4.0": [
+              8.607279886671177,
+              0.9280933144846206,
+              39.527518248563275,
+              1450,
+              9424
+            ]
+          },
+          "MAP": {
+            "0.5": [
+              7.9450723817746125,
+              0.8127504042172962,
+              23.950939521330422,
+              557,
+              1441
+            ],
+            "1.0": [
+              6.867409393096967,
+              0.9093732685776065,
+              28.628262449445756,
+              1446,
+              9297
+            ],
+            "1.5": [
+              8.005988286954873,
+              0.8946099325766946,
+              34.04158116624489,
+              616,
+              1839
+            ],
+            "2.0": [
+              7.462245367669115,
+              0.9274310682712413,
+              34.6223293748305,
+              1467,
+              9815
+            ],
+            "2.5": [
+              8.162499078122428,
+              0.9319205620591443,
+              38.403263867353786,
+              620,
+              1846
+            ],
+            "3.0": [
+              7.538920632413157,
+              0.9380412143529463,
+              37.12023615215311,
+              1452,
+              9768
+            ],
+            "3.5": [
+              8.519317210632831,
+              0.9345447933604704,
+              39.88882009950477,
+              610,
+              1836
+            ],
+            "4.0": [
+              7.57822131782851,
+              0.9442477136900206,
+              38.055109859630484,
+              1460,
+              9720
+            ]
+          }
+        },
+        "stop": {
+          "HR": {
+            "0.5": [
+              9.882833083269295,
+              0.8085585585585584,
+              28.831205118622062,
+              185,
+              225
+            ],
+            "1.0": [
+              8.173043467955965,
+              0.8815593062554388,
+              31.380469432577677,
+              905,
+              1572
+            ],
+            "1.5": [
+              9.083208893505876,
+              0.8941532258064516,
+              35.97012993275759,
+              248,
+              307
+            ],
+            "2.0": [
+              8.655963021824245,
+              0.9128054071017824,
+              36.59573245882051,
+              938,
+              1667
+            ],
+            "2.5": [
+              9.212358051390412,
+              0.9064102564102563,
+              39.64179701481779,
+              260,
+              319
+            ],
+            "3.0": [
+              9.13686750893818,
+              0.9115453648411848,
+              38.8992633800108,
+              933,
+              1673
+            ],
+            "3.5": [
+              9.282234961017728,
+              0.9346153846153846,
+              41.786990754688404,
+              260,
+              326
+            ],
+            "4.0": [
+              8.972158093147627,
+              0.9151202631909153,
+              39.647467257895606,
+              920,
+              1646
+            ]
+          },
+          "MAP": {
+            "0.5": [
+              10.08346040006547,
+              0.7240740740740741,
+              26.672554808229073,
+              207,
+              254
+            ],
+            "1.0": [
+              8.25925315313175,
+              0.8550159967476227,
+              29.44449429740387,
+              898,
+              1574
+            ],
+            "1.5": [
+              9.009257127318799,
+              0.8739018087855297,
+              34.94324856876331,
+              258,
+              317
+            ],
+            "2.0": [
+              8.999167358857358,
+              0.885032202444343,
+              35.017276391671174,
+              939,
+              1703
+            ],
+            "2.5": [
+              9.795385783959953,
+              0.9044025157232704,
+              38.909539216848195,
+              265,
+              329
+            ],
+            "3.0": [
+              8.816401347043358,
+              0.9181024531024531,
+              37.253225788221094,
+              935,
+              1687
+            ],
+            "3.5": [
+              9.265723880397964,
+              0.9182389937106918,
+              40.24816809798468,
+              265,
+              337
+            ],
+            "4.0": [
+              8.656174300616911,
+              0.9193647383765536,
+              38.22394189747726,
+              931,
+              1689
+            ]
+          }
+        }
+      },
+      "M2": {
+        "all": {
+          "HR": {
+            "0.5": [
+              7.918153842028665,
+              0.8485490140449228,
+              26.442208523749127,
+              773,
+              2861
+            ],
+            "1.0": [
+              7.104582783048282,
+              0.9108794526267976,
+              30.595286968206896,
+              1664,
+              18508
+            ],
+            "1.5": [
+              8.020196652234505,
+              0.9151806468075534,
+              35.19367678450878,
+              831,
+              3627
+            ],
+            "2.0": [
+              7.885305582922523,
+              0.918148031762666,
+              35.93094098570688,
+              1671,
+              19213
+            ],
+            "2.5": [
+              8.946200901416582,
+              0.9121781254827745,
+              39.069901946587386,
+              828,
+              3650
+            ],
+            "3.0": [
+              8.485476114309876,
+              0.9170573653434523,
+              38.30724417356165,
+              1668,
+              19145
+            ],
+            "3.5": [
+              9.241860685146026,
+              0.9138824967795058,
+              40.531260296124074,
+              815,
+              3635
+            ],
+            "4.0": [
+              8.867258349483766,
+              0.9174131016404059,
+              39.11502639048232,
+              1658,
+              19033
+            ]
+          },
+          "MAP": {
+            "0.5": [
+              8.674632520193406,
+              0.790612174126773,
+              25.237555224365558,
+              807,
+              3120
+            ],
+            "1.0": [
+              7.202032653764187,
+              0.8940996274485633,
+              29.077597573593856,
+              1667,
+              18701
+            ],
+            "1.5": [
+              8.235499605506796,
+              0.8893778304800891,
+              34.02605919433235,
+              863,
+              3885
+            ],
+            "2.0": [
+              7.704455516758947,
+              0.9192166959174786,
+              34.525225371419,
+              1684,
+              19755
+            ],
+            "2.5": [
+              8.321413094209142,
+              0.9242056429496996,
+              37.98081929585295,
+              851,
+              3887
+            ],
+            "3.0": [
+              7.745843523529551,
+              0.9274155164879055,
+              36.802239702537875,
+              1679,
+              19643
+            ],
+            "3.5": [
+              8.511337776345004,
+              0.9203202809443919,
+              39.34877200402639,
+              838,
+              3850
+            ],
+            "4.0": [
+              8.004819068444046,
+              0.9314521178331854,
+              37.64023674480857,
+              1664,
+              19536
+            ]
+          }
+        },
+        "increase": {
+          "HR": {
+            "0.5": [
+              8.596802594265363,
+              0.8231869673536341,
+              27.293829544284623,
+              540,
+              1342
+            ],
+            "1.0": [
+              7.51483137789995,
+              0.8990499401342483,
+              30.887086919487132,
+              1346,
+              7776
+            ],
+            "1.5": [
+              8.578564850141,
+              0.8995902032728218,
+              35.27263915049705,
+              570,
+              1624
+            ],
+            "2.0": [
+              8.201670019999778,
+              0.912425072567713,
+              36.2082826079536,
+              1360,
+              8051
+            ],
+            "2.5": [
+              9.184712545985327,
+              0.9022977629692882,
+              39.24674878183081,
+              565,
+              1617
+            ],
+            "3.0": [
+              8.778813095568676,
+              0.914150276626687,
+              38.60554169950476,
+              1352,
+              8018
+            ],
+            "3.5": [
+              9.418020438138997,
+              0.9032904686638409,
+              40.907003338757704,
+              565,
+              1600
+            ],
+            "4.0": [
+              9.121809624584815,
+              0.9120583999511037,
+              39.36879096388998,
+              1340,
+              7963
+            ]
+          },
+          "MAP": {
+            "0.5": [
+              8.947394822516094,
+              0.790832636859955,
+              25.942803212935527,
+              565,
+              1425
+            ],
+            "1.0": [
+              7.31500785447687,
+              0.8889832697911954,
+              29.184417811175905,
+              1344,
+              7830
+            ],
+            "1.5": [
+              8.163275093799014,
+              0.892737962468566,
+              34.225771058949285,
+              600,
+              1729
+            ],
+            "2.0": [
+              7.393751165399,
+              0.9303087375295609,
+              34.5768875193141,
+              1364,
+              8237
+            ],
+            "2.5": [
+              8.34931402707766,
+              0.91801353469552,
+              38.18083953526427,
+              592,
+              1712
+            ],
+            "3.0": [
+              7.543472615169281,
+              0.9284664121384046,
+              36.80391685555481,
+              1359,
+              8188
+            ],
+            "3.5": [
+              8.560100629892977,
+              0.9073027237779001,
+              39.62685304118999,
+              582,
+              1677
+            ],
+            "4.0": [
+              8.014580426921295,
+              0.9293649150884091,
+              37.67195744461371,
+              1348,
+              8127
+            ]
+          }
+        },
+        "decrease": {
+          "HR": {
+            "0.5": [
+              6.858574883098078,
+              0.8870338579267695,
+              26.01404884265552,
+              519,
+              1294
+            ],
+            "1.0": [
+              6.745218141843422,
+              0.9207662495809879,
+              30.245934497651312,
+              1440,
+              9160
+            ],
+            "1.5": [
+              7.527620746959122,
+              0.9263846568094349,
+              35.13440933966169,
+              590,
+              1696
+            ],
+            "2.0": [
+              7.52970321376662,
+              0.9264983098144334,
+              35.62485691121284,
+              1450,
+              9495
+            ],
+            "2.5": [
+              8.27543069276602,
+              0.9373073503111033,
+              39.027614424560184,
+              589,
+              1714
+            ],
+            "3.0": [
+              7.987106280133861,
+              0.9293358866048933,
+              38.04503742579609,
+              1444,
+              9454
+            ],
+            "3.5": [
+              8.924601644721026,
+              0.9277775419447718,
+              40.403806851389575,
+              591,
+              1709
+            ],
+            "4.0": [
+              8.57336141706421,
+              0.9249939546541756,
+              38.85688503752208,
+              1450,
+              9424
+            ]
+          },
+          "MAP": {
+            "0.5": [
+              8.000440067554749,
+              0.8177516865973937,
+              24.823936015548465,
+              557,
+              1441
+            ],
+            "1.0": [
+              6.900759945604208,
+              0.9070078034074806,
+              28.752194855036887,
+              1446,
+              9297
+            ],
+            "1.5": [
+              8.016888738728648,
+              0.8933243404631802,
+              33.99410015647776,
+              616,
+              1839
+            ],
+            "2.0": [
+              7.470689744144108,
+              0.9238010684398521,
+              34.25817839466712,
+              1467,
+              9815
+            ],
+            "2.5": [
+              8.122172763318032,
+              0.9309742354655342,
+              37.997517991104324,
+              620,
+              1846
+            ],
+            "3.0": [
+              7.530814488106969,
+              0.9339579309290551,
+              36.57336579675236,
+              1452,
+              9768
+            ],
+            "3.5": [
+              8.512499168935472,
+              0.9330004979473225,
+              39.4144750197801,
+              610,
+              1836
+            ],
+            "4.0": [
+              7.567394460571546,
+              0.9404659902308222,
+              37.47505588479516,
+              1460,
+              9720
+            ]
+          }
+        },
+        "stop": {
+          "HR": {
+            "0.5": [
+              9.839714141022245,
+              0.803153153153153,
+              28.772730344377862,
+              185,
+              225
+            ],
+            "1.0": [
+              8.160326107992734,
+              0.8779681460344444,
+              31.105264276850274,
+              905,
+              1572
+            ],
+            "1.5": [
+              9.101663881342017,
+              0.8951612903225806,
+              35.663776611158205,
+              248,
+              307
+            ],
+            "2.0": [
+              8.63672779626142,
+              0.9033983607011324,
+              36.065437693196124,
+              938,
+              1667
+            ],
+            "2.5": [
+              9.267139918381016,
+              0.9006410256410255,
+              39.071783220355194,
+              260,
+              319
+            ],
+            "3.0": [
+              9.08716693799274,
+              0.9070628966127359,
+              38.25649868102313,
+              933,
+              1673
+            ],
+            "3.5": [
+              9.298277064966848,
+              0.9211538461538461,
+              41.15531019261107,
+              260,
+              326
+            ],
+            "4.0": [
+              8.91894043630356,
+              0.9116782342054082,
+              38.982768302478775,
+              920,
+              1646
+            ]
+          },
+          "MAP": {
+            "0.5": [
+              10.064001730571226,
+              0.7433977455716586,
+              27.32209824493317,
+              207,
+              254
+            ],
+            "1.0": [
+              8.295805133240993,
+              0.8550314632163185,
+              29.440482398342834,
+              898,
+              1574
+            ],
+            "1.5": [
+              8.987541223302223,
+              0.8739018087855297,
+              34.85645580014517,
+              258,
+              317
+            ],
+            "2.0": [
+              9.003961564878239,
+              0.8820122724276079,
+              34.62723418403918,
+              939,
+              1703
+            ],
+            "2.5": [
+              9.78114899936712,
+              0.8968553459119496,
+              38.60253241127533,
+              265,
+              329
+            ],
+            "3.0": [
+              8.793523068989254,
+              0.9119616331381037,
+              36.71362509980629,
+              935,
+              1687
+            ],
+            "3.5": [
+              9.16241899557974,
+              0.920125786163522,
+              39.780977254190354,
+              265,
+              337
+            ],
+            "4.0": [
+              8.6278993425937,
+              0.908901079228684,
+              37.566568603749175,
+              931,
+              1689
+            ]
+          }
+        }
+      },
+      "last": {
+        "all": {
+          "HR": {
+            "0.5": [
+              8.21364927377329,
+              null,
+              null,
+              773,
+              2861
+            ],
+            "1.0": [
+              7.7673998901351915,
+              null,
+              null,
+              1664,
+              18508
+            ],
+            "1.5": [
+              8.504066957914393,
+              null,
+              null,
+              831,
+              3627
+            ],
+            "2.0": [
+              8.606099152683257,
+              null,
+              null,
+              1671,
+              19213
+            ],
+            "2.5": [
+              9.786782836486994,
+              null,
+              null,
+              828,
+              3650
+            ],
+            "3.0": [
+              9.135017211867535,
+              null,
+              null,
+              1668,
+              19145
+            ],
+            "3.5": [
+              10.13703435587848,
+              null,
+              null,
+              815,
+              3635
+            ],
+            "4.0": [
+              9.607237551842822,
+              null,
+              null,
+              1658,
+              19033
+            ]
+          },
+          "MAP": {
+            "0.5": [
+              10.39970988903636,
+              null,
+              null,
+              807,
+              3120
+            ],
+            "1.0": [
+              9.478041247558258,
+              null,
+              null,
+              1667,
+              18701
+            ],
+            "1.5": [
+              10.708233410281107,
+              null,
+              null,
+              863,
+              3885
+            ],
+            "2.0": [
+              10.018921304876889,
+              null,
+              null,
+              1684,
+              19755
+            ],
+            "2.5": [
+              10.670141737540165,
+              null,
+              null,
+              851,
+              3887
+            ],
+            "3.0": [
+              10.203423223175864,
+              null,
+              null,
+              1679,
+              19643
+            ],
+            "3.5": [
+              10.63472427508467,
+              null,
+              null,
+              838,
+              3850
+            ],
+            "4.0": [
+              10.500434595635708,
+              null,
+              null,
+              1664,
+              19536
+            ]
+          }
+        },
+        "increase": {
+          "HR": {
+            "0.5": [
+              9.141821109024132,
+              null,
+              null,
+              540,
+              1342
+            ],
+            "1.0": [
+              8.303778849902564,
+              null,
+              null,
+              1346,
+              7776
+            ],
+            "1.5": [
+              9.35366627065858,
+              null,
+              null,
+              570,
+              1624
+            ],
+            "2.0": [
+              9.046585489143562,
+              null,
+              null,
+              1360,
+              8051
+            ],
+            "2.5": [
+              10.154971472872724,
+              null,
+              null,
+              565,
+              1617
+            ],
+            "3.0": [
+              9.664517825567673,
+              null,
+              null,
+              1352,
+              8018
+            ],
+            "3.5": [
+              10.346113234023882,
+              null,
+              null,
+              565,
+              1600
+            ],
+            "4.0": [
+              10.117575604052941,
+              null,
+              null,
+              1340,
+              7963
+            ]
+          },
+          "MAP": {
+            "0.5": [
+              10.938333216389323,
+              null,
+              null,
+              565,
+              1425
+            ],
+            "1.0": [
+              9.732901461025428,
+              null,
+              null,
+              1344,
+              7830
+            ],
+            "1.5": [
+              10.939836437654389,
+              null,
+              null,
+              600,
+              1729
+            ],
+            "2.0": [
+              9.848444228948207,
+              null,
+              null,
+              1364,
+              8237
+            ],
+            "2.5": [
+              10.887137087205764,
+              null,
+              null,
+              592,
+              1712
+            ],
+            "3.0": [
+              10.17932762023474,
+              null,
+              null,
+              1359,
+              8188
+            ],
+            "3.5": [
+              11.034121352351832,
+              null,
+              null,
+              582,
+              1677
+            ],
+            "4.0": [
+              10.732841843636308,
+              null,
+              null,
+              1348,
+              8127
+            ]
+          }
+        },
+        "decrease": {
+          "HR": {
+            "0.5": [
+              7.073480491885187,
+              null,
+              null,
+              519,
+              1294
+            ],
+            "1.0": [
+              7.267666666887918,
+              null,
+              null,
+              1440,
+              9160
+            ],
+            "1.5": [
+              7.868627664209041,
+              null,
+              null,
+              590,
+              1696
+            ],
+            "2.0": [
+              8.093478665495836,
+              null,
+              null,
+              1450,
+              9495
+            ],
+            "2.5": [
+              8.923375334555779,
+              null,
+              null,
+              589,
+              1714
+            ],
+            "3.0": [
+              8.546909980841239,
+              null,
+              null,
+              1444,
+              9454
+            ],
+            "3.5": [
+              9.64584755237416,
+              null,
+              null,
+              591,
+              1709
+            ],
+            "4.0": [
+              9.202067426636923,
+              null,
+              null,
+              1450,
+              9424
+            ]
+          },
+          "MAP": {
+            "0.5": [
+              9.522249291901776,
+              null,
+              null,
+              557,
+              1441
+            ],
+            "1.0": [
+              9.083556494139403,
+              null,
+              null,
+              1446,
+              9297
+            ],
+            "1.5": [
+              9.9477651294231,
+              null,
+              null,
+              616,
+              1839
+            ],
+            "2.0": [
+              9.840877287246391,
+              null,
+              null,
+              1467,
+              9815
+            ],
+            "2.5": [
+              10.335591914155202,
+              null,
+              null,
+              620,
+              1846
+            ],
+            "3.0": [
+              9.938616074901752,
+              null,
+              null,
+              1452,
+              9768
+            ],
+            "3.5": [
+              10.11552016897733,
+              null,
+              null,
+              610,
+              1836
+            ],
+            "4.0": [
+              10.041608305374318,
+              null,
+              null,
+              1460,
+              9720
+            ]
+          }
+        },
+        "stop": {
+          "HR": {
+            "0.5": [
+              10.15459459883807,
+              null,
+              null,
+              185,
+              225
+            ],
+            "1.0": [
+              8.608703053970808,
+              null,
+              null,
+              905,
+              1572
+            ],
+            "1.5": [
+              9.242069945740763,
+              null,
+              null,
+              248,
+              307
+            ],
+            "2.0": [
+              9.206355122976667,
+              null,
+              null,
+              938,
+              1667
+            ],
+            "2.5": [
+              10.214871874193733,
+              null,
+              null,
+              260,
+              319
+            ],
+            "3.0": [
+              9.619931235488918,
+              null,
+              null,
+              933,
+              1673
+            ],
+            "3.5": [
+              10.08557696903172,
+              null,
+              null,
+              260,
+              326
+            ],
+            "4.0": [
+              9.652688340996699,
+              null,
+              null,
+              920,
+              1646
+            ]
+          },
+          "MAP": {
+            "0.5": [
+              12.636473525423503,
+              null,
+              null,
+              207,
+              254
+            ],
+            "1.0": [
+              10.530152851292941,
+              null,
+              null,
+              898,
+              1574
+            ],
+            "1.5": [
+              12.432493659386108,
+              null,
+              null,
+              258,
+              317
+            ],
+            "2.0": [
+              10.972702970350097,
+              null,
+              null,
+              939,
+              1703
+            ],
+            "2.5": [
+              12.295912077228698,
+              null,
+              null,
+              265,
+              329
+            ],
+            "3.0": [
+              10.766787176718116,
+              null,
+              null,
+              935,
+              1687
+            ],
+            "3.5": [
+              11.20220135426465,
+              null,
+              null,
+              265,
+              337
+            ],
+            "4.0": [
+              10.800531167024719,
+              null,
+              null,
+              931,
+              1689
+            ]
+          }
+        }
+      }
+    }
+  },
+  "eicu": {
+    "R24": {
+      "patients": 20,
+      "status": "rare outcome; descriptive only"
+    },
+    "D6": {
+      "patients": 139,
+      "events": 38,
+      "days": 85.5340277777778,
+      "metrics": {
+        "M1": {
+          "early": 4,
+          "detected": 8,
+          "false": 23,
+          "false_per_100_days": 26.889883006275923,
+          "ambiguous": 0,
+          "Brier": 0.10647353097317007,
+          "AUPRC": 0.3265015936776495,
+          "median_lead_h_detected": 1.8750000000000036,
+          "scored_origins": 2063
+        },
+        "M2": {
+          "early": 1,
+          "detected": 1,
+          "false": 5,
+          "false_per_100_days": 5.845626740494766,
+          "ambiguous": 0,
+          "Brier": 0.10843061255413432,
+          "AUPRC": 0.28058995407806286,
+          "median_lead_h_detected": 4.25,
+          "scored_origins": 2063
+        },
+        "delta": -0.07894736842105263,
+        "ci": [
+          -0.17074912891986063,
+          0.0
+        ],
+        "within_hospital_ci": [
+          -0.175,
+          0.0
+        ]
+      }
+    },
+    "D6_external_same_patients": {
+      "transfer": {
+        "patients": 92,
+        "events": 22,
+        "days": 61.66180555555555,
+        "metrics": {
+          "M1": {
+            "early": 2,
+            "detected": 5,
+            "false": 18,
+            "false_per_100_days": 29.191490320182897,
+            "ambiguous": 0,
+            "Brier": 0.09236645299049064,
+            "AUPRC": 0.2988745694039911,
+            "median_lead_h_detected": 1.4166666666666714,
+            "scored_origins": 1486
+          },
+          "M2": {
+            "early": 1,
+            "detected": 1,
+            "false": 4,
+            "false_per_100_days": 6.486997848929533,
+            "ambiguous": 0,
+            "Brier": 0.09075844694000086,
+            "AUPRC": 0.24222331205719033,
+            "median_lead_h_detected": 4.25,
+            "scored_origins": 1486
+          },
+          "delta": -0.045454545454545456,
+          "ci": [
+            -0.15789473684210525,
+            0.0
+          ],
+          "within_hospital_ci": [
+            -0.15,
+            0.0
+          ]
+        }
+      },
+      "local_threshold": {
+        "patients": 92,
+        "events": 22,
+        "days": 61.66180555555555,
+        "metrics": {
+          "M1": {
+            "early": 1,
+            "detected": 2,
+            "false": 8,
+            "false_per_100_days": 12.973995697859065,
+            "ambiguous": 0,
+            "Brier": 0.09236645299049064,
+            "AUPRC": 0.2988745694039911,
+            "median_lead_h_detected": 2.333333333333332,
+            "scored_origins": 1486
+          },
+          "M2": {
+            "early": 1,
+            "detected": 1,
+            "false": 4,
+            "false_per_100_days": 6.486997848929533,
+            "ambiguous": 0,
+            "Brier": 0.09075844694000086,
+            "AUPRC": 0.24222331205719033,
+            "median_lead_h_detected": 4.25,
+            "scored_origins": 1486
+          },
+          "delta": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "within_hospital_ci": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "trajectory": {
+      "episodes": 1970,
+      "patients": 159,
+      "late_HR_MAP_delta": [
+        -0.05347574548405728,
+        -0.23450539747366095
+      ],
+      "late_HR_MAP_ci": [
+        [
+          -0.1814520702210816,
+          0.0699756826692971
+        ],
+        [
+          -0.5740402870699914,
+          0.06428836815726241
+        ]
+      ],
+      "M1": {
+        "all": {
+          "HR": {
+            "0.5": [
+              4.953475892848339,
+              0.9372327803858692,
+              23.29140449515782,
+              159,
+              1954
+            ],
+            "1.0": [
+              5.552957343919118,
+              0.9281693534617089,
+              28.717482713213723,
+              159,
+              1952
+            ],
+            "1.5": [
+              6.10258224600955,
+              0.9421666464331221,
+              32.36348771948814,
+              159,
+              1952
+            ],
+            "2.0": [
+              6.726968352238712,
+              0.9406076930711084,
+              34.82357297188698,
+              159,
+              1948
+            ],
+            "2.5": [
+              6.898165190809174,
+              0.94086443480642,
+              36.42640703939634,
+              159,
+              1948
+            ],
+            "3.0": [
+              7.178428042629567,
+              0.9449330524669084,
+              37.450431348256075,
+              159,
+              1954
+            ],
+            "3.5": [
+              7.417777467860979,
+              0.9368363056445227,
+              38.09536014370318,
+              159,
+              1952
+            ],
+            "4.0": [
+              7.802392788062573,
+              0.92895984681889,
+              38.511942328582286,
+              159,
+              1954
+            ]
+          },
+          "MAP": {
+            "0.5": [
+              7.808512894591051,
+              0.8660601623239719,
+              25.559888193657702,
+              121,
+              1494
+            ],
+            "1.0": [
+              7.870663742513729,
+              0.8909879653024547,
+              30.404869878055393,
+              121,
+              1490
+            ],
+            "1.5": [
+              8.203015833863532,
+              0.8990003042878313,
+              33.49477468031918,
+              121,
+              1489
+            ],
+            "2.0": [
+              7.8359814960692615,
+              0.9074359359127285,
+              34.88514116820694,
+              120,
+              1487
+            ],
+            "2.5": [
+              7.773806931510564,
+              0.9273362281592625,
+              36.32637290543214,
+              118,
+              1483
+            ],
+            "3.0": [
+              7.639359913477512,
+              0.9528442994810762,
+              37.279553247195665,
+              116,
+              1484
+            ],
+            "3.5": [
+              8.032860986178187,
+              0.928583005677505,
+              37.913566433193814,
+              116,
+              1484
+            ],
+            "4.0": [
+              9.17787801185758,
+              0.9160781238587219,
+              38.2817571713593,
+              116,
+              1491
+            ]
+          }
+        }
+      },
+      "M2": {
+        "all": {
+          "HR": {
+            "0.5": [
+              4.613296073199987,
+              0.9345005891788314,
+              22.728455114248955,
+              159,
+              1954
+            ],
+            "1.0": [
+              5.398574162194596,
+              0.9351717019116955,
+              28.208144179863865,
+              159,
+              1952
+            ],
+            "1.5": [
+              5.953880653172007,
+              0.9401610541798673,
+              31.883608670437546,
+              159,
+              1952
+            ],
+            "2.0": [
+              6.622982694922423,
+              0.941626628466345,
+              34.346484804621774,
+              159,
+              1948
+            ],
+            "2.5": [
+              6.830713404197566,
+              0.9394259226313866,
+              35.93728083902541,
+              159,
+              1948
+            ],
+            "3.0": [
+              7.0931387336178755,
+              0.9422215593105476,
+              36.95183637583448,
+              159,
+              1954
+            ],
+            "3.5": [
+              7.404074814925219,
+              0.9368678609682382,
+              37.59104379506267,
+              159,
+              1952
+            ],
+            "4.0": [
+              7.813731842050113,
+              0.9272972024112023,
+              37.99493428397907,
+              159,
+              1954
+            ]
+          },
+          "MAP": {
+            "0.5": [
+              7.914272732223014,
+              0.8704345352173486,
+              25.3006935936935,
+              121,
+              1494
+            ],
+            "1.0": [
+              7.845575740321916,
+              0.8977264255105337,
+              30.252323182007874,
+              121,
+              1490
+            ],
+            "1.5": [
+              8.16985502539989,
+              0.907652902090433,
+              33.46899636099553,
+              121,
+              1489
+            ],
+            "2.0": [
+              7.665037908779046,
+              0.9057200533946173,
+              34.951668082120584,
+              120,
+              1487
+            ],
+            "2.5": [
+              7.620295827494091,
+              0.9335926408382503,
+              36.37393585175623,
+              118,
+              1483
+            ],
+            "3.0": [
+              7.303179853035835,
+              0.9616271958080125,
+              37.381323894345385,
+              116,
+              1484
+            ],
+            "3.5": [
+              7.665718053310963,
+              0.9369929476262672,
+              37.99336032247226,
+              116,
+              1484
+            ],
+            "4.0": [
+              8.805888183486305,
+              0.9241065468610445,
+              38.336201768334966,
+              116,
+              1491
+            ]
+          }
+        }
+      },
+      "last": {
+        "all": {
+          "HR": {
+            "0.5": [
+              4.383925119336832,
+              null,
+              null,
+              159,
+              1954
+            ],
+            "1.0": [
+              5.165140083095833,
+              null,
+              null,
+              159,
+              1952
+            ],
+            "1.5": [
+              5.827930716845781,
+              null,
+              null,
+              159,
+              1952
+            ],
+            "2.0": [
+              6.533406934894863,
+              null,
+              null,
+              159,
+              1948
+            ],
+            "2.5": [
+              6.673432961610099,
+              null,
+              null,
+              159,
+              1948
+            ],
+            "3.0": [
+              6.9100532945886535,
+              null,
+              null,
+              159,
+              1954
+            ],
+            "3.5": [
+              7.188406562882928,
+              null,
+              null,
+              159,
+              1952
+            ],
+            "4.0": [
+              7.757744041418708,
+              null,
+              null,
+              159,
+              1954
+            ]
+          },
+          "MAP": {
+            "0.5": [
+              8.999505845765073,
+              null,
+              null,
+              120,
+              1476
+            ],
+            "1.0": [
+              9.340784024922698,
+              null,
+              null,
+              120,
+              1471
+            ],
+            "1.5": [
+              9.77413086219169,
+              null,
+              null,
+              120,
+              1468
+            ],
+            "2.0": [
+              9.997191337376972,
+              null,
+              null,
+              118,
+              1463
+            ],
+            "2.5": [
+              9.846643315997456,
+              null,
+              null,
+              116,
+              1458
+            ],
+            "3.0": [
+              9.373498410492962,
+              null,
+              null,
+              115,
+              1458
+            ],
+            "3.5": [
+              9.7597303422025,
+              null,
+              null,
+              115,
+              1455
+            ],
+            "4.0": [
+              10.64128407264551,
+              null,
+              null,
+              115,
+              1456
+            ]
+          }
+        }
+      }
+    }
+  }
+}
