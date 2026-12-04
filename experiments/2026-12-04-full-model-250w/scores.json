@@ -1,0 +1,275 @@
+{
+  "run": {
+    "config": "full_only",
+    "seeds": [
+      1203,
+      1204,
+      1205
+    ],
+    "finish": 1796396320.2028728
+  },
+  "MIMIC_reserved": {
+    "Stage1_2_to_4_hours": {
+      "HR": {
+        "patients": 1690,
+        "episodes": 21877,
+        "MAE": 8.573466732859721,
+        "ci": [
+          8.312247959894817,
+          8.830902105888386
+        ]
+      },
+      "MAP": {
+        "patients": 1707,
+        "episodes": 22789,
+        "MAE": 8.050221330684979,
+        "ci": [
+          7.8527949005627775,
+          8.247522351710945
+        ]
+      }
+    },
+    "R24": {
+      "patients": 1937,
+      "origins": 2682,
+      "positive": 812,
+      "Brier": 0.20326276326156373,
+      "AUPRC": 0.4321210571029934,
+      "calibration": {
+        "calibration_in_the_large_logit_intercept": 0.16312317248568178,
+        "joint_intercept": 0.03320232239234566,
+        "slope": 0.840535675458959
+      }
+    },
+    "D6": {
+      "patients": 13911,
+      "events": 3157,
+      "days": 14331.017106481482,
+      "early": 164,
+      "detected": 450,
+      "false": 1658,
+      "early_ci": [
+        0.04404824494087758,
+        0.05994978028876334
+      ],
+      "false_per_100_days": 11.569311429055075,
+      "median_lead_h": 1.2268055555555542,
+      "Brier": 0.07717849949537231,
+      "AUPRC": 0.35860022939499003,
+      "threshold": 0.35635873675346375
+    },
+    "D6_same_burden_sensitivity": {
+      "early": 148,
+      "events": 3157,
+      "false_per_100_days": 9.929511558230018,
+      "ci": [
+        0.03933758725429521,
+        0.05460237201649968
+      ]
+    }
+  },
+  "eICU": {
+    "Stage1_2_to_4_hours": {
+      "HR": {
+        "patients": 159,
+        "episodes": 1970,
+        "MAE": 7.2898506370963485,
+        "ci": [
+          6.611283658527147,
+          8.101734068173672
+        ]
+      },
+      "MAP": {
+        "patients": 120,
+        "episodes": 1519,
+        "MAE": 8.094855141167871,
+        "ci": [
+          7.266235005149497,
+          8.9307667110067
+        ]
+      }
+    },
+    "R24": {
+      "patients": 20,
+      "status": "Descriptive only; too few positive outcomes for public reporting."
+    },
+    "D6": {
+      "patients": 139,
+      "events": 38,
+      "days": 85.5340277777778,
+      "early": 5,
+      "detected": 11,
+      "false": 83,
+      "early_ci": [
+        0.030303030303030304,
+        0.25
+      ],
+      "false_per_100_days": 97.03740389221312,
+      "median_lead_h": 1.4166666666666714,
+      "Brier": 0.12449505271947725,
+      "AUPRC": 0.28222526063710274,
+      "threshold": 0.35635873675346375
+    }
+  },
+  "development_oof": {
+    "Stage1_2_to_4_hours": {
+      "HR": {
+        "patients": 3110,
+        "episodes": 41316,
+        "MAE": 8.68631960830813,
+        "ci": [
+          8.493459781321398,
+          8.882800773530896
+        ]
+      },
+      "MAP": {
+        "patients": 3120,
+        "episodes": 42898,
+        "MAE": 8.051705034070826,
+        "ci": [
+          7.900873786347114,
+          8.197611600798457
+        ]
+      }
+    },
+    "R24": {
+      "patients": 1154,
+      "origins": 1611,
+      "positive": 497,
+      "Brier": 0.20195676804013804,
+      "AUPRC": 0.42340292077343183,
+      "calibration": {
+        "calibration_in_the_large_logit_intercept": 0.12068631801044262,
+        "joint_intercept": 0.02035598768018365,
+        "slope": 0.8708959181887195
+      },
+      "sustained_vs_restart": {
+        "patients": 614,
+        "origins": 826,
+        "positive": 497,
+        "Brier": 0.24524261273692197,
+        "AUPRC": 0.6172022720714079,
+        "calibration": {
+          "calibration_in_the_large_logit_intercept": 0.13983369687155167,
+          "joint_intercept": 0.3335715284257916,
+          "slope": 0.26201723641382935
+        }
+      }
+    },
+    "D6": {
+      "events": 6641,
+      "early": 346,
+      "detected": 931,
+      "false_per_100_days": 11.317811208745603,
+      "early_ci": [
+        0.04685954410347722,
+        0.057516768820700226
+      ]
+    }
+  },
+  "M5_simulation": {
+    "test": {
+      "equivalent_native": {
+        "templates": 52,
+        "AUROC": 0.49986131656804733,
+        "statistic_AUROC": 0.5,
+        "Brier": 0.27998480632318345,
+        "high_confidence": 0.08653846153846154
+      },
+      "feedback_native": {
+        "templates": 52,
+        "AUROC": 0.6615199704142012,
+        "statistic_AUROC": 0.6347078402366864,
+        "Brier": 0.23421599641375476,
+        "high_confidence": 0.1346153846153846
+      },
+      "lag_shift_native": {
+        "templates": 52,
+        "AUROC": 0.6696560650887573,
+        "statistic_AUROC": 0.624167899408284,
+        "Brier": 0.23194315466464446,
+        "high_confidence": 0.17307692307692307
+      },
+      "ordinary_30": {
+        "templates": 52,
+        "AUROC": 0.7574889053254438,
+        "statistic_AUROC": 0.7377958579881657,
+        "Brier": 0.20007483215167915,
+        "high_confidence": 0.16826923076923078
+      },
+      "ordinary_60": {
+        "templates": 52,
+        "AUROC": 0.7319711538461539,
+        "statistic_AUROC": 0.653753698224852,
+        "Brier": 0.2117497708514265,
+        "high_confidence": 0.1346153846153846
+      },
+      "ordinary_native": {
+        "templates": 52,
+        "AUROC": 0.6762204142011834,
+        "statistic_AUROC": 0.632396449704142,
+        "Brier": 0.23035880453554247,
+        "high_confidence": 0.16826923076923078,
+        "delta_AUC_ci": [
+          0.009980584319526612,
+          0.07979613535502962
+        ]
+      }
+    },
+    "fresh": {
+      "equivalent_native": {
+        "templates": 213,
+        "AUROC": 0.4999972448147414,
+        "statistic_AUROC": 0.49999999999999994,
+        "Brier": 0.2832254763297838,
+        "high_confidence": 0.08450704225352113
+      },
+      "feedback_native": {
+        "templates": 213,
+        "AUROC": 0.6934084947871895,
+        "statistic_AUROC": 0.6010326434349444,
+        "Brier": 0.2221782687652188,
+        "high_confidence": 0.10446009389671361
+      },
+      "lag_shift_native": {
+        "templates": 213,
+        "AUROC": 0.6873250457360753,
+        "statistic_AUROC": 0.5876699949304592,
+        "Brier": 0.22338506771034772,
+        "high_confidence": 0.07746478873239436
+      },
+      "ordinary_30": {
+        "templates": 213,
+        "AUROC": 0.7891842447486169,
+        "statistic_AUROC": 0.7324164076792523,
+        "Brier": 0.19074330669728784,
+        "high_confidence": 0.11502347417840375
+      },
+      "ordinary_60": {
+        "templates": 213,
+        "AUROC": 0.7247625030307039,
+        "statistic_AUROC": 0.638398465912848,
+        "Brier": 0.2137795326580876,
+        "high_confidence": 0.12910798122065728
+      },
+      "ordinary_late_record": {
+        "templates": 213,
+        "AUROC": 0.6975467830456921,
+        "statistic_AUROC": 0.6043168242632635,
+        "Brier": 0.22080949075535308,
+        "high_confidence": 0.06572769953051644
+      },
+      "ordinary_native": {
+        "templates": 213,
+        "AUROC": 0.6989409067865723,
+        "statistic_AUROC": 0.5958418744076351,
+        "Brier": 0.22040530712177878,
+        "high_confidence": 0.0903755868544601,
+        "delta_AUC_ci": [
+          0.0871105545636889,
+          0.11956622363287701
+        ]
+      }
+    }
+  }
+}
