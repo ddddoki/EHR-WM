@@ -1,0 +1,776 @@
+{
+  "method": "Frozen original M1, M2 joint MAP path experts fine-tuned only on MIMIC. Epoch 15 fixed, three seeds, original OOF MAP calibration for both arms. Novel covariates use strictly pre-index charts. Masked arm sees the same training samples and zeros all 49 new fields. Other medication contexts use original M2. Outcome is patient-equal per-origin available 2-4h MAP MAE (mmHg). CIs are paired 2000-resample patient intervals, stratified by eICU site. No prespecified noninferiority margin.",
+  "training": {
+    "1203": {
+      "masked": {
+        "validation_patients": 37,
+        "validation_MAP": 8.25384454050148
+      },
+      "typed": {
+        "validation_patients": 37,
+        "validation_MAP": 8.373420225057055
+      },
+      "fit": {
+        "patients": 1017,
+        "origins": 4639,
+        "epochs": 15,
+        "trainable": 708920,
+        "new_parameters": 4040
+      }
+    },
+    "1204": {
+      "masked": {
+        "validation_patients": 37,
+        "validation_MAP": 8.380505303077847
+      },
+      "typed": {
+        "validation_patients": 37,
+        "validation_MAP": 8.460707712909365
+      },
+      "fit": {
+        "patients": 1017,
+        "origins": 4639,
+        "epochs": 15,
+        "trainable": 708920,
+        "new_parameters": 4040
+      }
+    },
+    "1205": {
+      "masked": {
+        "validation_patients": 37,
+        "validation_MAP": 8.114900371676299
+      },
+      "typed": {
+        "validation_patients": 37,
+        "validation_MAP": 8.224737464061947
+      },
+      "fit": {
+        "patients": 1017,
+        "origins": 4639,
+        "epochs": 15,
+        "trainable": 708920,
+        "new_parameters": 4040
+      }
+    }
+  },
+  "reserved": {
+    "groups": {
+      "all": {
+        "patients": 1707,
+        "origins": 22789,
+        "MAE": {
+          "original": 8.049547616580275,
+          "masked": 8.051801688412302,
+          "typed": 8.052965678190645,
+          "GRU": 8.098395403000985
+        },
+        "paired": {
+          "typed_minus_original": {
+            "delta": 0.00341806161036888,
+            "CI": [
+              -0.004008423161496379,
+              0.011166985902881621
+            ],
+            "patients_improved": 265
+          },
+          "typed_minus_GRU": {
+            "delta": -0.04542972481034024,
+            "CI": [
+              -0.09019869189852399,
+              0.0011794382259323964
+            ],
+            "patients_improved": 912
+          },
+          "typed_minus_masked": {
+            "delta": 0.0011639897783426115,
+            "CI": [
+              -0.004274772950055805,
+              0.007019239599076276
+            ],
+            "patients_improved": 281
+          },
+          "masked_minus_original": {
+            "delta": 0.0022540718320262685,
+            "CI": [
+              -0.002699277806971551,
+              0.006835898269032523
+            ],
+            "patients_improved": 280
+          },
+          "original_minus_GRU": {
+            "delta": -0.04884778642070912,
+            "CI": [
+              -0.09351783235487303,
+              -0.0017882147556868863
+            ],
+            "patients_improved": 902
+          }
+        },
+        "seed_typed_minus_original": [
+          0.0068151833909295785,
+          0.0014532932751816809,
+          0.0028903734145147627
+        ]
+      },
+      "stop": {
+        "patients": 1036,
+        "origins": 2000,
+        "MAE": {
+          "original": 9.076178251442503,
+          "masked": 9.076854473966879,
+          "typed": 9.08035333136216,
+          "GRU": 9.095987289463682
+        },
+        "paired": {
+          "typed_minus_original": {
+            "delta": 0.004175079919657542,
+            "CI": [
+              -0.010934954665739254,
+              0.019567242415779954
+            ],
+            "patients_improved": 98
+          },
+          "typed_minus_GRU": {
+            "delta": -0.01563395810152115,
+            "CI": [
+              -0.09144712422771147,
+              0.05745066373451477
+            ],
+            "patients_improved": 513
+          },
+          "typed_minus_masked": {
+            "delta": 0.003498857395281377,
+            "CI": [
+              -0.00802871924825473,
+              0.015458978685678165
+            ],
+            "patients_improved": 92
+          },
+          "masked_minus_original": {
+            "delta": 0.0006762225243761641,
+            "CI": [
+              -0.008818461076826848,
+              0.010195682182135164
+            ],
+            "patients_improved": 98
+          },
+          "original_minus_GRU": {
+            "delta": -0.01980903802117869,
+            "CI": [
+              -0.09271811586159423,
+              0.05395850348998289
+            ],
+            "patients_improved": 512
+          }
+        },
+        "seed_typed_minus_original": [
+          0.020227934228609266,
+          -0.0013090819619152286,
+          -0.0041917469547082115
+        ]
+      },
+      "all_combined": {
+        "patients": 544,
+        "origins": 2453,
+        "MAE": {
+          "original": 8.509427566824442,
+          "masked": 8.51570738640181,
+          "typed": 8.537675351660157,
+          "GRU": 8.585543675538819
+        },
+        "paired": {
+          "typed_minus_original": {
+            "delta": 0.028247784835716674,
+            "CI": [
+              -0.03212543400185494,
+              0.09109034436561082
+            ],
+            "patients_improved": 265
+          },
+          "typed_minus_GRU": {
+            "delta": -0.04786832387866153,
+            "CI": [
+              -0.15845279273045734,
+              0.06481714020871811
+            ],
+            "patients_improved": 274
+          },
+          "typed_minus_masked": {
+            "delta": 0.021967965258349025,
+            "CI": [
+              -0.02517465478564349,
+              0.07171238512252831
+            ],
+            "patients_improved": 281
+          },
+          "masked_minus_original": {
+            "delta": 0.0062798195773676405,
+            "CI": [
+              -0.025785297274781505,
+              0.04162041279332019
+            ],
+            "patients_improved": 280
+          },
+          "original_minus_GRU": {
+            "delta": -0.07611610871437821,
+            "CI": [
+              -0.1673779517866372,
+              0.014499992302487143
+            ],
+            "patients_improved": 281
+          }
+        },
+        "seed_typed_minus_original": [
+          0.06549023800736202,
+          0.022186500065633576,
+          0.02102758429509147
+        ]
+      },
+      "NE_VAS": {
+        "patients": 389,
+        "origins": 1470,
+        "MAE": {
+          "original": 8.429675728895065,
+          "masked": 8.436893019732778,
+          "typed": 8.476647666766715,
+          "GRU": 8.467281137828987
+        },
+        "paired": {
+          "typed_minus_original": {
+            "delta": 0.046971937871650236,
+            "CI": [
+              -0.01951411028980109,
+              0.11435707471509504
+            ],
+            "patients_improved": 185
+          },
+          "typed_minus_GRU": {
+            "delta": 0.009366528937729636,
+            "CI": [
+              -0.12907201073091124,
+              0.1484293344104901
+            ],
+            "patients_improved": 193
+          },
+          "typed_minus_masked": {
+            "delta": 0.03975464703393682,
+            "CI": [
+              -0.012516652156886318,
+              0.09263377983891025
+            ],
+            "patients_improved": 192
+          },
+          "masked_minus_original": {
+            "delta": 0.0072172908377134085,
+            "CI": [
+              -0.03091491170612293,
+              0.04767177031463858
+            ],
+            "patients_improved": 191
+          },
+          "original_minus_GRU": {
+            "delta": -0.03760540893392058,
+            "CI": [
+              -0.15882740874037451,
+              0.07952247246865567
+            ],
+            "patients_improved": 199
+          }
+        },
+        "seed_typed_minus_original": [
+          0.07616787258481009,
+          0.07111166849740913,
+          0.020176334868854673
+        ]
+      },
+      "NE_VAS_NE_seen_first": {
+        "patients": 187,
+        "origins": 321,
+        "MAE": {
+          "original": 8.451520278714778,
+          "masked": 8.52103603642965,
+          "typed": 8.657619216290385,
+          "GRU": 8.438207253734758
+        },
+        "paired": {
+          "typed_minus_original": {
+            "delta": 0.2060989375756063,
+            "CI": [
+              0.0845412752319664,
+              0.3320395034223453
+            ],
+            "patients_improved": 67
+          },
+          "typed_minus_GRU": {
+            "delta": 0.21941196255562603,
+            "CI": [
+              -0.010944842772035727,
+              0.4393314859992781
+            ],
+            "patients_improved": 83
+          },
+          "typed_minus_masked": {
+            "delta": 0.13658317986073695,
+            "CI": [
+              0.04339132869389299,
+              0.22485621061768293
+            ],
+            "patients_improved": 72
+          },
+          "masked_minus_original": {
+            "delta": 0.06951575771486936,
+            "CI": [
+              0.008170566156867792,
+              0.1323975207208546
+            ],
+            "patients_improved": 84
+          },
+          "original_minus_GRU": {
+            "delta": 0.013313024980019742,
+            "CI": [
+              -0.17273893651501426,
+              0.2002171588482627
+            ],
+            "patients_improved": 95
+          }
+        },
+        "seed_typed_minus_original": [
+          0.23326604280840085,
+          0.25678501819075367,
+          0.14771535387098533
+        ]
+      },
+      "no_joint": {
+        "patients": 1681,
+        "origins": 20336,
+        "MAE": {
+          "original": 8.03809972356202,
+          "masked": 8.03809972356202,
+          "typed": 8.03809972356202,
+          "GRU": 8.092448510449797
+        },
+        "paired": {
+          "typed_minus_original": {
+            "delta": 0.0,
+            "CI": [
+              0.0,
+              0.0
+            ],
+            "patients_improved": 0
+          },
+          "typed_minus_GRU": {
+            "delta": -0.05434878688777585,
+            "CI": [
+              -0.10138442097238945,
+              -0.007116014181459197
+            ],
+            "patients_improved": 893
+          },
+          "typed_minus_masked": {
+            "delta": 0.0,
+            "CI": [
+              0.0,
+              0.0
+            ],
+            "patients_improved": 0
+          },
+          "masked_minus_original": {
+            "delta": 0.0,
+            "CI": [
+              0.0,
+              0.0
+            ],
+            "patients_improved": 0
+          },
+          "original_minus_GRU": {
+            "delta": -0.05434878688777585,
+            "CI": [
+              -0.10138442097238945,
+              -0.007116014181459197
+            ],
+            "patients_improved": 893
+          }
+        },
+        "seed_typed_minus_original": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "replay": {
+      "1203": {
+        "mean_abs_original_replay_mmHg": 4.244051694483775e-05,
+        "p99": 7.040642998390467e-06
+      },
+      "1204": {
+        "mean_abs_original_replay_mmHg": 3.726082861097758e-05,
+        "p99": 3.660083166323602e-06
+      },
+      "1205": {
+        "mean_abs_original_replay_mmHg": 5.4786978147568205e-05,
+        "p99": 7.151556295212913e-06
+      }
+    }
+  },
+  "eicu": {
+    "groups": {
+      "all": {
+        "patients": 120,
+        "origins": 1519,
+        "MAE": {
+          "original": 8.183866339440069,
+          "masked": 8.181042699640715,
+          "typed": 8.178196422655867,
+          "GRU": 8.1116577953311
+        },
+        "paired": {
+          "typed_minus_original": {
+            "delta": -0.005669916784201841,
+            "CI": [
+              -0.05519377825107674,
+              0.03811854706636881
+            ],
+            "patients_improved": 11
+          },
+          "typed_minus_GRU": {
+            "delta": 0.06653862732476666,
+            "CI": [
+              -0.15143878552365062,
+              0.2758800251854083
+            ],
+            "patients_improved": 50
+          },
+          "typed_minus_masked": {
+            "delta": -0.0028462769848466483,
+            "CI": [
+              -0.03472681861740973,
+              0.02976648410883288
+            ],
+            "patients_improved": 13
+          },
+          "masked_minus_original": {
+            "delta": -0.0028236397993551933,
+            "CI": [
+              -0.02512148961070615,
+              0.015555642707494417
+            ],
+            "patients_improved": 11
+          },
+          "original_minus_GRU": {
+            "delta": 0.0722085441089685,
+            "CI": [
+              -0.1519474619097688,
+              0.29873176704822757
+            ],
+            "patients_improved": 49
+          }
+        },
+        "seed_typed_minus_original": [
+          0.05642695603559263,
+          -0.03247364545652361,
+          -0.034953436445771334
+        ]
+      },
+      "stop": {
+        "patients": 106,
+        "origins": 174,
+        "MAE": {
+          "original": 8.34174087549029,
+          "masked": 8.359421628416916,
+          "typed": 8.404340740483466,
+          "GRU": 8.399126129198711
+        },
+        "paired": {
+          "typed_minus_original": {
+            "delta": 0.0625998649931758,
+            "CI": [
+              0.0021041121174718066,
+              0.1389380176590463
+            ],
+            "patients_improved": 4
+          },
+          "typed_minus_GRU": {
+            "delta": 0.005214611284753744,
+            "CI": [
+              -0.29085194346590826,
+              0.29284151339008463
+            ],
+            "patients_improved": 50
+          },
+          "typed_minus_masked": {
+            "delta": 0.04491911206655065,
+            "CI": [
+              -0.006236977052890272,
+              0.11163003086202422
+            ],
+            "patients_improved": 5
+          },
+          "masked_minus_original": {
+            "delta": 0.017680752926625153,
+            "CI": [
+              0.00044560540096638587,
+              0.03882927322482225
+            ],
+            "patients_improved": 4
+          },
+          "original_minus_GRU": {
+            "delta": -0.057385253708422054,
+            "CI": [
+              -0.3405689581984937,
+              0.211148995211473
+            ],
+            "patients_improved": 50
+          }
+        },
+        "seed_typed_minus_original": [
+          0.04328819800603897,
+          0.05297894887877956,
+          0.11026712681249426
+        ]
+      },
+      "all_combined": {
+        "patients": 24,
+        "origins": 409,
+        "MAE": {
+          "original": 7.7687774941440475,
+          "masked": 7.797863506675395,
+          "typed": 7.82731414444001,
+          "GRU": 6.852366994134106
+        },
+        "paired": {
+          "typed_minus_original": {
+            "delta": 0.058536650295962035,
+            "CI": [
+              -0.2088968883427992,
+              0.3171138666189699
+            ],
+            "patients_improved": 11
+          },
+          "typed_minus_GRU": {
+            "delta": 0.9749471503059027,
+            "CI": [
+              0.4747367383699669,
+              1.4963449505296849
+            ],
+            "patients_improved": 6
+          },
+          "typed_minus_masked": {
+            "delta": 0.029450637764613208,
+            "CI": [
+              -0.1489873746271326,
+              0.21061632044831233
+            ],
+            "patients_improved": 13
+          },
+          "masked_minus_original": {
+            "delta": 0.02908601253134883,
+            "CI": [
+              -0.10476292063486342,
+              0.16301337155747053
+            ],
+            "patients_improved": 11
+          },
+          "original_minus_GRU": {
+            "delta": 0.9164105000099406,
+            "CI": [
+              0.40481799488025155,
+              1.5171221281366167
+            ],
+            "patients_improved": 7
+          }
+        },
+        "seed_typed_minus_original": [
+          0.42179605550020743,
+          -0.13872423566995262,
+          -0.12176690407863551
+        ]
+      },
+      "NE_VAS": {
+        "patients": 19,
+        "origins": 235,
+        "MAE": {
+          "original": 7.946283913631082,
+          "masked": 8.020673657806716,
+          "typed": 8.05383982984242,
+          "GRU": 6.73173338443578
+        },
+        "paired": {
+          "typed_minus_original": {
+            "delta": 0.1075559162113363,
+            "CI": [
+              -0.2107555500588981,
+              0.4279324621179816
+            ],
+            "patients_improved": 6
+          },
+          "typed_minus_GRU": {
+            "delta": 1.3221064454066402,
+            "CI": [
+              0.7592877711745726,
+              1.958449116678687
+            ],
+            "patients_improved": 3
+          },
+          "typed_minus_masked": {
+            "delta": 0.033166172035702435,
+            "CI": [
+              -0.13968225022129194,
+              0.19786444771753472
+            ],
+            "patients_improved": 8
+          },
+          "masked_minus_original": {
+            "delta": 0.07438974417563386,
+            "CI": [
+              -0.10676482934106166,
+              0.26233942946954797
+            ],
+            "patients_improved": 8
+          },
+          "original_minus_GRU": {
+            "delta": 1.2145505291953034,
+            "CI": [
+              0.6082068006210897,
+              1.9421432268851904
+            ],
+            "patients_improved": 4
+          }
+        },
+        "seed_typed_minus_original": [
+          0.6608066060969875,
+          -0.15799130758957622,
+          -0.31538137648539966
+        ]
+      },
+      "NE_VAS_NE_seen_first": {
+        "patients": 17,
+        "origins": 177,
+        "MAE": {
+          "original": 7.953426885597883,
+          "masked": 8.0586237248031,
+          "typed": 8.092146003856296,
+          "GRU": 6.436236954277219
+        },
+        "paired": {
+          "typed_minus_original": {
+            "delta": 0.1387191182584105,
+            "CI": [
+              -0.2585098748171919,
+              0.4813155996768233
+            ],
+            "patients_improved": 5
+          },
+          "typed_minus_GRU": {
+            "delta": 1.6559090495790754,
+            "CI": [
+              1.083143384235125,
+              2.253338553049992
+            ],
+            "patients_improved": 1
+          },
+          "typed_minus_masked": {
+            "delta": 0.03352227905319352,
+            "CI": [
+              -0.17486018116540022,
+              0.2186155717460634
+            ],
+            "patients_improved": 7
+          },
+          "masked_minus_original": {
+            "delta": 0.10519683920521698,
+            "CI": [
+              -0.10213845825022262,
+              0.30141701257760717
+            ],
+            "patients_improved": 6
+          },
+          "original_minus_GRU": {
+            "delta": 1.517189931320665,
+            "CI": [
+              0.8978163249651712,
+              2.2944061392815325
+            ],
+            "patients_improved": 2
+          }
+        },
+        "seed_typed_minus_original": [
+          0.7069423445705556,
+          -0.14817898305641583,
+          -0.30926754548034835
+        ]
+      },
+      "no_joint": {
+        "patients": 114,
+        "origins": 1110,
+        "MAE": {
+          "original": 8.578597399564886,
+          "masked": 8.578597399564886,
+          "typed": 8.578597399564886,
+          "GRU": 8.512095455230103
+        },
+        "paired": {
+          "typed_minus_original": {
+            "delta": 0.0,
+            "CI": [
+              0.0,
+              0.0
+            ],
+            "patients_improved": 0
+          },
+          "typed_minus_GRU": {
+            "delta": 0.06650194433478306,
+            "CI": [
+              -0.22680563910697912,
+              0.41630828577405016
+            ],
+            "patients_improved": 51
+          },
+          "typed_minus_masked": {
+            "delta": 0.0,
+            "CI": [
+              0.0,
+              0.0
+            ],
+            "patients_improved": 0
+          },
+          "masked_minus_original": {
+            "delta": 0.0,
+            "CI": [
+              0.0,
+              0.0
+            ],
+            "patients_improved": 0
+          },
+          "original_minus_GRU": {
+            "delta": 0.06650194433478306,
+            "CI": [
+              -0.22680563910697912,
+              0.41630828577405016
+            ],
+            "patients_improved": 51
+          }
+        },
+        "seed_typed_minus_original": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "replay": {
+      "1203": {
+        "mean_abs_original_replay_mmHg": 0.0008001677520624045,
+        "p99": 0.016916526839851006
+      },
+      "1204": {
+        "mean_abs_original_replay_mmHg": 0.0011104862737986647,
+        "p99": 0.027033323540009358
+      },
+      "1205": {
+        "mean_abs_original_replay_mmHg": 0.0007451319652219707,
+        "p99": 0.02214880511951478
+      }
+    }
+  }
+}
