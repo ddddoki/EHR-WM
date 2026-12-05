@@ -1,0 +1,661 @@
+{
+  "development": {
+    "patients": 1154,
+    "origins": 1611,
+    "positives": 497,
+    "metrics": {
+      "M3": {
+        "Brier": 0.2015205309509929,
+        "AUPRC": 0.45778588461802877,
+        "calibration": {
+          "calibration_in_the_large_logit_intercept": 0.12592553483831914,
+          "joint_intercept": -0.011405116664434667,
+          "slope": 0.8261849235388553
+        }
+      },
+      "M3_slope": {
+        "Brier": 0.2013359557535069,
+        "AUPRC": 0.4521650843746067,
+        "calibration": {
+          "calibration_in_the_large_logit_intercept": 0.12655786303137315,
+          "joint_intercept": 0.10896904508201866,
+          "slope": 0.9779906521174142
+        }
+      },
+      "original_equal": {
+        "Brier": 0.199542300307152,
+        "AUPRC": 0.4643167021337379,
+        "calibration": {
+          "calibration_in_the_large_logit_intercept": 0.15097420924502014,
+          "joint_intercept": 0.09994376736196708,
+          "slope": 0.936193465663545
+        }
+      },
+      "original_equal_slope": {
+        "Brier": 0.19985175536100788,
+        "AUPRC": 0.45452837523671696,
+        "calibration": {
+          "calibration_in_the_large_logit_intercept": 0.14840963147190325,
+          "joint_intercept": 0.14407878064112112,
+          "slope": 0.9946107498343109
+        }
+      },
+      "original_stratified": {
+        "Brier": 0.19947856692970403,
+        "AUPRC": 0.46638435313677185,
+        "calibration": {
+          "calibration_in_the_large_logit_intercept": 0.14794260456103428,
+          "joint_intercept": 0.09236611774035453,
+          "slope": 0.9303149343054685
+        }
+      },
+      "drug_equal": {
+        "Brier": 0.20013289977833637,
+        "AUPRC": 0.46283285190034407,
+        "calibration": {
+          "calibration_in_the_large_logit_intercept": 0.15085701819240385,
+          "joint_intercept": 0.05972435192940129,
+          "slope": 0.8861039273531197
+        }
+      },
+      "drug_global": {
+        "Brier": 0.19968945103110466,
+        "AUPRC": 0.4674327065940153,
+        "calibration": {
+          "calibration_in_the_large_logit_intercept": 0.1448688900738619,
+          "joint_intercept": 0.06365555498871833,
+          "slope": 0.8976904047837655
+        }
+      },
+      "drug_stratified": {
+        "Brier": 0.2000026490090664,
+        "AUPRC": 0.46346167682105327,
+        "calibration": {
+          "calibration_in_the_large_logit_intercept": 0.14810837284597028,
+          "joint_intercept": 0.0557964928622412,
+          "slope": 0.8841544563546125
+        }
+      }
+    },
+    "paired_Brier": {
+      "original_equal_minus_M3": {
+        "delta": -0.0019782306438408974,
+        "ci": [
+          -0.005579217787612485,
+          0.001626891464952446
+        ]
+      },
+      "original_stratified_minus_original_equal": {
+        "delta": -6.373337744795154e-05,
+        "ci": [
+          -0.001054925853664605,
+          0.0009092595413720517
+        ]
+      },
+      "drug_equal_minus_original_equal": {
+        "delta": 0.0005905994711843757,
+        "ci": [
+          -0.0008587816319620662,
+          0.002079167413570619
+        ]
+      },
+      "drug_global_minus_drug_equal": {
+        "delta": -0.0004434487472317211,
+        "ci": [
+          -0.0011989847065746399,
+          0.0002837960777905992
+        ]
+      },
+      "drug_stratified_minus_drug_global": {
+        "delta": 0.00031319797796175507,
+        "ci": [
+          -0.0003034446480925201,
+          0.0009075596047127703
+        ]
+      },
+      "drug_stratified_minus_original_equal": {
+        "delta": 0.0004603487019144095,
+        "ci": [
+          -0.0010992872599807726,
+          0.0021745719755399185
+        ]
+      },
+      "drug_stratified_minus_M3": {
+        "delta": -0.0015178819419264878,
+        "ci": [
+          -0.0046786882301276846,
+          0.001662771692910171
+        ]
+      },
+      "M3_slope_minus_M3": {
+        "delta": -0.0001845751974859875,
+        "ci": [
+          -0.0015822843524741332,
+          0.0011673336884848464
+        ]
+      },
+      "original_equal_minus_M3_slope": {
+        "delta": -0.00179365544635491,
+        "ci": [
+          -0.005071114235039326,
+          0.001555234607848421
+        ]
+      },
+      "original_equal_slope_minus_M3_slope": {
+        "delta": -0.001484200392499011,
+        "ci": [
+          -0.004779893252478996,
+          0.001866596444076037
+        ]
+      }
+    },
+    "paired_AUPRC_candidate_minus": {
+      "original_equal": {
+        "delta": -0.0008550253126845542,
+        "ci": [
+          -0.014955181042417163,
+          0.01249400821015332
+        ]
+      },
+      "M3": {
+        "delta": 0.0056757922030245544,
+        "ci": [
+          -0.019631661604046717,
+          0.030674337696185904
+        ]
+      }
+    },
+    "confirmed": {
+      "patients": 614,
+      "origins": 826,
+      "positives": 497,
+      "metrics": {
+        "M3": {
+          "AUPRC": 0.6723967719118935,
+          "AUROC": 0.5763775088637537
+        },
+        "M3_slope": {
+          "AUPRC": 0.6605215818965855,
+          "AUROC": 0.5688194834013602
+        },
+        "original_equal": {
+          "AUPRC": 0.6836810091998371,
+          "AUROC": 0.5954259437859767
+        },
+        "original_equal_slope": {
+          "AUPRC": 0.6741622283669659,
+          "AUROC": 0.592272851627808
+        },
+        "original_stratified": {
+          "AUPRC": 0.6837852991682986,
+          "AUROC": 0.5923806260311109
+        },
+        "drug_equal": {
+          "AUPRC": 0.6843757022893646,
+          "AUROC": 0.587867918323583
+        },
+        "drug_global": {
+          "AUPRC": 0.6848377545208122,
+          "AUROC": 0.5888461782920245
+        },
+        "drug_stratified": {
+          "AUPRC": 0.6832934797312523,
+          "AUROC": 0.5870748092531233
+        }
+      },
+      "paired_AUPRC_candidate_minus": {
+        "original_equal": {
+          "delta": -0.00038752946858466863,
+          "ci": [
+            -0.012393080413600327,
+            0.011047854255777218
+          ]
+        },
+        "M3": {
+          "delta": 0.010896707819358697,
+          "ci": [
+            -0.013409310763149756,
+            0.03494404268884238
+          ]
+        }
+      }
+    },
+    "Brier_difference_contributions_by_route": {
+      "-1": {
+        "origins": 249,
+        "patients": 190,
+        "original_equal_minus_M3": -0.0006308814725977229,
+        "stratified_minus_original_equal": 1.519223779987769e-06
+      },
+      "0": {
+        "origins": 356,
+        "patients": 272,
+        "original_equal_minus_M3": 0.0002294056868622496,
+        "stratified_minus_original_equal": 0.00015633758973222778
+      },
+      "1": {
+        "origins": 141,
+        "patients": 116,
+        "original_equal_minus_M3": 0.00017340878454551872,
+        "stratified_minus_original_equal": -0.0004721990266684725
+      },
+      "2": {
+        "origins": 329,
+        "patients": 251,
+        "original_equal_minus_M3": -0.001068095435057495,
+        "stratified_minus_original_equal": 0.0004288594431262234
+      },
+      "3": {
+        "origins": 536,
+        "patients": 387,
+        "original_equal_minus_M3": -0.0006820682075934364,
+        "stratified_minus_original_equal": 0.00034583147194443276
+      }
+    },
+    "folds": [
+      {
+        "fold": 0,
+        "alpha": {
+          "original_stratified": [
+            0.26796690574503607,
+            0.44122743527596164
+          ],
+          "drug_global": [
+            0.36922965557772186
+          ],
+          "drug_stratified": [
+            0.27920078813968857,
+            0.4804863581367966
+          ]
+        },
+        "calibration_patients": 300,
+        "calibration_origins": 416,
+        "calibration_non_NE_origins": 231,
+        "eval_non_NE_origins": 269,
+        "Brier": {
+          "M3": 0.21105334705809872,
+          "M3_slope": 0.21169036240242675,
+          "original_equal": 0.2098162257368958,
+          "original_equal_slope": 0.21051418473837682,
+          "original_stratified": 0.20891484069202568,
+          "drug_equal": 0.2103170336648714,
+          "drug_global": 0.20940216289270772,
+          "drug_stratified": 0.20950117404531834
+        }
+      },
+      {
+        "fold": 1,
+        "alpha": {
+          "original_stratified": [
+            0.4464614730988855,
+            0.38434466014419116
+          ],
+          "drug_global": [
+            0.3787142091747336
+          ],
+          "drug_stratified": [
+            0.4119127642886398,
+            0.3814455652367969
+          ]
+        },
+        "calibration_patients": 300,
+        "calibration_origins": 416,
+        "calibration_non_NE_origins": 231,
+        "eval_non_NE_origins": 306,
+        "Brier": {
+          "M3": 0.19391628412620623,
+          "M3_slope": 0.1922657047179413,
+          "original_equal": 0.1908317262188891,
+          "original_equal_slope": 0.19041156065292364,
+          "original_stratified": 0.19059998566407313,
+          "drug_equal": 0.19199514627550046,
+          "drug_global": 0.19148088167147376,
+          "drug_stratified": 0.19146775430552618
+        }
+      },
+      {
+        "fold": 2,
+        "alpha": {
+          "original_stratified": [
+            0.6014460188523786,
+            0.3860132008201093
+          ],
+          "drug_global": [
+            0.5128670765079215
+          ],
+          "drug_stratified": [
+            0.6315469871668432,
+            0.41848036122294974
+          ]
+        },
+        "calibration_patients": 300,
+        "calibration_origins": 416,
+        "calibration_non_NE_origins": 231,
+        "eval_non_NE_origins": 303,
+        "Brier": {
+          "M3": 0.19934965111936398,
+          "M3_slope": 0.19977597276493708,
+          "original_equal": 0.1977097721561171,
+          "original_equal_slope": 0.19834392766539768,
+          "original_stratified": 0.19865995792286947,
+          "drug_equal": 0.19782743578307968,
+          "drug_global": 0.19793124365779277,
+          "drug_stratified": 0.19878264986232227
+        }
+      }
+    ]
+  },
+  "reserved": {
+    "patients": 1937,
+    "origins": 2682,
+    "positives": 812,
+    "metrics": {
+      "M3": {
+        "Brier": 0.20416273362536863,
+        "AUPRC": 0.4333658736851027,
+        "calibration": {
+          "calibration_in_the_large_logit_intercept": 0.173690475306406,
+          "joint_intercept": -0.08670264030699781,
+          "slope": 0.673486611236184
+        }
+      },
+      "M3_slope": {
+        "Brier": 0.20242295360172174,
+        "AUPRC": 0.4333658736851027,
+        "calibration": {
+          "calibration_in_the_large_logit_intercept": 0.16511481248142412,
+          "joint_intercept": 0.10131088482318518,
+          "slope": 0.9218941733922899
+        }
+      },
+      "original_equal": {
+        "Brier": 0.20267717848807584,
+        "AUPRC": 0.42910425130603114,
+        "calibration": {
+          "calibration_in_the_large_logit_intercept": 0.18858867253577127,
+          "joint_intercept": 0.010242755572554385,
+          "slope": 0.7819930408731869
+        }
+      },
+      "original_equal_slope": {
+        "Brier": 0.20212206114566,
+        "AUPRC": 0.42910425130603114,
+        "calibration": {
+          "calibration_in_the_large_logit_intercept": 0.18286535237984164,
+          "joint_intercept": 0.09629157567123314,
+          "slope": 0.8949368957369719
+        }
+      },
+      "original_stratified": {
+        "Brier": 0.20320620666550523,
+        "AUPRC": 0.4302342358060961,
+        "calibration": {
+          "calibration_in_the_large_logit_intercept": 0.19421960535146712,
+          "joint_intercept": -0.0016246107262195553,
+          "slope": 0.7628108955595635
+        }
+      },
+      "drug_equal": {
+        "Brier": 0.20289682368455372,
+        "AUPRC": 0.42894472492509494,
+        "calibration": {
+          "calibration_in_the_large_logit_intercept": 0.18390238056051111,
+          "joint_intercept": -0.0063278363073481225,
+          "slope": 0.765706986718168
+        }
+      },
+      "drug_global": {
+        "Brier": 0.2029107864967569,
+        "AUPRC": 0.4288780029584908,
+        "calibration": {
+          "calibration_in_the_large_logit_intercept": 0.18397219311204432,
+          "joint_intercept": -0.006593809065626233,
+          "slope": 0.7653260930584385
+        }
+      },
+      "drug_stratified": {
+        "Brier": 0.20364107938172935,
+        "AUPRC": 0.4286625868086703,
+        "calibration": {
+          "calibration_in_the_large_logit_intercept": 0.1914476390565707,
+          "joint_intercept": -0.020633736283334536,
+          "slope": 0.7421524842117696
+        }
+      }
+    },
+    "paired_Brier": {
+      "original_equal_minus_M3": {
+        "delta": -0.0014855551372928199,
+        "ci": [
+          -0.0038026144625994797,
+          0.0009606687773209195
+        ]
+      },
+      "original_stratified_minus_original_equal": {
+        "delta": 0.0005290281774294097,
+        "ci": [
+          -0.00014510561313626577,
+          0.001154922360736885
+        ]
+      },
+      "drug_equal_minus_original_equal": {
+        "delta": 0.00021964519647791215,
+        "ci": [
+          -0.0006493247105438645,
+          0.001090797536690993
+        ]
+      },
+      "drug_global_minus_drug_equal": {
+        "delta": 1.3962812203147196e-05,
+        "ci": [
+          2.10029032327894e-06,
+          2.662996583827346e-05
+        ]
+      },
+      "drug_stratified_minus_drug_global": {
+        "delta": 0.0007302928849724436,
+        "ci": [
+          -2.2090553456405008e-05,
+          0.0014439212267009088
+        ]
+      },
+      "drug_stratified_minus_original_equal": {
+        "delta": 0.0009639008936535029,
+        "ci": [
+          -0.00019078063489458082,
+          0.002150090221956321
+        ]
+      },
+      "drug_stratified_minus_M3": {
+        "delta": -0.0005216542436393162,
+        "ci": [
+          -0.0030167006551488533,
+          0.002054262081506786
+        ]
+      },
+      "M3_slope_minus_M3": {
+        "delta": -0.0017397800236468924,
+        "ci": [
+          -0.002981826214200743,
+          -0.0005588818019336227
+        ]
+      },
+      "original_equal_minus_M3_slope": {
+        "delta": 0.00025422488635407265,
+        "ci": [
+          -0.001753176365714689,
+          0.0024768327069781466
+        ]
+      },
+      "original_equal_slope_minus_M3_slope": {
+        "delta": -0.00030089245606173566,
+        "ci": [
+          -0.002092090941349199,
+          0.001677679365875395
+        ]
+      }
+    },
+    "paired_AUPRC_candidate_minus": {
+      "original_equal": {
+        "delta": -0.000441664497360883,
+        "ci": [
+          -0.009025198654799137,
+          0.008381235419885011
+        ]
+      },
+      "M3": {
+        "delta": -0.004703286876432344,
+        "ci": [
+          -0.02008634951349236,
+          0.011416694551910155
+        ]
+      }
+    },
+    "confirmed": {
+      "patients": 1083,
+      "origins": 1431,
+      "positives": 812,
+      "metrics": {
+        "M3": {
+          "AUPRC": 0.6150249556917268,
+          "AUROC": 0.551957122826329
+        },
+        "M3_slope": {
+          "AUPRC": 0.6150249556917268,
+          "AUROC": 0.551957122826329
+        },
+        "original_equal": {
+          "AUPRC": 0.613738096413217,
+          "AUROC": 0.5625680876064176
+        },
+        "original_equal_slope": {
+          "AUPRC": 0.613738096413217,
+          "AUROC": 0.5625680876064176
+        },
+        "original_stratified": {
+          "AUPRC": 0.6168275147302966,
+          "AUROC": 0.5611816557682815
+        },
+        "drug_equal": {
+          "AUPRC": 0.6132894814048215,
+          "AUROC": 0.5588045410666003
+        },
+        "drug_global": {
+          "AUPRC": 0.6133858946046169,
+          "AUROC": 0.5588517164410548
+        },
+        "drug_stratified": {
+          "AUPRC": 0.6159899862156664,
+          "AUROC": 0.5573211376254188
+        }
+      },
+      "paired_AUPRC_candidate_minus": {
+        "original_equal": {
+          "delta": 0.0022518898024496137,
+          "ci": [
+            -0.007071013037938911,
+            0.011707800436604637
+          ]
+        },
+        "M3": {
+          "delta": 0.0009650305239397028,
+          "ci": [
+            -0.016388919929022566,
+            0.018808995080531465
+          ]
+        }
+      }
+    },
+    "Brier_difference_contributions_by_route": {
+      "-1": {
+        "origins": 354,
+        "patients": 284,
+        "original_equal_minus_M3": -0.0008752219470666688,
+        "stratified_minus_original_equal": 7.44552924986739e-05
+      },
+      "0": {
+        "origins": 578,
+        "patients": 465,
+        "original_equal_minus_M3": 0.0014425009332492272,
+        "stratified_minus_original_equal": 0.0006635957387173541
+      },
+      "1": {
+        "origins": 234,
+        "patients": 189,
+        "original_equal_minus_M3": 0.00011710954749338115,
+        "stratified_minus_original_equal": -4.597370414138879e-06
+      },
+      "2": {
+        "origins": 619,
+        "patients": 468,
+        "original_equal_minus_M3": -0.0018475674120708163,
+        "stratified_minus_original_equal": 5.3795098962982485e-05
+      },
+      "3": {
+        "origins": 897,
+        "patients": 638,
+        "original_equal_minus_M3": -0.00032237625889793356,
+        "stratified_minus_original_equal": 0.00017665213388863218
+      }
+    },
+    "folds": [
+      {
+        "fold": 3,
+        "alpha": {
+          "original_stratified": [
+            0.32595596527200704,
+            0.5820409780905815
+          ],
+          "drug_global": [
+            0.5024371755368617
+          ],
+          "drug_stratified": [
+            0.3334319250996699,
+            0.6251533787974104
+          ]
+        },
+        "calibration_patients": 300,
+        "calibration_origins": 416,
+        "calibration_non_NE_origins": 231,
+        "eval_non_NE_origins": 1490,
+        "Brier": {
+          "M3": 0.2041627336253687,
+          "M3_slope": 0.20242295360172177,
+          "original_equal": 0.20267717848807584,
+          "original_equal_slope": 0.20212206114566003,
+          "original_stratified": 0.20320620666550523,
+          "drug_equal": 0.20289682368455375,
+          "drug_global": 0.2029107864967569,
+          "drug_stratified": 0.20364107938172935
+        }
+      }
+    ]
+  },
+  "protocol": {
+    "primary": "drug_stratified",
+    "reference": "original_equal",
+    "drugs": [
+      "norepinephrine",
+      "vasopressin",
+      "epinephrine",
+      "phenylephrine",
+      "dopamine"
+    ],
+    "history": [
+      "active at origin",
+      "fraction covered 0-6 h previously",
+      "fraction covered 6-24 h previously"
+    ],
+    "alpha": "weight of clinical branch; strata [no non-NE currently active, any non-NE currently active]",
+    "fitting": "minimize summed patient-weighted IPCW Brier plus sum((alpha-0.5)^2) on independent calibration group; profile common logit intercept",
+    "routes": {
+      "-1": "first outcome unconfirmed",
+      "0": "first stop sustained",
+      "1": "first restart then R24 success",
+      "2": "first restart and R24 negative",
+      "3": "no stop before horizon or competing exit"
+    },
+    "secondary_calibration_check": "After the primary analysis, applied the archived regularized logit slope/intercept recalibration equally to M3 and original 1:1, using only calibration labels.",
+    "review": "development OOF and previously reviewed internal MIMIC replication; no external validation"
+  }
+}
