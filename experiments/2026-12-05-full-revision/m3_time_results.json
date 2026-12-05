@@ -1,0 +1,888 @@
+{
+  "development": {
+    "patients": 1154,
+    "origins": 1611,
+    "metrics": {
+      "control": {
+        "Brier": 0.2015205309509929,
+        "AUPRC": 0.45778588461802877,
+        "calibration": {
+          "calibration_in_the_large_logit_intercept": 0.12592553483831914,
+          "joint_intercept": -0.011405116664434667,
+          "slope": 0.8261849235388553
+        }
+      },
+      "time": {
+        "Brier": 0.20231057047901385,
+        "AUPRC": 0.44691424213882314,
+        "calibration": {
+          "calibration_in_the_large_logit_intercept": 0.1299993671739777,
+          "joint_intercept": -0.03836216439284379,
+          "slope": 0.7878894793418421
+        }
+      }
+    },
+    "selected_epochs": {
+      "0": {
+        "control": [
+          14,
+          9,
+          7
+        ],
+        "time": [
+          15,
+          9,
+          10
+        ]
+      },
+      "1": {
+        "control": [
+          8,
+          7,
+          6
+        ],
+        "time": [
+          8,
+          7,
+          6
+        ]
+      },
+      "2": {
+        "control": [
+          2,
+          3,
+          1
+        ],
+        "time": [
+          3,
+          9,
+          5
+        ]
+      }
+    },
+    "control_archive_max_probability_difference": 0.0,
+    "paired_Brier": {
+      "delta": 0.0007900395280209236,
+      "ci": [
+        -0.002171878051551217,
+        0.003758131859409214
+      ]
+    },
+    "Brier_contributions": {
+      "sustained": {
+        "origins": 497,
+        "control": 0.14014772447642554,
+        "time": 0.13999959580248955,
+        "delta": -0.00014812867393598772
+      },
+      "restart": {
+        "origins": 329,
+        "control": 0.022251955131896286,
+        "time": 0.022768936473235135,
+        "delta": 0.0005169813413388492
+      },
+      "other": {
+        "origins": 785,
+        "control": 0.03912085134267107,
+        "time": 0.03954203820328911,
+        "delta": 0.0004211868606180391
+      }
+    },
+    "confirmed": {
+      "patients": 614,
+      "sustained": 497,
+      "restart": 329,
+      "primary_head": {
+        "control": {
+          "AUROC": 0.5763775088637537,
+          "AUPRC": 0.6723967719118935
+        },
+        "time": {
+          "AUROC": 0.5757363893364137,
+          "AUPRC": 0.6648097486802822
+        },
+        "paired_AUPRC": {
+          "delta": -0.007587023231611312,
+          "ci": [
+            -0.027024998467736653,
+            0.011512158198308836
+          ]
+        },
+        "paired_AUROC": {
+          "delta": -0.0006411195273400283,
+          "ci": [
+            -0.021372172136801433,
+            0.020268506145761454
+          ]
+        }
+      },
+      "conditional_head": {
+        "control": {
+          "AUROC": 0.5510781585499644,
+          "AUPRC": 0.6554221618596243
+        },
+        "time": {
+          "AUROC": 0.5278914628855353,
+          "AUPRC": 0.628923393502224
+        },
+        "paired_AUPRC": {
+          "delta": -0.026498768357400393,
+          "ci": [
+            -0.05343630928376887,
+            0.0009010949626673512
+          ]
+        },
+        "paired_AUROC": {
+          "delta": -0.023186695664429102,
+          "ci": [
+            -0.05277137128308368,
+            0.004822015957563042
+          ]
+        }
+      }
+    },
+    "single_seeds": {
+      "1203": {
+        "patients": 1154,
+        "origins": 1611,
+        "metrics": {
+          "control": {
+            "Brier": 0.2081706199364272,
+            "AUPRC": 0.43821732337886576,
+            "calibration": {
+              "calibration_in_the_large_logit_intercept": 0.14593025113747615,
+              "joint_intercept": -0.22308424125647686,
+              "slope": 0.5454529090233857
+            }
+          },
+          "time": {
+            "Brier": 0.21233445925082725,
+            "AUPRC": 0.4112894428873693,
+            "calibration": {
+              "calibration_in_the_large_logit_intercept": 0.13798127374389904,
+              "joint_intercept": -0.26018036699512825,
+              "slope": 0.5135051884361328
+            }
+          }
+        },
+        "selected_epochs": {
+          "0": {
+            "control": [
+              14
+            ],
+            "time": [
+              15
+            ]
+          },
+          "1": {
+            "control": [
+              8
+            ],
+            "time": [
+              8
+            ]
+          },
+          "2": {
+            "control": [
+              2
+            ],
+            "time": [
+              3
+            ]
+          }
+        },
+        "control_archive_max_probability_difference": 0.0,
+        "confirmed": {
+          "patients": 614,
+          "sustained": 497,
+          "restart": 329,
+          "primary_head": {
+            "control": {
+              "AUROC": 0.5574769183152926,
+              "AUPRC": 0.6566086741101382
+            },
+            "time": {
+              "AUROC": 0.5408437354055495,
+              "AUPRC": 0.6416454675771872
+            }
+          },
+          "conditional_head": {
+            "control": {
+              "AUROC": 0.5398820561145393,
+              "AUPRC": 0.6434986739584068
+            },
+            "time": {
+              "AUROC": 0.5023959078888101,
+              "AUPRC": 0.6150308252018704
+            }
+          }
+        }
+      },
+      "1204": {
+        "patients": 1154,
+        "origins": 1611,
+        "metrics": {
+          "control": {
+            "Brier": 0.20816786748515248,
+            "AUPRC": 0.42836432482274134,
+            "calibration": {
+              "calibration_in_the_large_logit_intercept": 0.10345747237044675,
+              "joint_intercept": -0.2186437077643778,
+              "slope": 0.5877828899643953
+            }
+          },
+          "time": {
+            "Brier": 0.20518055945864208,
+            "AUPRC": 0.44155154908688493,
+            "calibration": {
+              "calibration_in_the_large_logit_intercept": 0.11348859772238354,
+              "joint_intercept": -0.14580171661331087,
+              "slope": 0.6691748053126527
+            }
+          }
+        },
+        "selected_epochs": {
+          "0": {
+            "control": [
+              9
+            ],
+            "time": [
+              9
+            ]
+          },
+          "1": {
+            "control": [
+              7
+            ],
+            "time": [
+              7
+            ]
+          },
+          "2": {
+            "control": [
+              3
+            ],
+            "time": [
+              9
+            ]
+          }
+        },
+        "control_archive_max_probability_difference": 0.0,
+        "confirmed": {
+          "patients": 614,
+          "sustained": 497,
+          "restart": 329,
+          "primary_head": {
+            "control": {
+              "AUROC": 0.5660118220230085,
+              "AUPRC": 0.6597731887368314
+            },
+            "time": {
+              "AUROC": 0.5768666388479745,
+              "AUPRC": 0.6643394759023868
+            }
+          },
+          "conditional_head": {
+            "control": {
+              "AUROC": 0.5364885441336181,
+              "AUPRC": 0.6443109972449735
+            },
+            "time": {
+              "AUROC": 0.5443021883730763,
+              "AUPRC": 0.6318648487994485
+            }
+          }
+        }
+      },
+      "1205": {
+        "patients": 1154,
+        "origins": 1611,
+        "metrics": {
+          "control": {
+            "Brier": 0.20175669557813508,
+            "AUPRC": 0.444288128698615,
+            "calibration": {
+              "calibration_in_the_large_logit_intercept": 0.12912728178975014,
+              "joint_intercept": -0.02467035188676381,
+              "slope": 0.8051428396506152
+            }
+          },
+          "time": {
+            "Brier": 0.20350326217311204,
+            "AUPRC": 0.4456785858522012,
+            "calibration": {
+              "calibration_in_the_large_logit_intercept": 0.14589805899864638,
+              "joint_intercept": -0.11058998716770918,
+              "slope": 0.6775445221402934
+            }
+          }
+        },
+        "selected_epochs": {
+          "0": {
+            "control": [
+              7
+            ],
+            "time": [
+              10
+            ]
+          },
+          "1": {
+            "control": [
+              6
+            ],
+            "time": [
+              6
+            ]
+          },
+          "2": {
+            "control": [
+              1
+            ],
+            "time": [
+              5
+            ]
+          }
+        },
+        "control_archive_max_probability_difference": 0.0,
+        "confirmed": {
+          "patients": 614,
+          "sustained": 497,
+          "restart": 329,
+          "primary_head": {
+            "control": {
+              "AUROC": 0.5827265265967883,
+              "AUPRC": 0.6676787976297419
+            },
+            "time": {
+              "AUROC": 0.5828246289382563,
+              "AUPRC": 0.6752114697009799
+            }
+          },
+          "conditional_head": {
+            "control": {
+              "AUROC": 0.5721549630112721,
+              "AUPRC": 0.6664190622336406
+            },
+            "time": {
+              "AUROC": 0.5178408089159829,
+              "AUPRC": 0.6268847582121153
+            }
+          }
+        }
+      }
+    },
+    "folds": {
+      "0": {
+        "patients": 390,
+        "origins": 551,
+        "metrics": {
+          "control": {
+            "Brier": 0.21105334705809872,
+            "AUPRC": 0.5420313747508669,
+            "calibration": {
+              "calibration_in_the_large_logit_intercept": 0.3150551670580569,
+              "joint_intercept": 0.16158952595792986,
+              "slope": 0.8107921978815283
+            }
+          },
+          "time": {
+            "Brier": 0.21522478261441758,
+            "AUPRC": 0.5172549840461044,
+            "calibration": {
+              "calibration_in_the_large_logit_intercept": 0.31472683392032375,
+              "joint_intercept": 0.05614136418406879,
+              "slope": 0.6805910778137187
+            }
+          }
+        },
+        "selected_epochs": {
+          "0": {
+            "control": [
+              14,
+              9,
+              7
+            ],
+            "time": [
+              15,
+              9,
+              10
+            ]
+          }
+        },
+        "control_archive_max_probability_difference": 0.0,
+        "confirmed": {
+          "patients": 217,
+          "sustained": 186,
+          "restart": 107,
+          "primary_head": {
+            "control": {
+              "AUROC": 0.6220715735104224,
+              "AUPRC": 0.7482158882682597
+            },
+            "time": {
+              "AUROC": 0.6105192768861833,
+              "AUPRC": 0.7334210042887881
+            }
+          },
+          "conditional_head": {
+            "control": {
+              "AUROC": 0.6080059029699318,
+              "AUPRC": 0.727822029622454
+            },
+            "time": {
+              "AUROC": 0.5734873639549899,
+              "AUPRC": 0.7011145332362521
+            }
+          }
+        }
+      },
+      "1": {
+        "patients": 379,
+        "origins": 528,
+        "metrics": {
+          "control": {
+            "Brier": 0.1939162841262063,
+            "AUPRC": 0.4223180407634947,
+            "calibration": {
+              "calibration_in_the_large_logit_intercept": 0.008476325075892282,
+              "joint_intercept": -0.19799578722085676,
+              "slope": 0.7210794345792447
+            }
+          },
+          "time": {
+            "Brier": 0.195719155628628,
+            "AUPRC": 0.3946137322694765,
+            "calibration": {
+              "calibration_in_the_large_logit_intercept": 0.033615057986056567,
+              "joint_intercept": -0.14049534912896966,
+              "slope": 0.7816236014624259
+            }
+          }
+        },
+        "selected_epochs": {
+          "1": {
+            "control": [
+              8,
+              7,
+              6
+            ],
+            "time": [
+              8,
+              7,
+              6
+            ]
+          }
+        },
+        "control_archive_max_probability_difference": 0.0,
+        "confirmed": {
+          "patients": 187,
+          "sustained": 152,
+          "restart": 101,
+          "primary_head": {
+            "control": {
+              "AUROC": 0.5941461372877302,
+              "AUPRC": 0.6716384089126968
+            },
+            "time": {
+              "AUROC": 0.58105118392729,
+              "AUPRC": 0.6545511838069524
+            }
+          },
+          "conditional_head": {
+            "control": {
+              "AUROC": 0.5874192776847643,
+              "AUPRC": 0.669831987979438
+            },
+            "time": {
+              "AUROC": 0.5516323845969864,
+              "AUPRC": 0.6302821852543027
+            }
+          }
+        }
+      },
+      "2": {
+        "patients": 385,
+        "origins": 532,
+        "metrics": {
+          "control": {
+            "Brier": 0.199349651119364,
+            "AUPRC": 0.37921383566834455,
+            "calibration": {
+              "calibration_in_the_large_logit_intercept": 0.04744954211555203,
+              "joint_intercept": 0.16835919266584765,
+              "slope": 1.1464776803370293
+            }
+          },
+          "time": {
+            "Brier": 0.19571733280495868,
+            "AUPRC": 0.4102952290527544,
+            "calibration": {
+              "calibration_in_the_large_logit_intercept": 0.041297130476388846,
+              "joint_intercept": 0.0753713283294607,
+              "slope": 1.0434390777281597
+            }
+          }
+        },
+        "selected_epochs": {
+          "2": {
+            "control": [
+              2,
+              3,
+              1
+            ],
+            "time": [
+              3,
+              9,
+              5
+            ]
+          }
+        },
+        "control_archive_max_probability_difference": 0.0,
+        "confirmed": {
+          "patients": 210,
+          "sustained": 159,
+          "restart": 121,
+          "primary_head": {
+            "control": {
+              "AUROC": 0.4892244841752542,
+              "AUPRC": 0.546286059501833
+            },
+            "time": {
+              "AUROC": 0.5264281288012669,
+              "AUPRC": 0.5792360203668893
+            }
+          },
+          "conditional_head": {
+            "control": {
+              "AUROC": 0.4805489890064492,
+              "AUPRC": 0.5532997048769517
+            },
+            "time": {
+              "AUROC": 0.5288953661839297,
+              "AUPRC": 0.5581313700995929
+            }
+          }
+        }
+      }
+    }
+  },
+  "reserved": {
+    "patients": 1937,
+    "origins": 2682,
+    "metrics": {
+      "control": {
+        "Brier": 0.20416273362536863,
+        "AUPRC": 0.4333658736851027,
+        "calibration": {
+          "calibration_in_the_large_logit_intercept": 0.173690475306406,
+          "joint_intercept": -0.08670264030699781,
+          "slope": 0.673486611236184
+        }
+      },
+      "time": {
+        "Brier": 0.20242367102794206,
+        "AUPRC": 0.42984811257068906,
+        "calibration": {
+          "calibration_in_the_large_logit_intercept": 0.16792682599771994,
+          "joint_intercept": 0.03250923989233345,
+          "slope": 0.832442863842037
+        }
+      }
+    },
+    "selected_epochs": {
+      "3": {
+        "control": [
+          10,
+          11,
+          5
+        ],
+        "time": [
+          10,
+          7,
+          5
+        ]
+      }
+    },
+    "control_archive_max_probability_difference": 0.0,
+    "paired_Brier": {
+      "delta": -0.0017390625974266101,
+      "ci": [
+        -0.0034530935500184192,
+        -9.589912760978146e-05
+      ]
+    },
+    "Brier_contributions": {
+      "sustained": {
+        "origins": 812,
+        "control": 0.14184157062303254,
+        "time": 0.14265608776077598,
+        "delta": 0.0008145171377434424
+      },
+      "restart": {
+        "origins": 619,
+        "control": 0.027407813841063205,
+        "time": 0.02601862878739241,
+        "delta": -0.0013891850536707946
+      },
+      "other": {
+        "origins": 1251,
+        "control": 0.0349133491612729,
+        "time": 0.033748954479773656,
+        "delta": -0.001164394681499245
+      }
+    },
+    "confirmed": {
+      "patients": 1083,
+      "sustained": 812,
+      "restart": 619,
+      "primary_head": {
+        "control": {
+          "AUROC": 0.551957122826329,
+          "AUPRC": 0.6150249556917268
+        },
+        "time": {
+          "AUROC": 0.5493423840162842,
+          "AUPRC": 0.6065311585450015
+        },
+        "paired_AUPRC": {
+          "delta": -0.008493797146725157,
+          "ci": [
+            -0.021224400293897175,
+            0.005685440622565976
+          ]
+        },
+        "paired_AUROC": {
+          "delta": -0.0026147388100448143,
+          "ci": [
+            -0.014128750308474967,
+            0.008288353270151648
+          ]
+        }
+      },
+      "conditional_head": {
+        "control": {
+          "AUROC": 0.5495948596314206,
+          "AUPRC": 0.6115304070523544
+        },
+        "time": {
+          "AUROC": 0.5472168713116938,
+          "AUPRC": 0.6037081704357954
+        },
+        "paired_AUPRC": {
+          "delta": -0.007822236616559008,
+          "ci": [
+            -0.023157760179531535,
+            0.007420131256988916
+          ]
+        },
+        "paired_AUROC": {
+          "delta": -0.002377988319726798,
+          "ci": [
+            -0.015512144771870623,
+            0.009737301438314503
+          ]
+        }
+      }
+    },
+    "single_seeds": {
+      "1203": {
+        "patients": 1937,
+        "origins": 2682,
+        "metrics": {
+          "control": {
+            "Brier": 0.21215822607965307,
+            "AUPRC": 0.4256081955535602,
+            "calibration": {
+              "calibration_in_the_large_logit_intercept": 0.2455505470955493,
+              "joint_intercept": -0.22055168674979975,
+              "slope": 0.4542513074437785
+            }
+          },
+          "time": {
+            "Brier": 0.20884025135715312,
+            "AUPRC": 0.41971312535953575,
+            "calibration": {
+              "calibration_in_the_large_logit_intercept": 0.2178051453253527,
+              "joint_intercept": -0.16011716787392227,
+              "slope": 0.5534797123872058
+            }
+          }
+        },
+        "selected_epochs": {
+          "3": {
+            "control": [
+              10
+            ],
+            "time": [
+              10
+            ]
+          }
+        },
+        "control_archive_max_probability_difference": 0.0,
+        "confirmed": {
+          "patients": 1083,
+          "sustained": 812,
+          "restart": 619,
+          "primary_head": {
+            "control": {
+              "AUROC": 0.5443212643000354,
+              "AUPRC": 0.6119221033725795
+            },
+            "time": {
+              "AUROC": 0.5412701532762861,
+              "AUPRC": 0.6018483438609112
+            }
+          },
+          "conditional_head": {
+            "control": {
+              "AUROC": 0.5469975931822848,
+              "AUPRC": 0.6139979027537918
+            },
+            "time": {
+              "AUROC": 0.5438067032712627,
+              "AUPRC": 0.6021608904624963
+            }
+          }
+        }
+      },
+      "1204": {
+        "patients": 1937,
+        "origins": 2682,
+        "metrics": {
+          "control": {
+            "Brier": 0.21322340435540704,
+            "AUPRC": 0.4174660405447912,
+            "calibration": {
+              "calibration_in_the_large_logit_intercept": 0.18100934033496305,
+              "joint_intercept": -0.2776522887497438,
+              "slope": 0.41908083862002615
+            }
+          },
+          "time": {
+            "Brier": 0.20313320612366767,
+            "AUPRC": 0.4301954725102652,
+            "calibration": {
+              "calibration_in_the_large_logit_intercept": 0.16407639050828401,
+              "joint_intercept": -0.03959731156891921,
+              "slope": 0.7448285597846441
+            }
+          }
+        },
+        "selected_epochs": {
+          "3": {
+            "control": [
+              11
+            ],
+            "time": [
+              7
+            ]
+          }
+        },
+        "control_archive_max_probability_difference": 0.0,
+        "confirmed": {
+          "patients": 1083,
+          "sustained": 812,
+          "restart": 619,
+          "primary_head": {
+            "control": {
+              "AUROC": 0.5500797176466476,
+              "AUPRC": 0.613971019010789
+            },
+            "time": {
+              "AUROC": 0.5526049106070335,
+              "AUPRC": 0.6121101467512486
+            }
+          },
+          "conditional_head": {
+            "control": {
+              "AUROC": 0.5454180917561033,
+              "AUPRC": 0.6081243386666652
+            },
+            "time": {
+              "AUROC": 0.5517754102728746,
+              "AUPRC": 0.611353867610966
+            }
+          }
+        }
+      },
+      "1205": {
+        "patients": 1937,
+        "origins": 2682,
+        "metrics": {
+          "control": {
+            "Brier": 0.2047959910467937,
+            "AUPRC": 0.42130640792579993,
+            "calibration": {
+              "calibration_in_the_large_logit_intercept": 0.11578812933591533,
+              "joint_intercept": -0.08983580997431939,
+              "slope": 0.7322564942423045
+            }
+          },
+          "time": {
+            "Brier": 0.2041432516523346,
+            "AUPRC": 0.41922041247876085,
+            "calibration": {
+              "calibration_in_the_large_logit_intercept": 0.13068575776064809,
+              "joint_intercept": 0.03014511060863645,
+              "slope": 0.8737710127770014
+            }
+          }
+        },
+        "selected_epochs": {
+          "3": {
+            "control": [
+              5
+            ],
+            "time": [
+              5
+            ]
+          }
+        },
+        "control_archive_max_probability_difference": 0.0,
+        "confirmed": {
+          "patients": 1083,
+          "sustained": 812,
+          "restart": 619,
+          "primary_head": {
+            "control": {
+              "AUROC": 0.5432113325732857,
+              "AUPRC": 0.6075925230324212
+            },
+            "time": {
+              "AUROC": 0.541081451778468,
+              "AUPRC": 0.6036716278391829
+            }
+          },
+          "conditional_head": {
+            "control": {
+              "AUROC": 0.5424032358812403,
+              "AUPRC": 0.611359910626723
+            },
+            "time": {
+              "AUROC": 0.5357414614756282,
+              "AUPRC": 0.6054220400099146
+            }
+          }
+        }
+      }
+    }
+  },
+  "development_label_counts": {
+    "origins": 1671,
+    "at_risk": [
+      1671,
+      1115,
+      488
+    ],
+    "transitions": [
+      1115,
+      488,
+      313
+    ],
+    "exits": [
+      41,
+      253,
+      122
+    ]
+  }
+}
