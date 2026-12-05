@@ -1,0 +1,522 @@
+{
+  "development": {
+    "patients": 1154,
+    "origins": 1611,
+    "overall_Brier": {
+      "M3_slope": 0.20133595575350693,
+      "original_equal_slope": 0.19985175536100788
+    },
+    "overall_Brier_delta": {
+      "delta": -0.0014842003924990118,
+      "ci": [
+        -0.004779893252478997,
+        0.0018665964440760369
+      ]
+    },
+    "groups": {
+      "first_stop_sustained": {
+        "patients": 272,
+        "origins": 356,
+        "evaluable_origins": 356,
+        "observed_R24": 1.0,
+        "mean_probability": {
+          "M3_slope": 0.33223533864206267,
+          "original_equal_slope": 0.3324709162346632
+        },
+        "probability_delta": {
+          "delta": 0.00023557759260046886,
+          "ci": [
+            -0.007663609455586226,
+            0.00813595862631737
+          ]
+        },
+        "normalized_Brier": {
+          "M3_slope": 0.45620892096893617,
+          "original_equal_slope": 0.4559966662393767
+        },
+        "normalized_Brier_delta": {
+          "delta": -0.00021225472955947413,
+          "ci": [
+            -0.010720603414327378,
+            0.010320710370608915
+          ]
+        },
+        "contribution_to_overall_Brier_delta": {
+          "delta": -4.7821689502134555e-05,
+          "ci": [
+            -0.0023895723548023893,
+            0.002306132121780318
+          ]
+        },
+        "weight_fraction_down_at_least_5pp": 0.2326923076923077,
+        "weight_fraction_up_at_least_5pp": 0.21153846153846154,
+        "weight_fraction_down_at_least_10pp": 0.04807692307692308,
+        "weight_fraction_up_at_least_10pp": 0.05384615384615385
+      },
+      "first_restart_then_R24_success": {
+        "patients": 116,
+        "origins": 141,
+        "evaluable_origins": 141,
+        "observed_R24": 1.0,
+        "mean_probability": {
+          "M3_slope": 0.35738346790570524,
+          "original_equal_slope": 0.3588628711196429
+        },
+        "probability_delta": {
+          "delta": 0.0014794032139376098,
+          "ci": [
+            -0.009347183674141281,
+            0.013117597879460088
+          ]
+        },
+        "normalized_Brier": {
+          "M3_slope": 0.4248441136337265,
+          "original_equal_slope": 0.42382424379819594
+        },
+        "normalized_Brier_delta": {
+          "delta": -0.0010198698355305168,
+          "ci": [
+            -0.016092331741100946,
+            0.01317390149146753
+          ]
+        },
+        "contribution_to_overall_Brier_delta": {
+          "delta": -9.235389758486916e-05,
+          "ci": [
+            -0.001454574799781073,
+            0.001184689339250081
+          ]
+        },
+        "weight_fraction_down_at_least_5pp": 0.18660287081339713,
+        "weight_fraction_up_at_least_5pp": 0.19617224880382775,
+        "weight_fraction_down_at_least_10pp": 0.014354066985645933,
+        "weight_fraction_up_at_least_10pp": 0.06698564593301436
+      },
+      "first_restart_R24_negative": {
+        "patients": 251,
+        "origins": 329,
+        "evaluable_origins": 329,
+        "observed_R24": 0.0,
+        "mean_probability": {
+          "M3_slope": 0.311632959272086,
+          "original_equal_slope": 0.3045773428470793
+        },
+        "probability_delta": {
+          "delta": -0.0070556164250067015,
+          "ci": [
+            -0.014122846176289802,
+            0.0002962795557939622
+          ]
+        },
+        "normalized_Brier": {
+          "M3_slope": 0.10922430352441395,
+          "original_equal_slope": 0.10535541580926214
+        },
+        "normalized_Brier_delta": {
+          "delta": -0.0038688877151518176,
+          "ci": [
+            -0.009358937338759999,
+            0.0013684855529286404
+          ]
+        },
+        "contribution_to_overall_Brier_delta": {
+          "delta": -0.0007761243553359149,
+          "ci": [
+            -0.0018699958437606212,
+            0.0002738154092572412
+          ]
+        },
+        "weight_fraction_down_at_least_5pp": 0.2159827213822894,
+        "weight_fraction_up_at_least_5pp": 0.17494600431965443,
+        "weight_fraction_down_at_least_10pp": 0.07127429805615551,
+        "weight_fraction_up_at_least_10pp": 0.058315334773218146
+      },
+      "all_first_restarts": {
+        "patients": 358,
+        "origins": 470,
+        "evaluable_origins": 470,
+        "observed_R24": 0.31101190476190477,
+        "mean_probability": {
+          "M3_slope": 0.3258619121060539,
+          "original_equal_slope": 0.32146078839613557
+        },
+        "probability_delta": {
+          "delta": -0.004401123709918366,
+          "ci": [
+            -0.010206091359064546,
+            0.0018663207278653857
+          ]
+        },
+        "normalized_Brier": {
+          "M3_slope": 0.20738582184710191,
+          "original_equal_slope": 0.20440301260939187
+        },
+        "normalized_Brier_delta": {
+          "delta": -0.002982809237710074,
+          "ci": [
+            -0.009193591574451133,
+            0.003095152244362693
+          ]
+        },
+        "contribution_to_overall_Brier_delta": {
+          "delta": -0.0008684782529207841,
+          "ci": [
+            -0.0027011389464200466,
+            0.0008914402570696434
+          ]
+        },
+        "weight_fraction_down_at_least_5pp": 0.20684523809523808,
+        "weight_fraction_up_at_least_5pp": 0.18154761904761904,
+        "weight_fraction_down_at_least_10pp": 0.05357142857142857,
+        "weight_fraction_up_at_least_10pp": 0.06101190476190476
+      },
+      "no_stop_or_exit": {
+        "patients": 387,
+        "origins": 536,
+        "evaluable_origins": 536,
+        "observed_R24": 0.0,
+        "mean_probability": {
+          "M3_slope": 0.23306459542914873,
+          "original_equal_slope": 0.22693100269649935
+        },
+        "probability_delta": {
+          "delta": -0.00613359273264936,
+          "ci": [
+            -0.01167994268818091,
+            -0.0003290193818674355
+          ]
+        },
+        "normalized_Brier": {
+          "M3_slope": 0.06968771399271223,
+          "original_equal_slope": 0.06919972786747274
+        },
+        "normalized_Brier_delta": {
+          "delta": -0.0004879861252395025,
+          "ci": [
+            -0.0038168683548855326,
+            0.003023148076328094
+          ]
+        },
+        "contribution_to_overall_Brier_delta": {
+          "delta": -0.00015794005006668473,
+          "ci": [
+            -0.0012351600968401502,
+            0.0009764934020701089
+          ]
+        },
+        "weight_fraction_down_at_least_5pp": 0.19678714859437751,
+        "weight_fraction_up_at_least_5pp": 0.1459170013386881,
+        "weight_fraction_down_at_least_10pp": 0.03480589022757698,
+        "weight_fraction_up_at_least_10pp": 0.06157965194109773
+      },
+      "unconfirmed_first_outcome": {
+        "patients": 190,
+        "origins": 249,
+        "evaluable_origins": 249,
+        "observed_R24": 0.0,
+        "mean_probability": {
+          "M3_slope": 0.28757502882893365,
+          "original_equal_slope": 0.2830443459125744
+        },
+        "probability_delta": {
+          "delta": -0.00453068291635929,
+          "ci": [
+            -0.012886805498774526,
+            0.0037537680123772206
+          ]
+        },
+        "normalized_Brier": {
+          "M3_slope": 0.09765515539685263,
+          "original_equal_slope": 0.09509095864015421
+        },
+        "normalized_Brier_delta": {
+          "delta": -0.0025641967566984126,
+          "ci": [
+            -0.008288583688793249,
+            0.003061240918509184
+          ]
+        },
+        "contribution_to_overall_Brier_delta": {
+          "delta": -0.00040996040000940826,
+          "ci": [
+            -0.00133807565347528,
+            0.0004944221182149202
+          ]
+        },
+        "weight_fraction_down_at_least_5pp": 0.2140921409214092,
+        "weight_fraction_up_at_least_5pp": 0.14905149051490515,
+        "weight_fraction_down_at_least_10pp": 0.051490514905149054,
+        "weight_fraction_up_at_least_10pp": 0.05962059620596206
+      }
+    }
+  },
+  "reserved": {
+    "patients": 1937,
+    "origins": 2682,
+    "overall_Brier": {
+      "M3_slope": 0.20242295360172177,
+      "original_equal_slope": 0.20212206114566003
+    },
+    "overall_Brier_delta": {
+      "delta": -0.00030089245606173566,
+      "ci": [
+        -0.0020920909413491987,
+        0.0016776793658753945
+      ]
+    },
+    "groups": {
+      "first_stop_sustained": {
+        "patients": 465,
+        "origins": 578,
+        "evaluable_origins": 578,
+        "observed_R24": 1.0,
+        "mean_probability": {
+          "M3_slope": 0.3356626430461098,
+          "original_equal_slope": 0.33398990239417814
+        },
+        "probability_delta": {
+          "delta": -0.0016727406519316942,
+          "ci": [
+            -0.00600139270271986,
+            0.0027032309393222684
+          ]
+        },
+        "normalized_Brier": {
+          "M3_slope": 0.4511969451754766,
+          "original_equal_slope": 0.45363445231223987
+        },
+        "normalized_Brier_delta": {
+          "delta": 0.00243750713676324,
+          "ci": [
+            -0.0033896086099621152,
+            0.008213146856015771
+          ]
+        },
+        "contribution_to_overall_Brier_delta": {
+          "delta": 0.0005612432539991765,
+          "ci": [
+            -0.0007609667114087671,
+            0.0018902665230471054
+          ]
+        },
+        "weight_fraction_down_at_least_5pp": 0.15246636771300448,
+        "weight_fraction_up_at_least_5pp": 0.14349775784753363,
+        "weight_fraction_down_at_least_10pp": 0.01905829596412556,
+        "weight_fraction_up_at_least_10pp": 0.028026905829596414
+      },
+      "first_restart_then_R24_success": {
+        "patients": 189,
+        "origins": 234,
+        "evaluable_origins": 234,
+        "observed_R24": 1.0,
+        "mean_probability": {
+          "M3_slope": 0.3336007467705278,
+          "original_equal_slope": 0.3349473982006309
+        },
+        "probability_delta": {
+          "delta": 0.0013466514301030796,
+          "ci": [
+            -0.006307935188425473,
+            0.008551297930322433
+          ]
+        },
+        "normalized_Brier": {
+          "M3_slope": 0.45506646895397107,
+          "original_equal_slope": 0.4534665388037786
+        },
+        "normalized_Brier_delta": {
+          "delta": -0.0015999301501924573,
+          "ci": [
+            -0.011181049713674677,
+            0.00861187206991126
+          ]
+        },
+        "contribution_to_overall_Brier_delta": {
+          "delta": -0.00014000421293630433,
+          "ci": [
+            -0.0009980875768601405,
+            0.0007543548365086996
+          ]
+        },
+        "weight_fraction_down_at_least_5pp": 0.17404129793510326,
+        "weight_fraction_up_at_least_5pp": 0.1887905604719764,
+        "weight_fraction_down_at_least_10pp": 0.032448377581120944,
+        "weight_fraction_up_at_least_10pp": 0.02359882005899705
+      },
+      "first_restart_R24_negative": {
+        "patients": 468,
+        "origins": 619,
+        "evaluable_origins": 619,
+        "observed_R24": 0.0,
+        "mean_probability": {
+          "M3_slope": 0.3132230313841348,
+          "original_equal_slope": 0.3090602995380029
+        },
+        "probability_delta": {
+          "delta": -0.004162731846131964,
+          "ci": [
+            -0.008548268016285299,
+            9.186314322061493e-05
+          ]
+        },
+        "normalized_Brier": {
+          "M3_slope": 0.11035768532290696,
+          "original_equal_slope": 0.10888024647112853
+        },
+        "normalized_Brier_delta": {
+          "delta": -0.0014774388517784464,
+          "ci": [
+            -0.004550230564554815,
+            0.0015752939549497974
+          ]
+        },
+        "contribution_to_overall_Brier_delta": {
+          "delta": -0.0003348454599539174,
+          "ci": [
+            -0.00103072333478989,
+            0.000341004655010401
+          ]
+        },
+        "weight_fraction_down_at_least_5pp": 0.16856492027334852,
+        "weight_fraction_up_at_least_5pp": 0.11731207289293849,
+        "weight_fraction_down_at_least_10pp": 0.01366742596810934,
+        "weight_fraction_up_at_least_10pp": 0.03302961275626424
+      },
+      "all_first_restarts": {
+        "patients": 638,
+        "origins": 853,
+        "evaluable_origins": 853,
+        "observed_R24": 0.27855382087099423,
+        "mean_probability": {
+          "M3_slope": 0.3188993218656362,
+          "original_equal_slope": 0.3162712497817423
+        },
+        "probability_delta": {
+          "delta": -0.002628072083893936,
+          "ci": [
+            -0.006360988766958721,
+            0.0011481302563834436
+          ]
+        },
+        "normalized_Brier": {
+          "M3_slope": 0.20637763409113272,
+          "original_equal_slope": 0.20486607482015756
+        },
+        "normalized_Brier_delta": {
+          "delta": -0.0015115592709751182,
+          "ci": [
+            -0.004853525454635704,
+            0.0019592240509277497
+          ]
+        },
+        "contribution_to_overall_Brier_delta": {
+          "delta": -0.00047484967289022174,
+          "ci": [
+            -0.00152255971547247,
+            0.0006270046238197964
+          ]
+        },
+        "weight_fraction_down_at_least_5pp": 0.17009038619556285,
+        "weight_fraction_up_at_least_5pp": 0.1372226787181594,
+        "weight_fraction_down_at_least_10pp": 0.018898931799506986,
+        "weight_fraction_up_at_least_10pp": 0.030402629416598194
+      },
+      "no_stop_or_exit": {
+        "patients": 638,
+        "origins": 897,
+        "evaluable_origins": 897,
+        "observed_R24": 0.0,
+        "mean_probability": {
+          "M3_slope": 0.2185870173327376,
+          "original_equal_slope": 0.21421984758745188
+        },
+        "probability_delta": {
+          "delta": -0.004367169745285774,
+          "ci": [
+            -0.008111277619631319,
+            -0.00041512815325563985
+          ]
+        },
+        "normalized_Brier": {
+          "M3_slope": 0.06437891100577812,
+          "original_equal_slope": 0.06384249819377871
+        },
+        "normalized_Brier_delta": {
+          "delta": -0.0005364128119994153,
+          "ci": [
+            -0.00280532686532695,
+            0.001731646774294102
+          ]
+        },
+        "contribution_to_overall_Brier_delta": {
+          "delta": -0.00016920404136894308,
+          "ci": [
+            -0.000887710265843318,
+            0.0005352367754017112
+          ]
+        },
+        "weight_fraction_down_at_least_5pp": 0.16448445171849427,
+        "weight_fraction_up_at_least_5pp": 0.1260229132569558,
+        "weight_fraction_down_at_least_10pp": 0.016366612111292964,
+        "weight_fraction_up_at_least_10pp": 0.03764320785597381
+      },
+      "unconfirmed_first_outcome": {
+        "patients": 284,
+        "origins": 354,
+        "evaluable_origins": 354,
+        "observed_R24": 0.0,
+        "mean_probability": {
+          "M3_slope": 0.2811602033992363,
+          "original_equal_slope": 0.2774880952189915
+        },
+        "probability_delta": {
+          "delta": -0.0036721081802448823,
+          "ci": [
+            -0.00819928143899472,
+            0.0014980628420661493
+          ]
+        },
+        "normalized_Brier": {
+          "M3_slope": 0.09555476467509327,
+          "original_equal_slope": 0.0939988721304598
+        },
+        "normalized_Brier_delta": {
+          "delta": -0.0015558925446334591,
+          "ci": [
+            -0.004611736383330716,
+            0.0018556004594735699
+          ]
+        },
+        "contribution_to_overall_Brier_delta": {
+          "delta": -0.0002180819958017471,
+          "ci": [
+            -0.0006526167547452152,
+            0.00025192884603061395
+          ]
+        },
+        "weight_fraction_down_at_least_5pp": 0.13443830570902393,
+        "weight_fraction_up_at_least_5pp": 0.08103130755064457,
+        "weight_fraction_down_at_least_10pp": 0.009208103130755065,
+        "weight_fraction_up_at_least_10pp": 0.022099447513812154
+      }
+    }
+  },
+  "protocol": {
+    "arms": [
+      "M3_slope",
+      "original_equal_slope"
+    ],
+    "seeds": [
+      1203,
+      1204,
+      1205
+    ],
+    "calibration": "same 300 patients and 416 origins, regularized monotone logit slope + intercept fit separately to each fixed arm; no evaluation labels used",
+    "outcome": "onset of a sustained all-pressor stop within 24 h; confirmed restart can precede a later qualifying stop",
+    "delta": "equal history model minus M3; Brier lower is better; probability expressed as a fraction",
+    "weighting": "Full-cohort patient-equal IPCW weights, normalized by their sum for subgroup means and by cohort patient count for overall Brier and additive contributions. Subgroup patient counts can overlap.",
+    "intervals": "2000 paired patient bootstrap replicates, conditional on fitted models, marginal 95% intervals",
+    "large_changes": "5 and 10 percentage point changes are descriptive, not prespecified clinical noninferiority margins.",
+    "cohorts": "MIMIC development OOF and previously reviewed MIMIC reserved; internal reanalysis."
+  }
+}
