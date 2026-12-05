@@ -1,0 +1,30 @@
+{
+  "split": "development OOF, confirmed attempts still in ICU at 4h; hindsight diagnostic",
+  "patients": 614,
+  "origins": 826,
+  "positive": 497,
+  "figures": {
+    "paired_AUPRC": {
+      "delta": 0.006644784648586866,
+      "ci": [
+        -0.015965715173125776,
+        0.03056385874351555
+      ]
+    },
+    "paired_AUROC": {
+      "delta": -0.0035758994326644533,
+      "ci": [
+        -0.030210516214794703,
+        0.021767806422711214
+      ]
+    },
+    "current": {
+      "AUROC": 0.562875310542271,
+      "AUPRC": 0.6348995885790396
+    },
+    "current_plus_actual_future": {
+      "AUROC": 0.5592994111096066,
+      "AUPRC": 0.6415443732276265
+    }
+  }
+}
