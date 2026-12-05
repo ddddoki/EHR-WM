@@ -1,0 +1,174 @@
+{
+  "development": {
+    "events": 6641,
+    "days": 29988.130543981482,
+    "arms": {
+      "original": {
+        "early": 307,
+        "any_detection": 828,
+        "false": 2998,
+        "false_per_100_days": 9.997288745969156
+      },
+      "trend": {
+        "early": 308,
+        "any_detection": 809,
+        "false": 3001,
+        "false_per_100_days": 10.007292704020493
+      }
+    },
+    "paired_early_rate_change": {
+      "delta": 0.0001505797319680771,
+      "ci": [
+        -0.0029439741849317516,
+        0.0031534024987481817
+      ]
+    },
+    "paired_events": {
+      "new_only": 55,
+      "baseline_only": 54,
+      "both": 253,
+      "neither": 6279,
+      "net_new": 1
+    }
+  },
+  "calibration": {
+    "patients": 326,
+    "thresholds": {
+      "original": 0.34872280557950336,
+      "trend": 0.3725484336415927
+    }
+  },
+  "reserved": {
+    "frozen": {
+      "events": 3157,
+      "days": 14331.017106481482,
+      "arms": {
+        "original": {
+          "early": 141,
+          "any_detection": 420,
+          "false": 1449,
+          "false_per_100_days": 10.110936224789388
+        },
+        "trend": {
+          "early": 139,
+          "any_detection": 403,
+          "false": 1492,
+          "false_per_100_days": 10.410984711791418
+        }
+      },
+      "paired_early_rate_change": {
+        "delta": -0.0006335128286347799,
+        "ci": [
+          -0.004655529616223145,
+          0.003391999577437443
+        ]
+      },
+      "paired_events": {
+        "new_only": 19,
+        "baseline_only": 21,
+        "both": 120,
+        "neither": 2997,
+        "net_new": -2
+      }
+    },
+    "local": {
+      "events": 3157,
+      "days": 14331.017106481482,
+      "arms": {
+        "original": {
+          "early": 143,
+          "any_detection": 420,
+          "false": 1431,
+          "false_per_100_days": 9.985334532555978
+        },
+        "trend": {
+          "early": 139,
+          "any_detection": 398,
+          "false": 1423,
+          "false_per_100_days": 9.929511558230018
+        }
+      },
+      "paired_early_rate_change": {
+        "delta": -0.0012670256572695597,
+        "ci": [
+          -0.005058568790536498,
+          0.002812521979524851
+        ]
+      },
+      "paired_events": {
+        "new_only": 19,
+        "baseline_only": 23,
+        "both": 120,
+        "neither": 2995,
+        "net_new": -4
+      }
+    }
+  },
+  "eicu": {
+    "frozen": {
+      "events": 38,
+      "days": 85.5340277777778,
+      "arms": {
+        "original": {
+          "early": 2,
+          "any_detection": 2,
+          "false": 4,
+          "false_per_100_days": 4.676501392395813
+        },
+        "trend": {
+          "early": 2,
+          "any_detection": 2,
+          "false": 6,
+          "false_per_100_days": 7.01475208859372
+        }
+      },
+      "paired_early_rate_change": {
+        "delta": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "paired_events": {
+        "new_only": 0,
+        "baseline_only": 0,
+        "both": 2,
+        "neither": 36,
+        "net_new": 0
+      }
+    },
+    "local": {
+      "events": 38,
+      "days": 85.5340277777778,
+      "arms": {
+        "original": {
+          "early": 3,
+          "any_detection": 3,
+          "false": 9,
+          "false_per_100_days": 10.522128132890579
+        },
+        "trend": {
+          "early": 2,
+          "any_detection": 2,
+          "false": 8,
+          "false_per_100_days": 9.353002784791626
+        }
+      },
+      "paired_early_rate_change": {
+        "delta": -0.02631578947368421,
+        "ci": [
+          -0.08823529411764706,
+          0.0
+        ]
+      },
+      "paired_events": {
+        "new_only": 0,
+        "baseline_only": 1,
+        "both": 2,
+        "neither": 35,
+        "net_new": -1
+      }
+    }
+  },
+  "method": "Alert score only: current M4 risk + half its change since two hours previously, requiring consecutive same-patient hourly origins. Original score otherwise. Same 6h suppression, 10 false alerts per 100 days calibration budget, paired patient bootstrap 2000, stratified by hospital on eICU."
+}

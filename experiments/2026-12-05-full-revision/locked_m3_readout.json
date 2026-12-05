@@ -1,0 +1,22 @@
+{
+  "model": "M3 probability ensemble (1203,1204,1205) 0.5 + dynamic clinical history 0.5, then frozen slope and intercept",
+  "history_readout_sha256": "57d75ecbd68ae3a8d177c84a7a7b6ab159ab285466154468ac659497533f938b",
+  "inference_weights": {
+    "f3_s1203/path.pt": "3603524db517d54cccd7e970282b1621eeefeef6eb93df217ba06cb8922abbd7",
+    "f3_s1203/r24.pt": "4488ecfc4be9eb103ae362d43858a0a5ff66a3f0f1e3cadb3a13daad673f565f",
+    "f3_s1204/path.pt": "8065ee482a118bc4d6a9f486afc23775d84b5167a57645f7d43b680699d9f408",
+    "f3_s1204/r24.pt": "aaf265619216c8984f94087bc821ccd07146697b89524c9f59fdfbee104b9fcf",
+    "f3_s1205/path.pt": "63568820e0cd36df4d7cc75937643de26030a0e6784383d07fb90e04e3ed5ffc",
+    "f3_s1205/r24.pt": "6918585833fed365d10865783348961d08e8c4632ed2a54bd0d578fd95abfa49"
+  },
+  "history_training_patients": 1199,
+  "calibration_patients": 300,
+  "slope": 0.8737968504798577,
+  "intercept": -0.2430237007135848,
+  "verification": {
+    "patients": 1937,
+    "origins": 2682,
+    "Brier": 0.20212206139094818,
+    "AUPRC": 0.42910425130603114
+  }
+}
